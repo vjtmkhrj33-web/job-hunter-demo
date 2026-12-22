@@ -1,0 +1,38 @@
+{
+  "companies": [
+    "Stripe",
+    "Adyen",
+    "Plaid",
+    "Checkout.com",
+    "Modern Treasury"
+  ],
+  "jobs": [
+    {
+      "company": "Stripe",
+      "title": "Staff Product Manager, Global Settlement",
+      "location": "San Francisco, CA / Remote",
+      "url": "https://stripe.com/jobs",
+      "source": "Demo Watchlist",
+      "score": 9.2,
+      "posted": "2d ago"
+    },
+    {
+      "company": "Adyen",
+      "title": "Senior Product Manager, Acquiring Platform",
+      "location": "San Francisco / Hybrid",
+      "url": "https://www.adyen.com/careers",
+      "source": "Demo Watchlist",
+      "score": 8.9,
+      "posted": "1d ago"
+    },
+    {
+      "company": "Plaid",
+      "title": "Senior Product Manager, Risk & Agentic AI",
+      "location": "San Francisco, CA",
+      "url": "https://plaid.com/careers",
+      "source": "Demo Watchlist",
+      "score": 8.6,
+      "posted": "3d ago"
+    }
+  ]
+}

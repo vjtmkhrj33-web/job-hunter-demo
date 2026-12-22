@@ -1,0 +1,41 @@
+{
+  "gmail": {
+    "enabled": false,
+    "email": "",
+    "app_password": "",
+    "check_interval_minutes": 30,
+    "keywords": [
+      "interview",
+      "invitation",
+      "recruiter",
+      "next round"
+    ]
+  },
+  "calendar": {
+    "enabled": false,
+    "ical_feed_url": "",
+    "prep_alarm_minutes_before": 60
+  },
+  "linkedin_and_web_crawler": {
+    "enabled": false,
+    "scan_interval_hours": 12,
+    "target_titles": [
+      "Senior Product Manager",
+      "Staff Product Manager"
+    ],
+    "target_locations": [
+      "San Francisco",
+      "Remote"
+    ],
+    "target_companies": [
+      "Stripe",
+      "Adyen",
+      "Plaid"
+    ]
+  },
+  "drive_storage": {
+    "enabled": false,
+    "local_applications_dir": "applications",
+    "google_drive_mirror_folder": ""
+  }
+}
