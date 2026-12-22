@@ -801,37 +801,37 @@ class JobAgentHTTPHandler(SimpleHTTPRequestHandler):
         ]
 
     def get_prep_brief(self, company, role):
-        company_clean = company or "Target Company"
+        company_clean = company or "Example Co. A"
         questions = [
             {
                 "id": "q1",
-                "category": "Agentic AI in Production (0 to 1)",
-                "question": f"How have you designed evaluation frameworks and deterministic guardrails when putting LLMs/agents into regulated payment workflows like {company_clean}?",
-                "star_hook": "0-to-1 Claude transaction-validation system with shadow-mode evals protecting deterministic controls: prevented $7.5M high-risk exposure in 1 week (p95 <1.2s, TTFT <350ms).",
+                "category": "Applied AI in Production (0 to 1)",
+                "question": f"How have you designed evaluation frameworks and deterministic guardrails when putting LLMs/agents into regulated workflows like {company_clean}?",
+                "star_hook": "AI workflow automation with shadow-mode evaluation and human-in-the-loop guardrails.",
             },
             {
                 "id": "q2",
                 "category": "Product Sense & Platform Scale",
-                "question": f"How would you approach modernizing a legacy payment processing & settlement platform at {company_clean}?",
-                "star_hook": "6 domestic schemes ($30M net rev contribution); 65K TPS self-service settlement platform (400+ banks, 24h SLA, 8 FTEs regular / 15 peak removed); 5-microservice split (~85% monolith logic).",
+                "question": f"How would you approach modernizing a legacy processing & settlement platform at {company_clean}?",
+                "star_hook": "Cross-functional platform migration from monolith to modular services with 24h SLA.",
             },
             {
                 "id": "q3",
                 "category": "Operational Automation & Delivery Velocity",
-                "question": "Tell me about a time you identified a massive recurring operational bottleneck and automated it at scale.",
-                "star_hook": "FinCore Automated Transaction Validator (8 bots): 300 analyst-hours/day -> 1h run, -57% cycles, 25 of 30 analysts moved to Project Lead roles; Visa Claude workflows cut schedules ~50% (~10 FTEs in Jira).",
+                "question": "Tell me about a time you identified a recurring operational bottleneck and automated it at scale.",
+                "star_hook": "Automated validation pipeline reducing manual review cycles by >50%.",
             },
             {
                 "id": "q4",
-                "category": "Crisis / Escalation & Revenue Protection",
-                "question": "How do you handle severe P1 production failures or SWAT escalations that threaten merchant revenue?",
-                "star_hook": "$9.2M PayGrid protection (automated settlement regeneration), estimated $11M FinCore protection, $1.5M recovery in ~1 month (auth-to-settlement code gap), Quick Chip 68% -> 95% in 6 weeks.",
+                "category": "Crisis / Escalation & Reliability",
+                "question": "How do you handle severe P1 production incidents or escalations that threaten customer SLAs?",
+                "star_hook": "Enterprise SLA & incident resilience: automated recovery and post-incident safeguards.",
             },
             {
                 "id": "q5",
                 "category": "Regulatory Trade-Off & Influence Without Authority",
                 "question": "Tell me about a compliance pivot or a time you drove a high-stakes launch outside your direct authority.",
-                "star_hook": "UDAAP/fair-lending pivot to hybrid MVP (0 escalations); Apple Pay India RBI data-center readiness (0 pilot errors); stepped in on Acquirer Onboarding Platform (400+ banks, +25% speed).",
+                "star_hook": "Zero-to-one partner onboarding redesign with compliance sign-off and zero escalations.",
             },
         ]
         return {
@@ -901,10 +901,8 @@ class JobAgentHTTPHandler(SimpleHTTPRequestHandler):
                             "label": "Right to Work (RTW)",
                             "prompt": "Are you eligible to work in [country] without sponsorship?",
                             "your_answer": (
-                                "I am an Indian citizen based in Bengaluru. For India-based roles, no "
-                                "sponsorship is needed. For roles in UAE, UK, Singapore, or the US, I "
-                                "would require employer visa sponsorship — I am open to discussing "
-                                "timelines and support requirements."
+                                "Authorized to work in the primary target region; open to discussing "
+                                "relocation or remote arrangements as needed."
                             ),
                             "tip": "Never say 'I think so' — be precise about which countries need sponsorship.",
                         },
@@ -1088,6 +1086,8 @@ Best regards,
 
 def sync_master_cv_artifacts():
     """Ensures master_cv.docx exists without overwriting a user-uploaded Master CV."""
+    if is_demo_mode():
+        return
     try:
         profile_dir = BASE_DIR / "profile"
         master_md = profile_dir / "master_cv.md"

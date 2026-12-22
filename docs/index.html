@@ -17,6 +17,10 @@
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col font-sans">
 
+  <div class="bg-amber-50 border-b border-amber-200 text-amber-900 text-xs font-medium text-center py-2 px-4">
+    Demo with sample data. The full app runs privately.
+  </div>
+
   <!-- TOP HEADER -->
   <header class="bg-slate-900 border-b border-slate-800 text-white sticky top-0 z-50 shadow-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
@@ -149,8 +153,8 @@
         </div>
         <div class="bg-white rounded-xl p-4 border border-slate-200 shadow-sm">
           <p class="text-xs font-medium text-slate-500 uppercase tracking-wider">Curated Shortlist</p>
-          <p id="stat-shortlisted" class="text-2xl font-bold text-slate-900 mt-1">11</p>
-          <p class="text-xs text-slate-500 mt-1">Target Payment Giants</p>
+          <p id="stat-shortlisted" class="text-2xl font-bold text-slate-900 mt-1">3</p>
+          <p class="text-xs text-slate-500 mt-1">Example Co. A/B/C</p>
         </div>
       </div>
 
@@ -174,15 +178,15 @@
             <div class="mt-4 space-y-2.5 text-xs">
               <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-lg border border-slate-100">
                 <span class="text-slate-600 font-medium">Level Discipline</span>
-                <span class="font-semibold text-slate-900">Senior PM (I6) • Director=Stretch</span>
+                <span class="font-semibold text-slate-900">Senior PM</span>
               </div>
               <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-lg border border-slate-100">
                 <span class="text-slate-600 font-medium">Primary Location</span>
-                <span class="font-semibold text-slate-900">Bengaluru + Sponsored Abroad</span>
+                <span class="font-semibold text-slate-900">San Francisco / Remote</span>
               </div>
               <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-lg border border-slate-100">
                 <span class="text-slate-600 font-medium">Settled Facts</span>
-                <span class="font-semibold text-emerald-700">10 FTEs • No Visa Exit Reason</span>
+                <span class="font-semibold text-emerald-700">sample facts</span>
               </div>
               <div class="flex items-center justify-between p-2.5 bg-slate-50 rounded-lg border border-slate-100">
                 <span class="text-slate-600 font-medium">Prompt Integrity</span>
@@ -237,12 +241,11 @@
           <div>
             <label class="block font-semibold text-slate-700 mb-1">Target Location</label>
             <select id="scrape-location" class="w-full border border-slate-300 rounded-lg px-3 py-2 bg-white">
-              <option value="Bengaluru, Karnataka, India">Bengaluru, India (Primary)</option>
-              <option value="Dubai, United Arab Emirates">Dubai, UAE (Visa Sponsorship)</option>
-              <option value="London, United Kingdom">London, UK (Visa Sponsorship)</option>
-              <option value="Singapore">Singapore (Visa Sponsorship)</option>
-              <option value="United States">United States (Visa Sponsorship)</option>
-              <option value="India">India (All Hubs)</option>
+              <option value="San Francisco, CA">San Francisco, CA (Primary)</option>
+              <option value="Remote">Remote</option>
+              <option value="London, United Kingdom">London, UK</option>
+              <option value="Singapore">Singapore</option>
+              <option value="New York, NY">New York, NY</option>
             </select>
           </div>
           <div>
@@ -826,17 +829,14 @@
         <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <h2 class="text-base font-bold text-slate-900">🎓 Interactive Mock Simulator</h2>
-            <p class="text-xs text-slate-500 mt-1">Story hooks drawn directly from <code>candidate-facts.md</code> (RICE roadmap, Apple Pay RBI trade-off, Acquirer Onboarding UI, Fast Refund AI, 10 FTEs).</p>
+            <p class="text-xs text-slate-500 mt-1">Story hooks drawn from sample facts (platform migration, AI guardrails, SLA resilience, onboarding redesign).</p>
           </div>
           <div class="flex items-center space-x-2">
             <label class="text-xs font-semibold text-slate-600">Company Context:</label>
             <select id="mock-company-select" onchange="loadPrepBrief()" class="text-xs border border-slate-300 rounded-lg px-3 py-1.5 bg-white text-slate-800 font-medium">
-              <option value="Razorpay">Razorpay</option>
-              <option value="Stripe">Stripe</option>
-              <option value="PayPal">PayPal</option>
-              <option value="Adyen">Adyen</option>
-              <option value="Commercial Bank of Dubai (CBD)">Commercial Bank of Dubai (CBD)</option>
-              <option value="Google">Google</option>
+              <option value="Example Co. A">Example Co. A</option>
+              <option value="Example Co. B">Example Co. B</option>
+              <option value="Example Co. C">Example Co. C</option>
             </select>
           </div>
         </div>
@@ -923,7 +923,6 @@
             </label>
             <div class="flex items-center justify-between text-xs pt-1">
               <button onclick="previewMasterCv()" class="text-blue-600 hover:underline font-semibold">👁️ Preview Master CV</button>
-              <a href="./download/profile/master_cv.docx" class="text-slate-600 hover:text-slate-900 underline font-medium">📥 Download .docx</a>
             </div>
           </div>
         </div>
@@ -2724,6 +2723,17 @@
       loadApplications();
       loadTracker();
       loadProfile();
+      loadDiscoverySeen();
+      // Pre-fill and render a completed 5-persona scrutiny panel for demo visitors
+      const scComp = document.getElementById('scrutiny-company');
+      const scRole = document.getElementById('scrutiny-role');
+      const scLoc = document.getElementById('scrutiny-location');
+      const scJd = document.getElementById('scrutiny-jd');
+      if (scComp && !scComp.value) scComp.value = 'Example Co. A';
+      if (scRole && !scRole.value) scRole.value = 'Senior Product Manager, Platform';
+      if (scLoc && !scLoc.value) scLoc.value = 'San Francisco, CA';
+      if (scJd && !scJd.value) scJd.value = 'Seeking a Senior Product Manager to lead platform settlement workflows, AI-assisted validation controls, and cross-functional engineering delivery.';
+      if (scJd && scJd.value) runScrutinyPanel();
     };
   </script>
 </body>

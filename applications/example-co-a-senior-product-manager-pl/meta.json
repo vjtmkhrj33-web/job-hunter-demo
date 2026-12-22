@@ -1,0 +1,32 @@
+{
+  "slug": "example-co-a-senior-product-manager-pl",
+  "company": "Example Co. A",
+  "role": "Senior Product Manager, Platform",
+  "location": "San Francisco, CA",
+  "job_url": "https://example.com/jobs/a",
+  "score": 7.0,
+  "rank_score": 72,
+  "rank_verdict": "Good Fit",
+  "verdict": "APPLY",
+  "salary_benchmark": {
+    "stated_in_jd": null,
+    "source_type": "market_estimate",
+    "source_basis": "Levels.fyi / Glassdoor Market Est.",
+    "region": "US",
+    "level_key": "senior",
+    "level_label": "Senior / Lead PM",
+    "tier_label": "US Market (USD)",
+    "range_display": "$205k \u2013 $310k",
+    "avg_display": "Avg ~$258k",
+    "split_note": "Top-tier US fintech TC + RSUs",
+    "base_pct_est": 64,
+    "approx_usd_k": 258,
+    "expectation_fit": "Exceeds $200k Target",
+    "meets_senior_bar": true,
+    "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Example%20Co.%20A%20Senior%20Product%20Manager",
+    "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Example%20Co.%20A%20Senior%20Product%20Manager",
+    "levels_url": "https://www.levels.fyi/companies?search=Example%20Co.%20A"
+  },
+  "docx_filename": "CV_Example_Co_A_Senior_Product_Manager_Pl_2026-12-22.docx",
+  "updated_at": "2026-12-22T15:49:40"
+}

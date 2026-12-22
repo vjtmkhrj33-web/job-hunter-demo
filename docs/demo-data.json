@@ -7,16 +7,15 @@
       "demo_mode": true
     },
     "/api/stats": {
-      "total_tracked": 4,
+      "total_tracked": 3,
       "status_counts": {
         "interviewing": 1,
         "applied": 1,
-        "shortlisted": 1,
-        "saved": 1
+        "shortlisted": 1
       },
       "shortlisted_count": 33,
-      "tailored_applications_count": 2,
-      "scraped_seen_count": 0,
+      "tailored_applications_count": 1,
+      "scraped_seen_count": 3,
       "scraped_ranked_count": 0,
       "scanner_active": false,
       "last_scan_time": "Never",
@@ -25,52 +24,40 @@
     },
     "/api/tracker": [
       {
-        "company": "Stripe",
-        "role": "Staff Product Manager, Payments Core",
+        "company": "Example Co. A",
+        "role": "Senior Product Manager, Platform",
         "status": "interviewing",
         "applied_date": "2026-12-15",
         "follow_up_date": "2026-12-24",
-        "notes": "Recruiter screen passed; hiring manager round scheduled.",
-        "link": "https://stripe.com/jobs",
+        "notes": "Sample Pack Ready; panel review completed.",
+        "link": "https://example.com/jobs/a",
         "location": "San Francisco, CA",
-        "sponsorship": "Unknown",
+        "sponsorship": "N/A",
         "score": "9.2"
       },
       {
-        "company": "Plaid",
-        "role": "Senior Product Manager, Agentic Risk AI",
+        "company": "Example Co. B",
+        "role": "Senior Product Manager, Core Infrastructure",
         "status": "applied",
         "applied_date": "2026-12-18",
         "follow_up_date": "2026-12-26",
-        "notes": "Tailored pack generated with shadow-mode AI case study.",
-        "link": "https://plaid.com/careers",
-        "location": "San Francisco, CA",
-        "sponsorship": "Unknown",
+        "notes": "Sample application submitted.",
+        "link": "https://example.com/jobs/b",
+        "location": "Remote",
+        "sponsorship": "N/A",
         "score": "8.8"
       },
       {
-        "company": "Adyen",
-        "role": "Senior Product Manager, Acquiring Platform",
+        "company": "Example Co. C",
+        "role": "Senior Product Manager, Applied AI",
         "status": "shortlisted",
         "applied_date": "2026-12-20",
         "follow_up_date": "",
-        "notes": "Strong match on 65K TPS settlement and regional schemes.",
-        "link": "https://www.adyen.com/careers",
-        "location": "San Francisco / Hybrid",
-        "sponsorship": "Unknown",
-        "score": "8.9"
-      },
-      {
-        "company": "Modern Treasury",
-        "role": "Senior Product Manager, Ledger & Rails",
-        "status": "saved",
-        "applied_date": "2026-12-21",
-        "follow_up_date": "",
-        "notes": "Reviewing PRD and ledger architecture fit.",
-        "link": "https://www.moderntreasury.com/careers",
-        "location": "Remote",
-        "sponsorship": "Unknown",
-        "score": "8.4"
+        "notes": "Sample shortlisted opportunity.",
+        "link": "https://example.com/jobs/c",
+        "location": "San Francisco, CA",
+        "sponsorship": "N/A",
+        "score": "8.5"
       }
     ],
     "/api/shortlist": [
@@ -1039,7 +1026,137 @@
       ]
     },
     "/api/scrape/seen": {
-      "jobs": []
+      "jobs": [
+        {
+          "key": "example-co-a::senior-pm-platform",
+          "company": "Example Co. A",
+          "title": "Senior Product Manager, Platform",
+          "location": "San Francisco, CA",
+          "url": "https://example.com/jobs/a",
+          "portal": "websearch",
+          "source": "Sample Feed",
+          "first_seen": null,
+          "posted_date": null,
+          "fit": "medium",
+          "status": "active",
+          "rank_score": null,
+          "rank_verdict": null,
+          "location_verdict": null,
+          "language_gate": null,
+          "guard": "clean",
+          "strengths": [],
+          "gaps": [],
+          "description_excerpt": "",
+          "in_tracker": true,
+          "salary_benchmark": {
+            "stated_in_jd": null,
+            "source_type": "market_estimate",
+            "source_basis": "Levels.fyi / Glassdoor Market Est.",
+            "region": "US",
+            "level_key": "senior",
+            "level_label": "Senior / Lead PM",
+            "tier_label": "US Market (USD)",
+            "range_display": "$205k \u2013 $310k",
+            "avg_display": "Avg ~$258k",
+            "split_note": "Top-tier US fintech TC + RSUs",
+            "base_pct_est": 64,
+            "approx_usd_k": 258,
+            "expectation_fit": "Exceeds $200k Target",
+            "meets_senior_bar": true,
+            "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Example%20Co.%20A%20Senior%20Product%20Manager",
+            "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Example%20Co.%20A%20Senior%20Product%20Manager",
+            "levels_url": "https://www.levels.fyi/companies?search=Example%20Co.%20A"
+          },
+          "recruiter_search_url": "https://www.linkedin.com/search/results/people/?keywords=Example%20Co.%20A%20recruiter&origin=GLOBAL_SEARCH_HEADER",
+          "peer_search_url": "https://www.linkedin.com/search/results/people/?keywords=Example%20Co.%20A%20Senior%20Product%20Manager%20Platform&origin=GLOBAL_SEARCH_HEADER"
+        },
+        {
+          "key": "example-co-b::senior-pm-infra",
+          "company": "Example Co. B",
+          "title": "Senior Product Manager, Core Infrastructure",
+          "location": "Remote",
+          "url": "https://example.com/jobs/b",
+          "portal": "websearch",
+          "source": "Sample Feed",
+          "first_seen": null,
+          "posted_date": null,
+          "fit": "medium",
+          "status": "active",
+          "rank_score": null,
+          "rank_verdict": null,
+          "location_verdict": null,
+          "language_gate": null,
+          "guard": "clean",
+          "strengths": [],
+          "gaps": [],
+          "description_excerpt": "",
+          "in_tracker": true,
+          "salary_benchmark": {
+            "stated_in_jd": null,
+            "source_type": "market_estimate",
+            "source_basis": "Levels.fyi / Glassdoor Market Est.",
+            "region": "US",
+            "level_key": "senior",
+            "level_label": "Senior / Lead PM",
+            "tier_label": "US Market (USD)",
+            "range_display": "$205k \u2013 $310k",
+            "avg_display": "Avg ~$258k",
+            "split_note": "Top-tier US fintech TC + RSUs",
+            "base_pct_est": 64,
+            "approx_usd_k": 258,
+            "expectation_fit": "Exceeds $200k Target",
+            "meets_senior_bar": true,
+            "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Example%20Co.%20B%20Senior%20Product%20Manager",
+            "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Example%20Co.%20B%20Senior%20Product%20Manager",
+            "levels_url": "https://www.levels.fyi/companies?search=Example%20Co.%20B"
+          },
+          "recruiter_search_url": "https://www.linkedin.com/search/results/people/?keywords=Example%20Co.%20B%20recruiter&origin=GLOBAL_SEARCH_HEADER",
+          "peer_search_url": "https://www.linkedin.com/search/results/people/?keywords=Example%20Co.%20B%20Senior%20Product%20Manager%20Core&origin=GLOBAL_SEARCH_HEADER"
+        },
+        {
+          "key": "example-co-c::senior-pm-ai",
+          "company": "Example Co. C",
+          "title": "Senior Product Manager, Applied AI",
+          "location": "San Francisco, CA",
+          "url": "https://example.com/jobs/c",
+          "portal": "websearch",
+          "source": "Sample Feed",
+          "first_seen": null,
+          "posted_date": null,
+          "fit": "medium",
+          "status": "active",
+          "rank_score": null,
+          "rank_verdict": null,
+          "location_verdict": null,
+          "language_gate": null,
+          "guard": "clean",
+          "strengths": [],
+          "gaps": [],
+          "description_excerpt": "",
+          "in_tracker": true,
+          "salary_benchmark": {
+            "stated_in_jd": null,
+            "source_type": "market_estimate",
+            "source_basis": "Levels.fyi / Glassdoor Market Est.",
+            "region": "US",
+            "level_key": "senior",
+            "level_label": "Senior / Lead PM",
+            "tier_label": "US Market (USD)",
+            "range_display": "$205k \u2013 $310k",
+            "avg_display": "Avg ~$258k",
+            "split_note": "Top-tier US fintech TC + RSUs",
+            "base_pct_est": 64,
+            "approx_usd_k": 258,
+            "expectation_fit": "Exceeds $200k Target",
+            "meets_senior_bar": true,
+            "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Example%20Co.%20C%20Senior%20Product%20Manager",
+            "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Example%20Co.%20C%20Senior%20Product%20Manager",
+            "levels_url": "https://www.levels.fyi/companies?search=Example%20Co.%20C"
+          },
+          "recruiter_search_url": "https://www.linkedin.com/search/results/people/?keywords=Example%20Co.%20C%20recruiter&origin=GLOBAL_SEARCH_HEADER",
+          "peer_search_url": "https://www.linkedin.com/search/results/people/?keywords=Example%20Co.%20C%20Senior%20Product%20Manager%20Applied&origin=GLOBAL_SEARCH_HEADER"
+        }
+      ]
     },
     "/api/skills/status": {
       "skills": [
@@ -1183,7 +1300,7 @@
     "/api/references": {
       "candidate_facts": "# Candidate Facts Bank \u2014 Alex Rivera (Synthetic Demo)\n\n## Identity & Contact\n- Name: Alex Rivera\n- Location: San Francisco, CA\n- Email: alex.rivera.demo@example.com\n- Phone: +1 (555) 014-2890\n- LinkedIn: https://linkedin.com/in/alex-rivera-pm-demo\n\n## Experience Summary\n- ~14 years in payments technology (~10 years in Product Management) across **PayGrid** (Global Acquiring Platform, L6) and **FinCore Systems** (Enterprise Merchant Processing).\n- Contributed to $30M in net revenue across six regional payment schemes.\n- Owned self-service settlement platform serving 400+ acquiring partners at up to 65K TPS in a 24-hour SLA.\n- Led a 0-to-1 Claude-based agentic transaction-validation system with shadow-mode evaluation, preventing $7.5M in high-risk exposure in one week of live traffic.\n- Certified Scrum Product Owner (CSPO); 2x PayGrid Excellence Award (2024, 2025).\n",
       "search_profile": "# Search profile\n\n## Level and scope\n- Target: Senior Product Manager or above. Wants Senior PM (not Lead/Group PM) at Navi. Treat Director-level roles as stretch applications and label them so.\n\n## Location and sponsorship\n- Primary: Bangalore.\n- Open to relocating abroad within about 6 months, including UK, UAE, USA and elsewhere, only where visa sponsorship is offered.\n\n## Compensation\n- Target range: $100,000 to $200,000 per year, globally.\n\n## Target companies, in priority order\nGoogle, Apple, Meta, Microsoft, Anthropic, PayPal, Stripe, Goldman Sachs, JPMC, Razorpay, PayGlocal, American Express, Mastercard, Visa.\nAlso tailored for or considered: Amazon, Adyen, Navi (Bengaluru consumer fintech).\n\n## Strongest areas to lead with\nPayments and platform, merchant products, AI, risk and fraud.\n\n## Positioning\nAn irreplaceable product owner / product lead whose edge is judgement and decisioning in regulated payments, with shipped AI work and real customer exposure. Tailor the emphasis per employer: platform and scale for big tech, risk and compliance for banks and networks, merchant and acquirer experience for payment companies.\n\n## Working setup\n- Antigravity workspace with rules, skills and slash-command workflows: daily scan, apply, prep, weekly review.\n- Human approval before anything is sent or submitted.\n- Few interviews since the layoff, so the weekly review should look for patterns in why roles go quiet.\n",
-      "applications_log": "# Applications log\n\nAppend a line whenever a role is screened, a variant is made, something is sent, or a status changes. Keep newest at the bottom. Format: date | company | role | stage | note.\n\n2026-11-06 | (master) | Master CV v1 | built | Built in a Claude Doc from the answered question list; variants per employer to follow\n2026-11-08 | (Dubai employer) | Director, Channel Management | variant made | Stretch application; tailored CV variant created\n2026-11-12 | Navi (Bengaluru) | Senior Product Manager | screened | JD covers a product area's vision/strategy, hiring and mentoring PMs, consumer fintech (loans, insurance, mutual funds, UPI, digital gold). Gap questions answered; he wants Senior PM, not Lead/Group. Navi-tailored master CV variant requested, not yet confirmed delivered\n2026-11-12 | Stripe | Staff Product Manager, Payments Intelligence | applying | Fit 7.6/10 (78/100 Strong Fit). Readiness: 96/100.\n2026-11-12 | Stripe | Staff Product Manager, Payments Intelligence | variant made | Saved CV_Stripe_Staff_Product_Manager_Pay_2026-11-12.docx; Fit 7.6/10 (78/100 Strong Fit). Readiness: 96/100.\n2026-12-22 | Stripe | Staff Product Manager, Payments Core | applied | [STRETCH] Fit 7.9/10 (77/100 Strong Fit) / Panel: 4.14/5 INCLINED (STRETCH). Readiness: 96/100.\n2026-12-22 | Stripe | Staff Product Manager, Payments Core | applied | Saved CV_Stripe_Staff_Product_Manager_Pay_2026-12-22.docx; [STRETCH] Fit 7.9/10 (77/100 Strong Fit) / Panel: 4.14/5 INCLINED (STRETCH). Readiness: 96/100.\n2026-12-22 | Plaid | Senior Product Manager, Agentic Risk AI | applied | Fit 7.6/10 (84/100 Strong Fit) / Panel: 4.14/5 INCLINED. Readiness: 96/100.\n2026-12-22 | Plaid | Senior Product Manager, Agentic Risk AI | applied | Saved CV_Plaid_Senior_Product_Manager_Ag_2026-12-22.docx; Fit 7.6/10 (84/100 Strong Fit) / Panel: 4.14/5 INCLINED. Readiness: 96/100.\n",
+      "applications_log": "# Applications log\n\nAppend a line whenever a role is screened, a variant is made, something is sent, or a status changes. Keep newest at the bottom. Format: date | company | role | stage | note.\n\n2026-11-06 | (master) | Master CV v1 | built | Built in a Claude Doc from the answered question list; variants per employer to follow\n2026-11-08 | (Dubai employer) | Director, Channel Management | variant made | Stretch application; tailored CV variant created\n2026-11-12 | Navi (Bengaluru) | Senior Product Manager | screened | JD covers a product area's vision/strategy, hiring and mentoring PMs, consumer fintech (loans, insurance, mutual funds, UPI, digital gold). Gap questions answered; he wants Senior PM, not Lead/Group. Navi-tailored master CV variant requested, not yet confirmed delivered\n2026-11-12 | Stripe | Staff Product Manager, Payments Intelligence | applying | Fit 7.6/10 (78/100 Strong Fit). Readiness: 96/100.\n2026-11-12 | Stripe | Staff Product Manager, Payments Intelligence | variant made | Saved CV_Stripe_Staff_Product_Manager_Pay_2026-11-12.docx; Fit 7.6/10 (78/100 Strong Fit). Readiness: 96/100.\n2026-12-22 | Stripe | Staff Product Manager, Payments Core | applied | [STRETCH] Fit 7.9/10 (77/100 Strong Fit) / Panel: 4.14/5 INCLINED (STRETCH). Readiness: 96/100.\n2026-12-22 | Stripe | Staff Product Manager, Payments Core | applied | Saved CV_Stripe_Staff_Product_Manager_Pay_2026-12-22.docx; [STRETCH] Fit 7.9/10 (77/100 Strong Fit) / Panel: 4.14/5 INCLINED (STRETCH). Readiness: 96/100.\n2026-12-22 | Plaid | Senior Product Manager, Agentic Risk AI | applied | Fit 7.6/10 (84/100 Strong Fit) / Panel: 4.14/5 INCLINED. Readiness: 96/100.\n2026-12-22 | Plaid | Senior Product Manager, Agentic Risk AI | applied | Saved CV_Plaid_Senior_Product_Manager_Ag_2026-12-22.docx; Fit 7.6/10 (84/100 Strong Fit) / Panel: 4.14/5 INCLINED. Readiness: 96/100.\n2026-12-22 | Example Co. A | Senior Product Manager, Platform | applied | Fit 7.0/10 (72/100 Good Fit) / Panel: 4.28/5 INCLINED. Readiness: 96/100.\n2026-12-22 | Example Co. A | Senior Product Manager, Platform | applied | Saved CV_Example_Co_A_Senior_Product_Manager_Pl_2026-12-22.docx; Fit 7.0/10 (72/100 Good Fit) / Panel: 4.28/5 INCLINED. Readiness: 96/100.\n",
       "search_queries": "# Search Queries for Job Scraper\n\nConfigured from `profile/targets.md` and `.agents/skills/senior-pm-job-search/references/search-profile.md`.\n\n## Installed portal CLIs (primary for `/scrape`)\n\n`/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs enabled CLIs first (`linkedin-search`, `freehire-search`). Danish portals (`jobbank-search`, `jobdanmark-search`, `jobindex-search`, `jobnet-search`) ship with `enabled: false`.\n\n## Search Sites\n\nPrimary:\n- **linkedin.com/jobs** \u2014 covered by `linkedin-search` CLI (`--location \"Bengaluru, Karnataka, India\"`, `\"Dubai, United Arab Emirates\"`, `\"London, United Kingdom\"`, `\"United States\"`, etc.)\n- **freehire.me** \u2014 covered by `freehire-search` CLI (ATS aggregator across ~50 platforms)\n\nSecondary (company career pages & public ATS via WebSearch):\n- Direct searches for target companies: Google, Apple, Meta, Microsoft, Anthropic, PayPal, Stripe, Goldman Sachs, JPMC, Razorpay, PayGlocal, American Express, Mastercard, Visa, Amazon, Adyen, Checkout.com, Worldpay, Fiserv, Wise, Airwallex, Revolut, Navi.\n\n## Query Categories\n\n### Priority 1: Senior Payments & Platform Product Management\n\n#### Plain terms (portal CLIs)\n\n```\nSenior Product Manager payments\nPrincipal Product Manager payments\nTechnical Product Manager payments\nSenior Product Manager acquiring\n```\n\n#### WebSearch-only (`site:` fallback)\n\n```\nsite:linkedin.com/jobs \"Senior Product Manager\" payments Bangalore OR Bengaluru\nsite:greenhouse.io OR site:lever.co OR site:ashbyhq.com \"Senior Product Manager\" payments\n```\n\n### Priority 2: Payments Infrastructure, Settlement, Risk & AI\n\n#### Plain terms (portal CLIs)\n\n```\nProduct Manager settlement\nProduct Manager payment gateway\nAI Product Manager fintech\nSenior Product Manager risk fraud\n```\n\n#### WebSearch-only (`site:` fallback)\n\n```\nsite:linkedin.com/jobs \"Product Manager\" settlement OR acquiring OR tokenization Bangalore\nsite:linkedin.com/jobs \"Senior Product Manager\" AI payments Dubai OR London OR Singapore\n```\n\n### Priority 3: Lead / Group PM & Adjacent Fintech (Stretch / Target Companies)\n\n#### Plain terms (portal CLIs)\n\n```\nLead Product Manager payments\nGroup Product Manager fintech\nSenior Product Manager fintech\n```\n\n#### WebSearch-only (`site:` fallback)\n\n```\nsite:linkedin.com/jobs \"Senior Product Manager\" Stripe OR PayPal OR Adyen OR Razorpay OR Visa\n```\n\n## Location Filter\n\n1. **Primary:** Bengaluru / Bangalore, India (including hybrid).\n2. **Abroad (with explicit visa sponsorship / relocation only):** UAE (Dubai), UK (London), Germany, Netherlands, Ireland, Singapore, USA. Mark sponsorship status explicitly (`STATED` / `UNVERIFIED` / `NO`).\n\n## Language Filter\n\n- English (Primary working language). Flag any posting requiring an undeclared local language.\n\n## Date Filter\n\nOnly include jobs posted within the last 14 days, matching `/scrape` Step 1b.3.\n"
     },
     "/api/integrations": {
@@ -1289,11 +1406,11 @@
       "photo_url": "",
       "master_cv": {
         "md_exists": true,
-        "docx_exists": true,
+        "docx_exists": false,
         "word_count": 363,
         "updated_at": "2026-12-22 15:20",
         "md_url": "/download/profile/master_cv.md",
-        "docx_url": "/download/profile/master_cv.docx"
+        "docx_url": ""
       }
     },
     "/api/profile/master_cv": {
@@ -1301,20 +1418,20 @@
       "content": "# ALEX RIVERA\n**Senior Product Manager | Payments Platforms, Merchant Acquiring & Agentic AI**\nSan Francisco, CA  |  +1 (555) 014-2890  |  alex.rivera.demo@example.com  |  linkedin.com/in/alex-rivera-pm-demo\n\n---\n\n## PROFESSIONAL SUMMARY\nSenior Product Manager with 14 years in payments technology (nearly 10 years in product management) across global acquiring platforms and enterprise merchant processing. Proven track record shipping high-throughput settlement rails (65K TPS), contributing to $30M in net revenue across six regional payment schemes, and delivering production agentic AI validation systems.\n\n## CORE COMPETENCIES\n- **Payments & Acquiring:** Merchant Acquiring, Clearing & Settlement, Domestic & Card Schemes, ISO 8583 / ISO 20022, Payment Gateways\n- **AI & Automation:** Agentic AI Workflows, Shadow-Mode Evaluation, Human-in-the-Loop Controls, RPA & Automated Validation\n- **Product Leadership:** RICE Prioritization, PRDs, Cross-Functional Delivery (4 Scrum Teams), Regulatory & Risk Alignment (UDAAP)\n\n## PROFESSIONAL EXPERIENCE\n\n### PayGrid \u2014 Global Acquiring Platform | San Francisco, CA\n#### **Senior Product Manager (Level L6)**\n*January 2025 \u2013 September 2026*\n- **Agentic AI Validation (0-to-1):** Led a Claude-based transaction-validation system with shadow-mode evaluation frameworks protecting deterministic controls; prevented $7.5M in high-risk exposure in one week of live traffic (p95 <1.2s; TTFT <350ms).\n- **Regional Scheme Expansion:** Contributed to $30M in net revenue by launching six regional payment schemes across EMEA and APAC.\n- **High-Throughput Settlement:** Owned the self-service settlement platform serving 400+ acquiring partners at up to 65K TPS within a 24-hour SLA.\n- **Operational Resilience:** Protected $9.2M in transaction revenue exposure as SME escalation lead on P1/SWAT incidents.\n- **Regulatory Governance:** Resolved UDAAP and fair-lending concerns by pivoting from a fully automated rule engine to a human-in-the-loop review model.\n\n### FinCore Systems \u2014 Enterprise Merchant Processing | Product Manager & Certification Lead\n*Jan 2013 \u2013 Sep 2021 | Austin, TX*\n- **Automated Transaction Validator:** Built an 8-bot RPA validation suite reducing 300 analyst-hours/day to a 1-hour automated run, protecting an estimated $11M in processing accuracy.\n- **Team & Delivery Leadership:** Led a 12-member cross-functional team of product analysts and QA specialists across Austin and Chicago, cutting certification cycles by 40%.\n\n## EDUCATION & CERTIFICATIONS\n- **B.S. in Computer Science** \u2014 State University\n- **Certified Scrum Product Owner (CSPO)**\n- **2x PayGrid Excellence Award** (2024, 2025)\n",
       "info": {
         "md_exists": true,
-        "docx_exists": true,
+        "docx_exists": false,
         "word_count": 363,
         "updated_at": "2026-12-22 15:20",
         "md_url": "/download/profile/master_cv.md",
-        "docx_url": "/download/profile/master_cv.docx"
+        "docx_url": ""
       }
     },
     "/api/applications": [
       {
-        "slug": "plaid-senior-product-manager-ag",
-        "company": "Plaid",
-        "role": "Senior Product Manager, Agentic Risk AI",
+        "slug": "example-co-a-senior-product-manager-pl",
+        "company": "Example Co. A",
+        "role": "Senior Product Manager, Platform",
         "location": "San Francisco, CA",
-        "score": 7.6,
+        "score": 7.0,
         "status": "applied",
         "applied_date": "",
         "salary_benchmark": {
@@ -1332,15 +1449,15 @@
           "approx_usd_k": 258,
           "expectation_fit": "Exceeds $200k Target",
           "meets_senior_bar": true,
-          "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Plaid%20Senior%20Product%20Manager",
-          "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Plaid%20Senior%20Product%20Manager",
-          "levels_url": "https://www.levels.fyi/companies?search=Plaid"
+          "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Example%20Co.%20A%20Senior%20Product%20Manager",
+          "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Example%20Co.%20A%20Senior%20Product%20Manager",
+          "levels_url": "https://www.levels.fyi/companies?search=Example%20Co.%20A"
         },
         "url_prefix": "/download/applications",
         "files": [
           "application_answers.md",
           "cover_note.md",
-          "CV_Plaid_Senior_Product_Manager_Ag_2026-12-22.docx",
+          "CV_Example_Co_A_Senior_Product_Manager_Pl_2026-12-22.docx",
           "fit.md",
           "jd.md",
           "meta.json",
@@ -1350,58 +1467,7 @@
           "pre_submit_check.md",
           "resume.md"
         ],
-        "docx": "CV_Plaid_Senior_Product_Manager_Ag_2026-12-22.docx",
-        "has_resume": true,
-        "has_cover_note": true,
-        "has_fit": true,
-        "has_outreach": true,
-        "has_answers": true,
-        "has_quality_check": true,
-        "has_panel_review": true,
-        "has_portal_descriptions": true
-      },
-      {
-        "slug": "stripe-staff-product-manager-pay",
-        "company": "Stripe",
-        "role": "Staff Product Manager, Payments Core",
-        "location": "San Francisco, CA",
-        "score": 7.9,
-        "status": "applied",
-        "applied_date": "",
-        "salary_benchmark": {
-          "stated_in_jd": null,
-          "source_type": "market_estimate",
-          "source_basis": "Levels.fyi / Glassdoor Market Est.",
-          "region": "US",
-          "level_key": "staff",
-          "level_label": "Staff / Principal PM",
-          "tier_label": "US Market (USD)",
-          "range_display": "$308k \u2013 $494k",
-          "avg_display": "Avg ~$401k",
-          "split_note": "Staff PM TC (base $210-260k + RSU)",
-          "base_pct_est": 56,
-          "approx_usd_k": 401,
-          "expectation_fit": "Exceeds $200k Target",
-          "meets_senior_bar": true,
-          "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Stripe%20Product%20Manager",
-          "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Stripe%20Product%20Manager",
-          "levels_url": "https://www.levels.fyi/companies?search=Stripe"
-        },
-        "url_prefix": "/download/applications",
-        "files": [
-          "application_answers.md",
-          "cover_note.md",
-          "CV_Stripe_Staff_Product_Manager_Pay_2026-12-22.docx",
-          "fit.md",
-          "jd.md",
-          "meta.json",
-          "outreach.md",
-          "panel_review.md",
-          "portal_descriptions.md",
-          "pre_submit_check.md",
-          "resume.md"
-        ],
-        "docx": "CV_Stripe_Staff_Product_Manager_Pay_2026-12-22.docx",
+        "docx": "CV_Example_Co_A_Senior_Product_Manager_Pl_2026-12-22.docx",
         "has_resume": true,
         "has_cover_note": true,
         "has_fit": true,
@@ -1414,45 +1480,45 @@
     ],
     "/api/applications/history": [],
     "/api/prep/brief": {
-      "company": "Stripe",
-      "role": "Staff Product Manager",
+      "company": "Example Co. A",
+      "role": "Senior Product Manager",
       "questions": [
         {
           "id": "q1",
-          "category": "Agentic AI in Production (0 to 1)",
-          "question": "How have you designed evaluation frameworks and deterministic guardrails when putting LLMs/agents into regulated payment workflows like Stripe?",
-          "star_hook": "0-to-1 Claude transaction-validation system with shadow-mode evals protecting deterministic controls: prevented $7.5M high-risk exposure in 1 week (p95 <1.2s, TTFT <350ms)."
+          "category": "Applied AI in Production (0 to 1)",
+          "question": "How have you designed evaluation frameworks and deterministic guardrails when putting LLMs/agents into regulated workflows like Example Co. A?",
+          "star_hook": "AI workflow automation with shadow-mode evaluation and human-in-the-loop guardrails."
         },
         {
           "id": "q2",
           "category": "Product Sense & Platform Scale",
-          "question": "How would you approach modernizing a legacy payment processing & settlement platform at Stripe?",
-          "star_hook": "6 domestic schemes ($30M net rev contribution); 65K TPS self-service settlement platform (400+ banks, 24h SLA, 8 FTEs regular / 15 peak removed); 5-microservice split (~85% monolith logic)."
+          "question": "How would you approach modernizing a legacy processing & settlement platform at Example Co. A?",
+          "star_hook": "Cross-functional platform migration from monolith to modular services with 24h SLA."
         },
         {
           "id": "q3",
           "category": "Operational Automation & Delivery Velocity",
-          "question": "Tell me about a time you identified a massive recurring operational bottleneck and automated it at scale.",
-          "star_hook": "FinCore Automated Transaction Validator (8 bots): 300 analyst-hours/day -> 1h run, -57% cycles, 25 of 30 analysts moved to Project Lead roles; Visa Claude workflows cut schedules ~50% (~10 FTEs in Jira)."
+          "question": "Tell me about a time you identified a recurring operational bottleneck and automated it at scale.",
+          "star_hook": "Automated validation pipeline reducing manual review cycles by >50%."
         },
         {
           "id": "q4",
-          "category": "Crisis / Escalation & Revenue Protection",
-          "question": "How do you handle severe P1 production failures or SWAT escalations that threaten merchant revenue?",
-          "star_hook": "$9.2M PayGrid protection (automated settlement regeneration), estimated $11M FinCore protection, $1.5M recovery in ~1 month (auth-to-settlement code gap), Quick Chip 68% -> 95% in 6 weeks."
+          "category": "Crisis / Escalation & Reliability",
+          "question": "How do you handle severe P1 production incidents or escalations that threaten customer SLAs?",
+          "star_hook": "Enterprise SLA & incident resilience: automated recovery and post-incident safeguards."
         },
         {
           "id": "q5",
           "category": "Regulatory Trade-Off & Influence Without Authority",
           "question": "Tell me about a compliance pivot or a time you drove a high-stakes launch outside your direct authority.",
-          "star_hook": "UDAAP/fair-lending pivot to hybrid MVP (0 escalations); Apple Pay India RBI data-center readiness (0 pilot errors); stepped in on Acquirer Onboarding Platform (400+ banks, +25% speed)."
+          "star_hook": "Zero-to-one partner onboarding redesign with compliance sign-off and zero escalations."
         }
       ]
     },
     "/api/prep/deepdive": {
-      "company": "Stripe",
-      "role": "Staff Product Manager",
-      "elevator_pitch_60s": "I am a Senior Product Manager with almost 14 years in payments technology, nearly 10 in product management, across PayGrid (Global Payments Platform, Level L6) and FinCore Systems (Merchant Processing). Most recently at PayGrid, I contributed to $30M in net revenue by bringing six domestic schemes onto the platform, owned the roadmap for a self-service settlement platform serving 400+ acquiring banks at up to 65K TPS within a 24-hour SLA, and led a 0-to-1 Claude transaction-validation system with shadow-mode evaluation frameworks that prevented $7.5M in high-risk exposure in one week (p95 <1.2s). Two-time PayGrid Excellence Award winner, FinCore Top Performer six years running, and CSPO\u2014and that blend of regulated rails and applied AI delivery is exactly what excites me about Stripe.",
+      "company": "Example Co. A",
+      "role": "Senior Product Manager",
+      "elevator_pitch_60s": "I am a Senior Product Manager with almost 14 years in payments technology, nearly 10 in product management, across PayGrid (Global Payments Platform, Level L6) and FinCore Systems (Merchant Processing). Most recently at PayGrid, I contributed to $30M in net revenue by bringing six domestic schemes onto the platform, owned the roadmap for a self-service settlement platform serving 400+ acquiring banks at up to 65K TPS within a 24-hour SLA, and led a 0-to-1 Claude transaction-validation system with shadow-mode evaluation frameworks that prevented $7.5M in high-risk exposure in one week (p95 <1.2s). Two-time PayGrid Excellence Award winner, FinCore Top Performer six years running, and CSPO\u2014and that blend of regulated rails and applied AI delivery is exactly what excites me about Example Co. A.",
       "perceived_risks_and_mitigations": [
         {
           "risk": "Enterprise network background (PayGrid/FinCore) vs fast-moving fintech execution.",
@@ -1468,8 +1534,8 @@
         }
       ],
       "questions_to_ask_them": [
-        "How does Stripe balance regulatory compliance (e.g. RBI/UDAAP/scheme mandates) against speed-to-market on payment rail launches?",
-        "What is the highest-leverage bottleneck in Stripe's settlement, reconciliation, or merchant onboarding flow today?",
+        "How does Example Co. A balance regulatory compliance (e.g. RBI/UDAAP/scheme mandates) against speed-to-market on payment rail launches?",
+        "What is the highest-leverage bottleneck in Example Co. A's settlement, reconciliation, or merchant onboarding flow today?",
         "How does your team design evaluation frameworks and deterministic guardrails when putting LLMs/agents into regulated payment workflows?",
         "What does strong Senior PM impact look like in the first 90 days on this product area?"
       ]
@@ -1499,7 +1565,7 @@
               "id": "rtw",
               "label": "Right to Work (RTW)",
               "prompt": "Are you eligible to work in [country] without sponsorship?",
-              "your_answer": "I am an Indian citizen based in Bengaluru. For India-based roles, no sponsorship is needed. For roles in UAE, UK, Singapore, or the US, I would require employer visa sponsorship \u2014 I am open to discussing timelines and support requirements.",
+              "your_answer": "Authorized to work in the primary target region; open to discussing relocation or remote arrangements as needed.",
               "tip": "Never say 'I think so' \u2014 be precise about which countries need sponsorship."
             },
             {
@@ -1543,22 +1609,22 @@
     },
     "/api/interview/triple_a": {
       "framework": "Triple-A: Acknowledgement \u2192 Action \u2192 Accountability",
-      "company": "Stripe",
-      "role": "Staff Product Manager",
+      "company": "Example Co. A",
+      "role": "Senior Product Manager",
       "sections": [
         {
           "id": "acknowledgement",
           "label": "A1 \u2014 Acknowledgement",
           "icon": "\ud83e\udd1d",
           "guidance": "Open by acknowledging market conditions and thanking them for the opportunity. This disarms defensiveness and shows emotional intelligence.",
-          "draft": "Thank you for the opportunity to be considered for the Staff Product Manager role at Stripe. I know the hiring bar for senior product roles \u2014 especially in fintech and applied AI \u2014 is high, and I appreciate you taking the time."
+          "draft": "Thank you for the opportunity to be considered for the Senior Product Manager role at Example Co. A. I know the hiring bar for senior product roles \u2014 especially in fintech and applied AI \u2014 is high, and I appreciate you taking the time."
         },
         {
           "id": "action",
           "label": "A2 \u2014 Action",
           "icon": "\ud83c\udfaf",
           "guidance": "State 3 clear, grounded delivery points you will own in the first 90\u2013180 days. Each should map to a verified achievement from your CV.",
-          "draft": "Here is what I will deliver at Stripe:\n\n1. **Deep discovery first (Days 1\u201330):** I will map the full payment flow \u2014 authorisation, clearing, settlement, exceptions \u2014 interview 10+ internal and external stakeholders, and produce a written problem statement with prioritised gaps. No roadmap before the diagnosis.\n\n2. **Quick win that builds trust (Days 30\u201360):** I will identify one high-pain, low-risk operational automation or compliance gap \u2014 the kind I have fixed before (e.g. self-service settlement reducing 8 FTEs, +25% onboarding speed) \u2014 and ship it with measurable before/after metrics.\n\n3. **Roadmap with executive alignment (Days 60\u201390):** I will present a RICE-prioritised 12-month roadmap with VP-level sign-off, linking each initiative to revenue, risk reduction, or operational savings \u2014 grounded in numbers, not themes."
+          "draft": "Here is what I will deliver at Example Co. A:\n\n1. **Deep discovery first (Days 1\u201330):** I will map the full payment flow \u2014 authorisation, clearing, settlement, exceptions \u2014 interview 10+ internal and external stakeholders, and produce a written problem statement with prioritised gaps. No roadmap before the diagnosis.\n\n2. **Quick win that builds trust (Days 30\u201360):** I will identify one high-pain, low-risk operational automation or compliance gap \u2014 the kind I have fixed before (e.g. self-service settlement reducing 8 FTEs, +25% onboarding speed) \u2014 and ship it with measurable before/after metrics.\n\n3. **Roadmap with executive alignment (Days 60\u201390):** I will present a RICE-prioritised 12-month roadmap with VP-level sign-off, linking each initiative to revenue, risk reduction, or operational savings \u2014 grounded in numbers, not themes."
         },
         {
           "id": "accountability",
@@ -1570,11 +1636,11 @@
       ]
     },
     "/api/interview/follow_up_draft": {
-      "company": "Stripe",
-      "role": "Staff Product Manager",
+      "company": "Example Co. A",
+      "role": "Senior Product Manager",
       "interviewer": "Hiring Team",
-      "email_draft": "Subject: Thank You \u2014 Staff Product Manager Interview | Alex Rivera\n\nHi Hiring Team,\n\nThank you for the time today. I genuinely enjoyed the conversation \u2014 particularly [INSERT: one specific topic or question from the interview that energised you].\n\nA quick follow-up point I wanted to leave with you: [INSERT: one crisp proof point or clarification you wish you had said more clearly].\n\nI remain very interested in Staff Product Manager at Stripe and believe my background in [payments rails / agentic AI / platform scale] maps directly to what your team is building.\n\nHappy to send any additional material or take a follow-up call at your convenience.\n\nBest regards,\nAlex Rivera\n+1 (555) 014-2890 | alex.rivera.demo@example.com | https://linkedin.com/in/alex-rivera-pm-demo",
-      "linkedin_draft": "Hi Hiring, thanks for the conversation today about the Staff Product Manager role at Stripe. I appreciated your insight on [INSERT: specific topic]. Looking forward to next steps \u2014 feel free to connect if it would be useful. Best, Alex",
+      "email_draft": "Subject: Thank You \u2014 Senior Product Manager Interview | Alex Rivera\n\nHi Hiring Team,\n\nThank you for the time today. I genuinely enjoyed the conversation \u2014 particularly [INSERT: one specific topic or question from the interview that energised you].\n\nA quick follow-up point I wanted to leave with you: [INSERT: one crisp proof point or clarification you wish you had said more clearly].\n\nI remain very interested in Senior Product Manager at Example Co. A and believe my background in [payments rails / agentic AI / platform scale] maps directly to what your team is building.\n\nHappy to send any additional material or take a follow-up call at your convenience.\n\nBest regards,\nAlex Rivera\n+1 (555) 014-2890 | alex.rivera.demo@example.com | https://linkedin.com/in/alex-rivera-pm-demo",
+      "linkedin_draft": "Hi Hiring, thanks for the conversation today about the Senior Product Manager role at Example Co. A. I appreciated your insight on [INSERT: specific topic]. Looking forward to next steps \u2014 feel free to connect if it would be useful. Best, Alex",
       "tips": [
         "Send the email within 2 hours of the interview \u2014 same day is best.",
         "Personalise the [INSERT] placeholders before sending \u2014 generic thank-yous are obvious.",
@@ -1586,13 +1652,13 @@
   },
   "post": {
     "/api/jobs/score": {
-      "score": 7.9,
-      "rank_score": 77,
-      "rank_verdict": "Strong Fit",
-      "verdict": "STRETCH APPLY",
-      "is_stretch": true,
-      "role_tier": "Stretch Role",
-      "company_level_hint": "Stripe: Target Senior PM or Staff PM (payments/acquiring/platform).",
+      "score": 7.0,
+      "rank_score": 72,
+      "rank_verdict": "Good Fit",
+      "verdict": "APPLY",
+      "is_stretch": false,
+      "role_tier": "Core Target",
+      "company_level_hint": "Target Senior PM (PayGrid L6 equivalent); Staff/Principal/Lead as selective stretch.",
       "sponsorship": "UNVERIFIED",
       "gates": {
         "eligibility_gate": "FLAG",
@@ -1609,16 +1675,16 @@
         "hidden_blocks_count": 0
       },
       "breakdown": {
-        "domain_match": 9.2,
-        "seniority_match": 7.8,
+        "domain_match": 4.9,
+        "seniority_match": 9.8,
         "technical_ai_depth": 6.0,
         "measurable_impact": 9.4,
         "location_sponsorship": 6.2,
         "weighted_100": {
           "technical": 60,
-          "experience": 92,
+          "experience": 49,
           "behavioral": 89,
-          "career": 74
+          "career": 93
         }
       },
       "match_table": [
@@ -1639,12 +1705,9 @@
         }
       ],
       "red_flags": [
-        "Stretch Level Alert: JD targets Staff/Principal/Lead/Group PM/Director; Alex's Visa standing is I6 Senior PM (no formal direct reports at PayGrid). Treat as selective stretch.",
         "Visa sponsorship unverified in posting text"
       ],
-      "gap_questions": [
-        "This role is Staff/Director/Lead level (Stretch Application). Confirm you want to proceed with executive/IC-platform positioning?"
-      ],
+      "gap_questions": [],
       "proof_points": [
         "Contributed to $30M in net revenue by bringing six domestic schemes (KSA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit) onto PayGrid Core.",
         "Led a 0-to-1 Claude-based agentic transaction-validation system with shadow-mode evaluation frameworks protecting deterministic controls, preventing $7.5M in high-risk exposure in one week of live data (p95 <1.2s; TTFT <350ms).",
@@ -1656,13 +1719,7 @@
         "Visa Sponsorship UNVERIFIED for San Francisco, CA: confirm relocation support early."
       ],
       "matched_keywords": [
-        "acquiring",
         "ai",
-        "clearing",
-        "merchant",
-        "payment",
-        "risk",
-        "scheme",
         "settlement"
       ],
       "salary_benchmark": {
@@ -1670,42 +1727,42 @@
         "source_type": "market_estimate",
         "source_basis": "Levels.fyi / Glassdoor Market Est.",
         "region": "US",
-        "level_key": "staff",
-        "level_label": "Staff / Principal PM",
+        "level_key": "senior",
+        "level_label": "Senior / Lead PM",
         "tier_label": "US Market (USD)",
-        "range_display": "$308k \u2013 $494k",
-        "avg_display": "Avg ~$401k",
-        "split_note": "Staff PM TC (base $210-260k + RSU)",
-        "base_pct_est": 56,
-        "approx_usd_k": 401,
+        "range_display": "$205k \u2013 $310k",
+        "avg_display": "Avg ~$258k",
+        "split_note": "Top-tier US fintech TC + RSUs",
+        "base_pct_est": 64,
+        "approx_usd_k": 258,
         "expectation_fit": "Exceeds $200k Target",
         "meets_senior_bar": true,
-        "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Stripe%20Product%20Manager",
-        "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Stripe%20Product%20Manager",
-        "levels_url": "https://www.levels.fyi/companies?search=Stripe"
+        "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Example%20Co.%20A%20Senior%20Product%20Manager",
+        "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Example%20Co.%20A%20Senior%20Product%20Manager",
+        "levels_url": "https://www.levels.fyi/companies?search=Example%20Co.%20A"
       },
       "referral_links": {
-        "recruiter_search_url": "https://www.linkedin.com/search/results/people/?keywords=Stripe%20recruiter&origin=GLOBAL_SEARCH_HEADER",
-        "peer_search_url": "https://www.linkedin.com/search/results/people/?keywords=Stripe%20Staff%20Product%20Manager&origin=GLOBAL_SEARCH_HEADER"
+        "recruiter_search_url": "https://www.linkedin.com/search/results/people/?keywords=Example%20Co.%20A%20recruiter&origin=GLOBAL_SEARCH_HEADER",
+        "peer_search_url": "https://www.linkedin.com/search/results/people/?keywords=Example%20Co.%20A%20Senior%20Product%20Manager%20Platform&origin=GLOBAL_SEARCH_HEADER"
       }
     },
     "/api/jobs/scrutinize": {
-      "company": "Stripe",
-      "role": "Staff Product Manager",
+      "company": "Example Co. A",
+      "role": "Senior Product Manager, Platform",
       "location": "San Francisco, CA",
       "job_url": "",
-      "elapsed_ms": 3,
+      "elapsed_ms": 2,
       "archetype": "Applied AI + Payments Platform PM",
       "recommended_variant": "Payments, Acquiring & Core Rails Specialist (Master CV #1)",
-      "global_score_5": 4.14,
+      "global_score_5": 4.28,
       "career_ops_band": "Apply (4.0\u20134.39)",
       "final_decision": "Apply",
-      "bar_vote": "INCLINED (STRETCH)",
+      "bar_vote": "INCLINED",
       "evidence_confidence": "Low",
-      "fit_score_10": 7.9,
-      "rank_score_100": 77,
-      "rank_verdict": "Strong Fit",
-      "verdict_lead": "Apply. Apply (4.0\u20134.39) \u2014 Bar Raiser Vote: INCLINED (STRETCH) (Rank Rubric 77/100, Block G: Proceed with Caution).",
+      "fit_score_10": 7.0,
+      "rank_score_100": 72,
+      "rank_verdict": "Good Fit",
+      "verdict_lead": "Apply. Apply (4.0\u20134.39) \u2014 Bar Raiser Vote: INCLINED (Rank Rubric 72/100, Block G: Proceed with Caution).",
       "block_g": {
         "gates": {
           "eligibility_gate": "FLAG",
@@ -1723,7 +1780,7 @@
           "Cross-functional coordination cadence": true
         },
         "clarity_score": 2,
-        "word_count": 29,
+        "word_count": 17,
         "legitimacy_tier": "Proceed with Caution",
         "signals": [
           {
@@ -1734,12 +1791,12 @@
           {
             "signal": "Hiring Entity / Agency Check",
             "weight": "Positive",
-            "finding": "Direct employer posting (Stripe)."
+            "finding": "Direct employer posting (Example Co. A)."
           },
           {
             "signal": "JD Substance & Role Clarity",
             "weight": "Concerning",
-            "finding": "Brief or incomplete JD (29 words); fetch full posting or ask recruiter for full scope."
+            "finding": "Brief or incomplete JD (17 words); fetch full posting or ask recruiter for full scope."
           },
           {
             "signal": "Employment Classification",
@@ -1763,15 +1820,8 @@
       "requirements_matrix": [
         {
           "band": "high (structural)",
-          "requirement": "Payments / Acquiring Platform Scale",
-          "jd_quote": "We are seeking a Senior Product Manager to lead global merchant acquiring, clearing, and high-throughput settlement rails (50K+ TPS), launching regional payment schemes and building AI-assisted risk validation controls.",
-          "evidence": "Contributed to $30M net revenue across 6 domestic schemes on Visa PayGrid Core/VPC; 400+ acquiring banks.",
-          "strength": "Strong"
-        },
-        {
-          "band": "high (structural)",
           "requirement": "Clearing, Settlement & Protocol Rails",
-          "jd_quote": "Matched keyword 'clearing' in role/JD text.",
+          "jd_quote": "Seeking a Senior Product Manager to lead platform settlement workflows, AI-assisted validation controls, and cross-functional engineering delivery.",
           "evidence": "Owned self-service settlement platform (65K TPS, 24h SLA, removing 8 FTEs regular / 15 peak); split ~85% monolith into 5 microservices; 100% BASE II compliance.",
           "strength": "Strong"
         },
@@ -1784,16 +1834,9 @@
         },
         {
           "band": "high (structural)",
-          "requirement": "Regulatory Compliance, Tokenisation & Risk",
-          "jd_quote": "Matched keyword 'risk' in role/JD text.",
-          "evidence": "Grew EU COF/MIT/CIT token volume +25%; resolved UDAAP/fair-lending via hybrid MVP (0 escalations); handled Apple Pay India RBI data-center readiness (0 pilot errors).",
-          "strength": "Strong"
-        },
-        {
-          "band": "high (structural)",
-          "requirement": "Cross-Border & Multi-Market Payments",
-          "jd_quote": "Matched keyword 'global' in role/JD text.",
-          "evidence": "Owned 6 domestic schemes (KSA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit), EFTPOS/MADA co-brand routing, SMCC Japan (6 wks -> 2 wks), and +13 EU acquirers.",
+          "requirement": "Senior PM Discovery, RICE & Stakeholder Execution",
+          "jd_quote": "Matched keyword 'cross-functional' in role/JD text.",
+          "evidence": "Prioritised RICE roadmap for 4 scrum teams (~24 people) with VP sign-off; led 12 direct reports at FinCore; CSPO & 2x PayGrid Excellence Award winner.",
           "strength": "Strong"
         }
       ],
@@ -1805,9 +1848,9 @@
           "subtitle": "Keyword coverage, hard knockout rules & DOCX parseability (modes/ats.md)",
           "score_5": 4.4,
           "status": "PASS",
-          "headline": "100% JD keyword coverage across 6 detected domain terms \u2022 Single-column DOCX clean.",
+          "headline": "100% JD keyword coverage across 2 detected domain terms \u2022 Single-column DOCX clean.",
           "strengths": [
-            "Matched JD keywords (6): acquiring, settlement, clearing, merchant, ai, risk.",
+            "Matched JD keywords (2): settlement, ai.",
             "DOCX pipeline preserves single-column ATS structure, standard headings, email in body, and avoids employer-in-role title distortion.",
             "Experience (~14 yrs total / ~10 yrs PM) & CSPO satisfy typical Senior PM screening filters."
           ],
@@ -1825,16 +1868,15 @@
           "persona": "HR / Recruiter",
           "emoji": "\ud83d\udc64",
           "subtitle": "10-second scan: level band, work authorization, career narrative & comp clarity",
-          "score_5": 3.4,
+          "score_5": 3.9,
           "status": "CONDITIONAL",
-          "headline": "Stretch Level Alert: Director/GPM vs PayGrid L6 home base",
+          "headline": "Target Level Fit (PayGrid L6 -> Senior/Staff PM)",
           "strengths": [
             "Marquee brand progression: PayGrid (L6 PM, 2x PayGrid Excellence Award 2024 & 2025) + FinCore Systems (Top Performer 2013\u20132018; ~14 yrs payments, ~10 yrs PM).",
             "Location & Work Auth: Abroad role: verify visa sponsorship | English working language.",
-            "Compensation unstated in JD (verify fixed vs bonus/equity on recruiter call). Probable Market Range (Levels.fyi / Glassdoor Market Est.): Avg ~$401k \u2022 $308k \u2013 $494k (Staff PM TC (base $210-260k + RSU))."
+            "Compensation unstated in JD (verify fixed vs bonus/equity on recruiter call). Probable Market Range (Levels.fyi / Glassdoor Market Est.): Avg ~$258k \u2022 $205k \u2013 $310k (Top-tier US fintech TC + RSUs)."
           ],
           "concerns": [
-            "Stretch Level Alert: JD targets Staff/Principal/Lead/Group PM/Director; Alex's Visa standing is I6 Senior PM (no formal direct reports at PayGrid). Treat as selective stretch.",
             "Visa sponsorship unverified in posting text",
             "Career Break - Professional Development (Oct 2026 - Present): Framed proactively on Master CV with 3 completed applied-AI certifications; never mention restructuring/layoff on paper."
           ],
@@ -1852,9 +1894,9 @@
           "persona": "Tech Lead / Architect",
           "emoji": "\u2699\ufe0f",
           "subtitle": "Architecture depth, API/protocol rigor & strict tool-of-trade boundaries",
-          "score_5": 4.4,
+          "score_5": 4.2,
           "status": "PASS",
-          "headline": "Strong technical PM credibility (2 rail/arch matches, 1 AI/automation signals).",
+          "headline": "Strong technical PM credibility (1 rail/arch matches, 1 AI/automation signals).",
           "strengths": [
             "Rare protocol-level PM depth: ISO 8583/20022, BASE I/II, SMS/DMS, STIP, EMV 3DS 2.x/SCA, BIN routing (EFTPOS/MADA), COF/MIT/CIT.",
             "Proven modernization & scale: 65K TPS self-service settlement platform (400+ acquirers, 24h SLA) + 5-microservice roadmap (~85% monolith logic).",
@@ -1879,7 +1921,7 @@
           "persona": "Hiring Manager",
           "emoji": "\ud83c\udfaf",
           "subtitle": "Role archetype fit, 0->1 product discovery, roadmap ownership & positioning strategy",
-          "score_5": 4.4,
+          "score_5": 4.7,
           "status": "PASS",
           "headline": "Archetype: Applied AI + Payments Platform PM \u2022 Recommended CV: Payments, Acquiring & Core Rails Specialist (Master CV #1)",
           "strengths": [
@@ -1905,9 +1947,9 @@
           "persona": "Bar Raiser",
           "emoji": "\u2696\ufe0f",
           "subtitle": "Independent skeptic: attribution audit, gap stress-test, evidence confidence & final bar vote",
-          "score_5": 4.1,
-          "status": "INCLINED (STRETCH)",
-          "headline": "Bar Vote: INCLINED (STRETCH) \u2022 Global Score: 4.14/5 (Apply (4.0\u20134.39)) \u2022 Evidence: Low",
+          "score_5": 4.3,
+          "status": "INCLINED",
+          "headline": "Bar Vote: INCLINED \u2022 Global Score: 4.28/5 (Apply (4.0\u20134.39)) \u2022 Evidence: Low",
           "strengths": [
             "Evidence Confidence: Low \u2014 grounded strictly in canonical Master CV & candidate-facts.md (no unverified metrics or tool-of-trade inflation).",
             "Strongest defensible anchors: $30M net rev contribution (6 domestic schemes), $7.5M agentic AI validation (1 wk live data, p95 <1.2s), 65K TPS self-service settlement (400+ acquirers), ~50% faster Claude delivery (~10 FTEs in Jira)."
@@ -1954,7 +1996,7 @@
           "step": 2,
           "agent": "Pass-1 JD Extractor (Block B)",
           "status": "DONE",
-          "summary": "Extracted 5 verbatim-anchored requirements before CV matching (0 gaps, 0 partial)."
+          "summary": "Extracted 3 verbatim-anchored requirements before CV matching (0 gaps, 0 partial)."
         },
         {
           "step": 3,
@@ -1966,19 +2008,19 @@
           "step": 4,
           "agent": "HR / Recruiter Agent",
           "status": "CONDITIONAL",
-          "summary": "3.4/5 \u2014 Level: Stretch | Auth: UNVERIFIED."
+          "summary": "3.9/5 \u2014 Level: Target I6 | Auth: UNVERIFIED."
         },
         {
           "step": 5,
           "agent": "Tech Lead Agent",
           "status": "PASS",
-          "summary": "4.4/5 \u2014 2 protocol/rails hits, 1 AI signals; tool-of-trade boundary enforced."
+          "summary": "4.2/5 \u2014 1 protocol/rails hits, 1 AI signals; tool-of-trade boundary enforced."
         },
         {
           "step": 6,
           "agent": "Hiring Manager & Bar Raiser Panel",
-          "status": "INCLINED (STRETCH)",
-          "summary": "Archetype: Applied AI + Payments Platform PM (4.4/5) -> Final Bar Vote: INCLINED (STRETCH) | Global Score: 4.14/5 (Apply)."
+          "status": "INCLINED",
+          "summary": "Archetype: Applied AI + Payments Platform PM (4.7/5) -> Final Bar Vote: INCLINED | Global Score: 4.28/5 (Apply)."
         }
       ],
       "bar_probes": [
@@ -2000,28 +2042,28 @@
         "source_type": "market_estimate",
         "source_basis": "Levels.fyi / Glassdoor Market Est.",
         "region": "US",
-        "level_key": "staff",
-        "level_label": "Staff / Principal PM",
+        "level_key": "senior",
+        "level_label": "Senior / Lead PM",
         "tier_label": "US Market (USD)",
-        "range_display": "$308k \u2013 $494k",
-        "avg_display": "Avg ~$401k",
-        "split_note": "Staff PM TC (base $210-260k + RSU)",
-        "base_pct_est": 56,
-        "approx_usd_k": 401,
+        "range_display": "$205k \u2013 $310k",
+        "avg_display": "Avg ~$258k",
+        "split_note": "Top-tier US fintech TC + RSUs",
+        "base_pct_est": 64,
+        "approx_usd_k": 258,
         "expectation_fit": "Exceeds $200k Target",
         "meets_senior_bar": true,
-        "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Stripe%20Product%20Manager",
-        "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Stripe%20Product%20Manager",
-        "levels_url": "https://www.levels.fyi/companies?search=Stripe"
+        "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Example%20Co.%20A%20Senior%20Product%20Manager",
+        "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Example%20Co.%20A%20Senior%20Product%20Manager",
+        "levels_url": "https://www.levels.fyi/companies?search=Example%20Co.%20A"
       },
       "fit_data": {
-        "score": 7.9,
-        "rank_score": 77,
-        "rank_verdict": "Strong Fit",
-        "verdict": "STRETCH APPLY",
-        "is_stretch": true,
-        "role_tier": "Stretch Role",
-        "company_level_hint": "Stripe: Target Senior PM or Staff PM (payments/acquiring/platform).",
+        "score": 7.0,
+        "rank_score": 72,
+        "rank_verdict": "Good Fit",
+        "verdict": "APPLY",
+        "is_stretch": false,
+        "role_tier": "Core Target",
+        "company_level_hint": "Target Senior PM (PayGrid L6 equivalent); Staff/Principal/Lead as selective stretch.",
         "sponsorship": "UNVERIFIED",
         "gates": {
           "eligibility_gate": "FLAG",
@@ -2038,16 +2080,16 @@
           "hidden_blocks_count": 0
         },
         "breakdown": {
-          "domain_match": 9.2,
-          "seniority_match": 7.8,
+          "domain_match": 4.9,
+          "seniority_match": 9.8,
           "technical_ai_depth": 6.0,
           "measurable_impact": 9.4,
           "location_sponsorship": 6.2,
           "weighted_100": {
             "technical": 60,
-            "experience": 92,
+            "experience": 49,
             "behavioral": 89,
-            "career": 74
+            "career": 93
           }
         },
         "match_table": [
@@ -2068,12 +2110,9 @@
           }
         ],
         "red_flags": [
-          "Stretch Level Alert: JD targets Staff/Principal/Lead/Group PM/Director; Alex's Visa standing is I6 Senior PM (no formal direct reports at PayGrid). Treat as selective stretch.",
           "Visa sponsorship unverified in posting text"
         ],
-        "gap_questions": [
-          "This role is Staff/Director/Lead level (Stretch Application). Confirm you want to proceed with executive/IC-platform positioning?"
-        ],
+        "gap_questions": [],
         "proof_points": [
           "Contributed to $30M in net revenue by bringing six domestic schemes (KSA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit) onto PayGrid Core.",
           "Led a 0-to-1 Claude-based agentic transaction-validation system with shadow-mode evaluation frameworks protecting deterministic controls, preventing $7.5M in high-risk exposure in one week of live data (p95 <1.2s; TTFT <350ms).",
@@ -2085,13 +2124,7 @@
           "Visa Sponsorship UNVERIFIED for San Francisco, CA: confirm relocation support early."
         ],
         "matched_keywords": [
-          "acquiring",
           "ai",
-          "clearing",
-          "merchant",
-          "payment",
-          "risk",
-          "scheme",
           "settlement"
         ],
         "salary_benchmark": {
@@ -2099,34 +2132,34 @@
           "source_type": "market_estimate",
           "source_basis": "Levels.fyi / Glassdoor Market Est.",
           "region": "US",
-          "level_key": "staff",
-          "level_label": "Staff / Principal PM",
+          "level_key": "senior",
+          "level_label": "Senior / Lead PM",
           "tier_label": "US Market (USD)",
-          "range_display": "$308k \u2013 $494k",
-          "avg_display": "Avg ~$401k",
-          "split_note": "Staff PM TC (base $210-260k + RSU)",
-          "base_pct_est": 56,
-          "approx_usd_k": 401,
+          "range_display": "$205k \u2013 $310k",
+          "avg_display": "Avg ~$258k",
+          "split_note": "Top-tier US fintech TC + RSUs",
+          "base_pct_est": 64,
+          "approx_usd_k": 258,
           "expectation_fit": "Exceeds $200k Target",
           "meets_senior_bar": true,
-          "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Stripe%20Product%20Manager",
-          "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Stripe%20Product%20Manager",
-          "levels_url": "https://www.levels.fyi/companies?search=Stripe"
+          "glassdoor_url": "https://www.google.com/search?q=site%3Aglassdoor.com/Salary%20Example%20Co.%20A%20Senior%20Product%20Manager",
+          "ambitionbox_url": "https://www.google.com/search?q=site%3Aambitionbox.com/salaries%20Example%20Co.%20A%20Senior%20Product%20Manager",
+          "levels_url": "https://www.levels.fyi/companies?search=Example%20Co.%20A"
         },
         "referral_links": {
-          "recruiter_search_url": "https://www.linkedin.com/search/results/people/?keywords=Stripe%20recruiter&origin=GLOBAL_SEARCH_HEADER",
-          "peer_search_url": "https://www.linkedin.com/search/results/people/?keywords=Stripe%20Staff%20Product%20Manager&origin=GLOBAL_SEARCH_HEADER"
+          "recruiter_search_url": "https://www.linkedin.com/search/results/people/?keywords=Example%20Co.%20A%20recruiter&origin=GLOBAL_SEARCH_HEADER",
+          "peer_search_url": "https://www.linkedin.com/search/results/people/?keywords=Example%20Co.%20A%20Senior%20Product%20Manager%20Platform&origin=GLOBAL_SEARCH_HEADER"
         }
       },
-      "markdown": "# career-ops 5-Persona Agentic JD Scrutiny: Stripe \u2013 Staff Product Manager\n\n## Verdict (lead)\n**Apply. Apply (4.0\u20134.39) \u2014 Bar Raiser Vote: INCLINED (STRETCH) (Rank Rubric 77/100, Block G: Proceed with Caution).**\n\n- **Location / Work Auth:** San Francisco, CA \u2014 Abroad role: verify visa sponsorship (`FLAG`)\n- **Language Gate:** English working language (`PASS`)\n- **Role Archetype:** Applied AI + Payments Platform PM\n- **Recommended Master CV:** Payments, Acquiring & Core Rails Specialist (Master CV #1)\n- **Market Salary Benchmark:** Avg ~$401k ($308k \u2013 $494k \u2022 Levels.fyi / Glassdoor Market Est.; Unstated in JD)\n- **Career-Ops Global Score:** **4.14 / 5.0** (Apply (4.0\u20134.39)) | Evidence Confidence: **Low**\n- **Internal Rank Rubric:** 77 / 100 (Strong Fit) | Legacy UI Score: 7.9 / 10\n\n---\n\n## Block G \u2014 Posting Legitimacy & Risk Summary: **Proceed with Caution**\n\n| Signal | Weight | Observation |\n|---|---|---|\n| Geo / Work-Mode Consistency | **Positive** | Location (San Francisco, CA) aligns with body text. |\n| Hiring Entity / Agency Check | **Positive** | Direct employer posting (Stripe). |\n| JD Substance & Role Clarity | **Concerning** | Brief or incomplete JD (29 words); fetch full posting or ask recruiter for full scope. |\n| Employment Classification | **Positive** | Clear full-time / standard employment framing. |\n| AI Claims vs Infrastructure | **Positive** | Consistent technical scope and tooling expectations. |\n| Prompt Injection / Guard | **Positive** | Clean external text (posting_guard passed). |\n\n---\n\n## Pass-1 Requirement Extraction -> Verified Evidence (Block B)\n| Band | Requirement | JD Evidence (Quote) | Grounded Evidence (`candidate-facts.md`) | Fit |\n|---|---|---|---|---|\n| high (structural) | Payments / Acquiring Platform Scale | We are seeking a Senior Product Manager to lead global merchant acquiring, clearing, and high-throughput settl | Contributed to $30M net revenue across 6 domestic schemes on Visa PayGrid Core/VPC; 400+ acquiring banks. | **Strong** |\n| high (structural) | Clearing, Settlement & Protocol Rails | Matched keyword 'clearing' in role/JD text. | Owned self-service settlement platform (65K TPS, 24h SLA, removing 8 FTEs regular / 15 peak); split ~85% monolith into 5 microservices; 100% BASE II compliance. | **Strong** |\n| high (structural) | Applied AI & Agentic Systems in Production | Matched keyword 'ai' in role/JD text. | Led 0-to-1 Claude transaction-validation system ($7.5M exposure prevented in 1 week, shadow-mode evals, p95 <1.2s, TTFT <350ms) + ~50% faster Claude delivery (~10 FTEs in Jira). | **Strong** |\n| high (structural) | Regulatory Compliance, Tokenisation & Risk | Matched keyword 'risk' in role/JD text. | Grew EU COF/MIT/CIT token volume +25%; resolved UDAAP/fair-lending via hybrid MVP (0 escalations); handled Apple Pay India RBI data-center readiness (0 pilot errors). | **Strong** |\n| high (structural) | Cross-Border & Multi-Market Payments | Matched keyword 'global' in role/JD text. | Owned 6 domestic schemes (KSA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit), EFTPOS/MADA co-brand routing, SMCC Japan (6 wks -> 2 wks), and +13 EU acquirers. | **Strong** |\n\n---\n\n## 5-Persona Screening Panel Evaluations\n### \ud83e\udd16 ATS Parser & Filter \u2014 **4.4 / 5** (`PASS`)\n*100% JD keyword coverage across 6 detected domain terms \u2022 Single-column DOCX clean.*\n\n- **Strengths / Passes:**\n  - Matched JD keywords (6): acquiring, settlement, clearing, merchant, ai, risk.\n  - DOCX pipeline preserves single-column ATS structure, standard headings, email in body, and avoids employer-in-role title distortion.\n  - Experience (~14 yrs total / ~10 yrs PM) & CSPO satisfy typical Senior PM screening filters.\n- **Concerns / Risks:**\n  - Zero critical keyword blindspots detected.\n- **Actions / Positioning:**\n  - Mirror exact JD terminology for truth-backed skills (e.g., 'clearing & settlement', 'Payments 2.0 Kafka microservices', 'CI/CD AI workflows') in top Summary.\n  - Keep Visa / FinCore employer blocks cleanly separated without cramming 'FinCore' into job titles unnecessarily unless ATS-parsed cleanly.\n\n### \ud83d\udc64 HR / Recruiter \u2014 **3.4 / 5** (`CONDITIONAL`)\n*Stretch Level Alert: Director/GPM vs PayGrid L6 home base*\n\n- **Strengths / Passes:**\n  - Marquee brand progression: PayGrid (L6 PM, 2x PayGrid Excellence Award 2024 & 2025) + FinCore Systems (Top Performer 2013\u20132018; ~14 yrs payments, ~10 yrs PM).\n  - Location & Work Auth: Abroad role: verify visa sponsorship | English working language.\n  - Compensation unstated in JD (verify fixed vs bonus/equity on recruiter call). Probable Market Range (Levels.fyi / Glassdoor Market Est.): Avg ~$401k \u2022 $308k \u2013 $494k (Staff PM TC (base $210-260k + RSU)).\n- **Concerns / Risks:**\n  - Stretch Level Alert: JD targets Staff/Principal/Lead/Group PM/Director; Alex's Visa standing is I6 Senior PM (no formal direct reports at PayGrid). Treat as selective stretch.\n  - Visa sponsorship unverified in posting text\n  - Career Break - Professional Development (Oct 2026 - Present): Framed proactively on Master CV with 3 completed applied-AI certifications; never mention restructuring/layoff on paper.\n- **Actions / Positioning:**\n  - Attach Warm Referral Path before applying online (use direct LinkedIn Recruiter & Peer Search links in Outreach).\n  - Ask in first recruiter call: fixed base split, notice/joining timeline flexibility, and exact hiring band/level.\n- **Likely Probe Questions:**\n  - Tell me briefly about your transition out of Visa in Sept 2026 and what you're optimizing for next.\n  - What is your current notice/availability and target fixed compensation structure?\n\n### \u2699\ufe0f Tech Lead / Architect \u2014 **4.4 / 5** (`PASS`)\n*Strong technical PM credibility (2 rail/arch matches, 1 AI/automation signals).*\n\n- **Strengths / Passes:**\n  - Rare protocol-level PM depth: ISO 8583/20022, BASE I/II, SMS/DMS, STIP, EMV 3DS 2.x/SCA, BIN routing (EFTPOS/MADA), COF/MIT/CIT.\n  - Proven modernization & scale: 65K TPS self-service settlement platform (400+ acquirers, 24h SLA) + 5-microservice roadmap (~85% monolith logic).\n  - Production Agentic AI: 0-to-1 Claude transaction-validation system ($7.5M high-risk exposure prevented in 1 week, shadow-mode evals, p95 <1.2s, TTFT <350ms) + ~50% faster Claude delivery.\n- **Concerns / Risks:**\n  - Tool-of-Trade Boundary (career-ops CRITICAL rule): Clearly separate Production AI (agentic workflows, shadow-mode evals, guardrails, latency p95/TTFT) from Studied AI knowledge (RAG, embeddings, vector DBs, MCP, model routing).\n  - Non-core stack watch: If JD demands consumer mobile SDKs, Web3/stablecoin smart contracts, or ML model fine-tuning ownership, treat as engineering-partnered or honest gap.\n- **Actions / Positioning:**\n  - Be ready to draw an end-to-end auth -> clearing -> Kafka/batch settlement (65K TPS) -> shadow-mode AI validation sequence diagram cleanly.\n  - Quantify technical trade-offs (UDAAP hybrid MVP pivot, Apple Pay India RBI localization, Fast Refund scope trimming).\n- **Likely Probe Questions:**\n  - Walk me through your 0-to-1 Claude transaction-validation system ($7.5M prevented in 1 week, p95 <1.2s, TTFT <350ms)\u2014how did your shadow-mode evaluation framework protect deterministic controls?\n  - Walk me through splitting ~85% of the legacy validation/transformation monolith into 5 microservices and running batch settlement up to 65K TPS in a 24h SLA\u2014how did you handle single-pass validation and zero-downtime cutover?\n  - How did you resolve UDAAP/fair-lending concerns by pivoting from a fully automated rule engine to a hybrid MVP, and how do you structure human-in-the-loop guardrails?\n\n### \ud83c\udfaf Hiring Manager \u2014 **4.4 / 5** (`PASS`)\n*Archetype: Applied AI + Payments Platform PM \u2022 Recommended CV: Payments, Acquiring & Core Rails Specialist (Master CV #1)*\n\n- **Strengths / Passes:**\n  - Sell Senior Without Lying: Anchor on $30M net revenue contribution + $7.5M agentic AI validation system + VP-signed RICE roadmap across 4 scrum teams (~24 people) + FinCore 12 direct reports; acknowledge cleanly that PayGrid L6 was high-autonomy IC PM without formal direct reports.\n  - Commercial & customer impact: contributed to $30M net revenue across 6 domestic schemes + $7.5M prevented in 1 week via agentic AI + +25% EU token volume + +18% CEMEA instalments.\n  - Execution & initiative: stepped in during peer PM leave on Acquirer Onboarding Platform (400+ acquirers, +25% onboarding speed), resolved UDAAP concerns via hybrid MVP, and shipped Claude prototypes to pilot clients.\n- **Concerns / Risks:**\n  - Detected 0 missing & 0 partial requirements in Pass-1 JD matrix \u2014 address explicitly in cover note & HM screen.\n  - Enterprise-to-Startup Speed Objection: Counter proactively with ~50% faster Claude delivery (SMCC Japan 6 wks -> 2 wks), Fast Refund scope trimming, and 0-to-1 Claude agentic validation system.\n- **Actions / Positioning:**\n  - Lead with Payments, Acquiring & Core Rails Specialist (Master CV #1) framing + top 4 tailored proof points.\n  - If downleveled (e.g., Staff -> Senior PM), negotiate clear 6-12 month charter/promotion criteria rather than defending title ego.\n- **Likely Probe Questions:**\n  - Show me how you built the RICE prioritisation model across 4 scrum teams (~24 people) and got VP sign-off\u2014what top request did you say NO to?\n  - How did you discover the unroadmapped COF logic gap (+25% EU tokens) and Visa Instalment Plan gap (+18% CEMEA) from a platform/rails seat?\n\n### \u2696\ufe0f Bar Raiser \u2014 **4.1 / 5** (`INCLINED (STRETCH)`)\n*Bar Vote: INCLINED (STRETCH) \u2022 Global Score: 4.14/5 (Apply (4.0\u20134.39)) \u2022 Evidence: Low*\n\n- **Strengths / Passes:**\n  - Evidence Confidence: Low \u2014 grounded strictly in canonical Master CV & candidate-facts.md (no unverified metrics or tool-of-trade inflation).\n  - Strongest defensible anchors: $30M net rev contribution (6 domestic schemes), $7.5M agentic AI validation (1 wk live data, p95 <1.2s), 65K TPS self-service settlement (400+ acquirers), ~50% faster Claude delivery (~10 FTEs in Jira).\n- **Concerns / Risks:**\n  - Attribution Audit ($9.2M Visa / $11M FinCore / $7.5M Agentic AI): Bar Raiser will probe exact attribution. Clarify $7.5M was high-risk exposure prevented in 1 week of live data under shadow-mode evaluation; $9.2M Visa was Customer Support-attributed post-release via automated settlement regeneration; $11M FinCore was estimated merchant exposure prevented via upstream validation.\n  - Headcount & People Management Clarity: PayGrid L6 role prioritised for 4 scrum teams (~24 people) with ZERO formal direct reports. Do not conflate dotted-line engineering squads with direct reporting; lean on FinCore (2019\u20132021) 12 direct reports (10 Austin, 2 Chicago) + 100+ hiring interviews.\n  - FTE Metric Precision: Keep the two Visa FTE numbers strictly separated\u2014Settlement automation removed a manual dependency regularly tying up 8 FTEs (15 at peak), while Claude AI-assisted delivery cut per-feature staffing (1 dev + 2 testers -> 1 + 1), saving ~10 FTEs tracked in Jira.\n  - Departure-Timing Honesty (Fast Refund & Apple Pay India): Both Fast Refund (24h / 97% in release testing) and Apple Pay India (0 pilot errors) went live with clients after your Sep 2026 departure\u2014state that cleanly, exactly as on the Master CV.\n- **Actions / Positioning:**\n  - Resolve any missing Gap Questions before submitting cover note or answers.\n  - Rehearse attribution & management-scope clarifications out loud so they sound crisp, honest, and executive-grade.\n- **Likely Probe Questions:**\n  - If Customer Support attributed the $9.2M protection at PayGrid, what specific mechanism did YOU design and prove wasn't just normal incident recovery?\n  - Have you actually managed PMs directly at PayGrid, or were you strictly an individual contributor coordinating engineers?\n  - Tell me about a time your compliance or platform launch priority collided with commercial cost or speed\u2014why did you make that call?\n\n",
+      "markdown": "# career-ops 5-Persona Agentic JD Scrutiny: Example Co. A \u2013 Senior Product Manager, Platform\n\n## Verdict (lead)\n**Apply. Apply (4.0\u20134.39) \u2014 Bar Raiser Vote: INCLINED (Rank Rubric 72/100, Block G: Proceed with Caution).**\n\n- **Location / Work Auth:** San Francisco, CA \u2014 Abroad role: verify visa sponsorship (`FLAG`)\n- **Language Gate:** English working language (`PASS`)\n- **Role Archetype:** Applied AI + Payments Platform PM\n- **Recommended Master CV:** Payments, Acquiring & Core Rails Specialist (Master CV #1)\n- **Market Salary Benchmark:** Avg ~$258k ($205k \u2013 $310k \u2022 Levels.fyi / Glassdoor Market Est.; Unstated in JD)\n- **Career-Ops Global Score:** **4.28 / 5.0** (Apply (4.0\u20134.39)) | Evidence Confidence: **Low**\n- **Internal Rank Rubric:** 72 / 100 (Good Fit) | Legacy UI Score: 7.0 / 10\n\n---\n\n## Block G \u2014 Posting Legitimacy & Risk Summary: **Proceed with Caution**\n\n| Signal | Weight | Observation |\n|---|---|---|\n| Geo / Work-Mode Consistency | **Positive** | Location (San Francisco, CA) aligns with body text. |\n| Hiring Entity / Agency Check | **Positive** | Direct employer posting (Example Co. A). |\n| JD Substance & Role Clarity | **Concerning** | Brief or incomplete JD (17 words); fetch full posting or ask recruiter for full scope. |\n| Employment Classification | **Positive** | Clear full-time / standard employment framing. |\n| AI Claims vs Infrastructure | **Positive** | Consistent technical scope and tooling expectations. |\n| Prompt Injection / Guard | **Positive** | Clean external text (posting_guard passed). |\n\n---\n\n## Pass-1 Requirement Extraction -> Verified Evidence (Block B)\n| Band | Requirement | JD Evidence (Quote) | Grounded Evidence (`candidate-facts.md`) | Fit |\n|---|---|---|---|---|\n| high (structural) | Clearing, Settlement & Protocol Rails | Seeking a Senior Product Manager to lead platform settlement workflows, AI-assisted validation controls, and c | Owned self-service settlement platform (65K TPS, 24h SLA, removing 8 FTEs regular / 15 peak); split ~85% monolith into 5 microservices; 100% BASE II compliance. | **Strong** |\n| high (structural) | Applied AI & Agentic Systems in Production | Matched keyword 'ai' in role/JD text. | Led 0-to-1 Claude transaction-validation system ($7.5M exposure prevented in 1 week, shadow-mode evals, p95 <1.2s, TTFT <350ms) + ~50% faster Claude delivery (~10 FTEs in Jira). | **Strong** |\n| high (structural) | Senior PM Discovery, RICE & Stakeholder Execution | Matched keyword 'cross-functional' in role/JD text. | Prioritised RICE roadmap for 4 scrum teams (~24 people) with VP sign-off; led 12 direct reports at FinCore; CSPO & 2x PayGrid Excellence Award winner. | **Strong** |\n\n---\n\n## 5-Persona Screening Panel Evaluations\n### \ud83e\udd16 ATS Parser & Filter \u2014 **4.4 / 5** (`PASS`)\n*100% JD keyword coverage across 2 detected domain terms \u2022 Single-column DOCX clean.*\n\n- **Strengths / Passes:**\n  - Matched JD keywords (2): settlement, ai.\n  - DOCX pipeline preserves single-column ATS structure, standard headings, email in body, and avoids employer-in-role title distortion.\n  - Experience (~14 yrs total / ~10 yrs PM) & CSPO satisfy typical Senior PM screening filters.\n- **Concerns / Risks:**\n  - Zero critical keyword blindspots detected.\n- **Actions / Positioning:**\n  - Mirror exact JD terminology for truth-backed skills (e.g., 'clearing & settlement', 'Payments 2.0 Kafka microservices', 'CI/CD AI workflows') in top Summary.\n  - Keep Visa / FinCore employer blocks cleanly separated without cramming 'FinCore' into job titles unnecessarily unless ATS-parsed cleanly.\n\n### \ud83d\udc64 HR / Recruiter \u2014 **3.9 / 5** (`CONDITIONAL`)\n*Target Level Fit (PayGrid L6 -> Senior/Staff PM)*\n\n- **Strengths / Passes:**\n  - Marquee brand progression: PayGrid (L6 PM, 2x PayGrid Excellence Award 2024 & 2025) + FinCore Systems (Top Performer 2013\u20132018; ~14 yrs payments, ~10 yrs PM).\n  - Location & Work Auth: Abroad role: verify visa sponsorship | English working language.\n  - Compensation unstated in JD (verify fixed vs bonus/equity on recruiter call). Probable Market Range (Levels.fyi / Glassdoor Market Est.): Avg ~$258k \u2022 $205k \u2013 $310k (Top-tier US fintech TC + RSUs).\n- **Concerns / Risks:**\n  - Visa sponsorship unverified in posting text\n  - Career Break - Professional Development (Oct 2026 - Present): Framed proactively on Master CV with 3 completed applied-AI certifications; never mention restructuring/layoff on paper.\n- **Actions / Positioning:**\n  - Attach Warm Referral Path before applying online (use direct LinkedIn Recruiter & Peer Search links in Outreach).\n  - Ask in first recruiter call: fixed base split, notice/joining timeline flexibility, and exact hiring band/level.\n- **Likely Probe Questions:**\n  - Tell me briefly about your transition out of Visa in Sept 2026 and what you're optimizing for next.\n  - What is your current notice/availability and target fixed compensation structure?\n\n### \u2699\ufe0f Tech Lead / Architect \u2014 **4.2 / 5** (`PASS`)\n*Strong technical PM credibility (1 rail/arch matches, 1 AI/automation signals).*\n\n- **Strengths / Passes:**\n  - Rare protocol-level PM depth: ISO 8583/20022, BASE I/II, SMS/DMS, STIP, EMV 3DS 2.x/SCA, BIN routing (EFTPOS/MADA), COF/MIT/CIT.\n  - Proven modernization & scale: 65K TPS self-service settlement platform (400+ acquirers, 24h SLA) + 5-microservice roadmap (~85% monolith logic).\n  - Production Agentic AI: 0-to-1 Claude transaction-validation system ($7.5M high-risk exposure prevented in 1 week, shadow-mode evals, p95 <1.2s, TTFT <350ms) + ~50% faster Claude delivery.\n- **Concerns / Risks:**\n  - Tool-of-Trade Boundary (career-ops CRITICAL rule): Clearly separate Production AI (agentic workflows, shadow-mode evals, guardrails, latency p95/TTFT) from Studied AI knowledge (RAG, embeddings, vector DBs, MCP, model routing).\n  - Non-core stack watch: If JD demands consumer mobile SDKs, Web3/stablecoin smart contracts, or ML model fine-tuning ownership, treat as engineering-partnered or honest gap.\n- **Actions / Positioning:**\n  - Be ready to draw an end-to-end auth -> clearing -> Kafka/batch settlement (65K TPS) -> shadow-mode AI validation sequence diagram cleanly.\n  - Quantify technical trade-offs (UDAAP hybrid MVP pivot, Apple Pay India RBI localization, Fast Refund scope trimming).\n- **Likely Probe Questions:**\n  - Walk me through your 0-to-1 Claude transaction-validation system ($7.5M prevented in 1 week, p95 <1.2s, TTFT <350ms)\u2014how did your shadow-mode evaluation framework protect deterministic controls?\n  - Walk me through splitting ~85% of the legacy validation/transformation monolith into 5 microservices and running batch settlement up to 65K TPS in a 24h SLA\u2014how did you handle single-pass validation and zero-downtime cutover?\n  - How did you resolve UDAAP/fair-lending concerns by pivoting from a fully automated rule engine to a hybrid MVP, and how do you structure human-in-the-loop guardrails?\n\n### \ud83c\udfaf Hiring Manager \u2014 **4.7 / 5** (`PASS`)\n*Archetype: Applied AI + Payments Platform PM \u2022 Recommended CV: Payments, Acquiring & Core Rails Specialist (Master CV #1)*\n\n- **Strengths / Passes:**\n  - Sell Senior Without Lying: Anchor on $30M net revenue contribution + $7.5M agentic AI validation system + VP-signed RICE roadmap across 4 scrum teams (~24 people) + FinCore 12 direct reports; acknowledge cleanly that PayGrid L6 was high-autonomy IC PM without formal direct reports.\n  - Commercial & customer impact: contributed to $30M net revenue across 6 domestic schemes + $7.5M prevented in 1 week via agentic AI + +25% EU token volume + +18% CEMEA instalments.\n  - Execution & initiative: stepped in during peer PM leave on Acquirer Onboarding Platform (400+ acquirers, +25% onboarding speed), resolved UDAAP concerns via hybrid MVP, and shipped Claude prototypes to pilot clients.\n- **Concerns / Risks:**\n  - Detected 0 missing & 0 partial requirements in Pass-1 JD matrix \u2014 address explicitly in cover note & HM screen.\n  - Enterprise-to-Startup Speed Objection: Counter proactively with ~50% faster Claude delivery (SMCC Japan 6 wks -> 2 wks), Fast Refund scope trimming, and 0-to-1 Claude agentic validation system.\n- **Actions / Positioning:**\n  - Lead with Payments, Acquiring & Core Rails Specialist (Master CV #1) framing + top 4 tailored proof points.\n  - If downleveled (e.g., Staff -> Senior PM), negotiate clear 6-12 month charter/promotion criteria rather than defending title ego.\n- **Likely Probe Questions:**\n  - Show me how you built the RICE prioritisation model across 4 scrum teams (~24 people) and got VP sign-off\u2014what top request did you say NO to?\n  - How did you discover the unroadmapped COF logic gap (+25% EU tokens) and Visa Instalment Plan gap (+18% CEMEA) from a platform/rails seat?\n\n### \u2696\ufe0f Bar Raiser \u2014 **4.3 / 5** (`INCLINED`)\n*Bar Vote: INCLINED \u2022 Global Score: 4.28/5 (Apply (4.0\u20134.39)) \u2022 Evidence: Low*\n\n- **Strengths / Passes:**\n  - Evidence Confidence: Low \u2014 grounded strictly in canonical Master CV & candidate-facts.md (no unverified metrics or tool-of-trade inflation).\n  - Strongest defensible anchors: $30M net rev contribution (6 domestic schemes), $7.5M agentic AI validation (1 wk live data, p95 <1.2s), 65K TPS self-service settlement (400+ acquirers), ~50% faster Claude delivery (~10 FTEs in Jira).\n- **Concerns / Risks:**\n  - Attribution Audit ($9.2M Visa / $11M FinCore / $7.5M Agentic AI): Bar Raiser will probe exact attribution. Clarify $7.5M was high-risk exposure prevented in 1 week of live data under shadow-mode evaluation; $9.2M Visa was Customer Support-attributed post-release via automated settlement regeneration; $11M FinCore was estimated merchant exposure prevented via upstream validation.\n  - Headcount & People Management Clarity: PayGrid L6 role prioritised for 4 scrum teams (~24 people) with ZERO formal direct reports. Do not conflate dotted-line engineering squads with direct reporting; lean on FinCore (2019\u20132021) 12 direct reports (10 Austin, 2 Chicago) + 100+ hiring interviews.\n  - FTE Metric Precision: Keep the two Visa FTE numbers strictly separated\u2014Settlement automation removed a manual dependency regularly tying up 8 FTEs (15 at peak), while Claude AI-assisted delivery cut per-feature staffing (1 dev + 2 testers -> 1 + 1), saving ~10 FTEs tracked in Jira.\n  - Departure-Timing Honesty (Fast Refund & Apple Pay India): Both Fast Refund (24h / 97% in release testing) and Apple Pay India (0 pilot errors) went live with clients after your Sep 2026 departure\u2014state that cleanly, exactly as on the Master CV.\n- **Actions / Positioning:**\n  - Resolve any missing Gap Questions before submitting cover note or answers.\n  - Rehearse attribution & management-scope clarifications out loud so they sound crisp, honest, and executive-grade.\n- **Likely Probe Questions:**\n  - If Customer Support attributed the $9.2M protection at PayGrid, what specific mechanism did YOU design and prove wasn't just normal incident recovery?\n  - Have you actually managed PMs directly at PayGrid, or were you strictly an individual contributor coordinating engineers?\n  - Tell me about a time your compliance or platform launch priority collided with commercial cost or speed\u2014why did you make that call?\n\n",
       "ok": true,
-      "jd_text": "We are seeking a Senior Product Manager to lead global merchant acquiring, clearing, and high-throughput settlement rails (50K+ TPS), launching regional payment schemes and building AI-assisted risk validation controls.",
+      "jd_text": "Seeking a Senior Product Manager to lead platform settlement workflows, AI-assisted validation controls, and cross-functional engineering delivery.",
       "fetch_info": null
     },
     "/api/upskill/run": {
       "ok": true,
       "mode": "aggregate",
-      "mode_label": "Aggregate (4 jobs: 4 tracked, 0 ranked)",
+      "mode_label": "Aggregate (3 jobs: 3 tracked, 0 ranked)",
       "filename": "report-2026-12-22.md",
       "download_url": "/download/upskill/report-2026-12-22.md",
       "total_hours": 73,
@@ -2164,22 +2197,6 @@
           "provenance": "1 roles (0 recorded, 1 inferred), score 0.35"
         },
         {
-          "skill": "LLM Evals, RAG & Production AI Agent Guardrails",
-          "score": 0.31,
-          "count": 2,
-          "recorded_cnt": 0,
-          "inferred_cnt": 2,
-          "type": "Hard / AI",
-          "est": "~20h",
-          "resources": [
-            "Anthropic \u2014 Building Effective Agents (anthropic.com/research)",
-            "DeepLearning.AI \u2014 Evaluating AI Agents & RAG Systems"
-          ],
-          "direction": "Build directly on your shipped Fast Refund AI & Claude SMCC workflow; add formal precision/recall eval harnesses and latency budgets.",
-          "priority": "Medium",
-          "provenance": "2 roles (0 recorded, 2 inferred), score 0.31"
-        },
-        {
           "skill": "WealthTech, Mutual Funds & Digital Gold",
           "score": 0.25,
           "count": 1,
@@ -2194,101 +2211,72 @@
           "direction": "Skip basic settlement plumbing; study SIP mandate rails, AMC RTA integration (CAMS/KFintech), and suitability compliance.",
           "priority": "Medium",
           "provenance": "1 roles (0 recorded, 1 inferred), score 0.25"
+        },
+        {
+          "skill": "LLM Evals, RAG & Production AI Agent Guardrails",
+          "score": 0.15,
+          "count": 1,
+          "recorded_cnt": 0,
+          "inferred_cnt": 1,
+          "type": "Hard / AI",
+          "est": "~20h",
+          "resources": [
+            "Anthropic \u2014 Building Effective Agents (anthropic.com/research)",
+            "DeepLearning.AI \u2014 Evaluating AI Agents & RAG Systems"
+          ],
+          "direction": "Build directly on your shipped Fast Refund AI & Claude SMCC workflow; add formal precision/recall eval harnesses and latency budgets.",
+          "priority": "Medium",
+          "provenance": "1 roles (0 recorded, 1 inferred), score 0.15"
         }
       ],
-      "markdown": "# Upskill Report \u2014 2026-12-22\n**Mode:** Aggregate (4 jobs: 4 tracked, 0 ranked)\n\n---\n\n## Gap Heatmap\n\n| Priority | Skill / Area | Type | Gap Source |\n|---|---|---|---|\n| High | UPI & Real-Time Domestic A2A Rails | Domain [synthesis] | 1 roles (0 recorded, 1 inferred), score 0.45 |\n| Medium | Consumer Lending, Underwriting & BNPL Risk | Domain [synthesis] | 1 roles (0 recorded, 1 inferred), score 0.35 |\n| Medium | LLM Evals, RAG & Production AI Agent Guardrails | Hard / AI | 2 roles (0 recorded, 2 inferred), score 0.31 |\n| Medium | WealthTech, Mutual Funds & Digital Gold | Domain [synthesis] | 1 roles (0 recorded, 1 inferred), score 0.25 |\n\n---\n\n## Learning Plan\n\n### UPI & Real-Time Domestic A2A Rails `[Domain [synthesis]]` \u2014 ~15h\n- NPCI UPI Product Architecture & Technical Specs (npci.org.in)\n- Razorpay Engineering Blog \u2014 UPI Switch & Intent Flows\n\nStudy direction: Leverage your Visa RuPay/Jaywan/KSA domestic-scheme background; focus only on NPCI 2-step collect/intent flows and VPA resolution.\n\n### Consumer Lending, Underwriting & BNPL Risk `[Domain [synthesis]]` \u2014 ~20h\n- Reserve Bank of India Digital Lending Guidelines (rbi.org.in)\n- Reforge \u2014 Credit & Underwriting Product Strategy\n\nStudy direction: Bridge from PayGrid Instalment Plan B2B spec enablement into consumer bureau scoring, cohort default curves, and collections funnels.\n\n### LLM Evals, RAG & Production AI Agent Guardrails `[Hard / AI]` \u2014 ~20h\n- Anthropic \u2014 Building Effective Agents (anthropic.com/research)\n- DeepLearning.AI \u2014 Evaluating AI Agents & RAG Systems\n\nStudy direction: Build directly on your shipped Fast Refund AI & Claude SMCC workflow; add formal precision/recall eval harnesses and latency budgets.\n\n### WealthTech, Mutual Funds & Digital Gold `[Domain [synthesis]]` \u2014 ~18h\n- SEBI / AMFI Mutual Fund Distribution Primer\n- Zerodha Varsity \u2014 Personal Finance & Market Infrastructure\n\nStudy direction: Skip basic settlement plumbing; study SIP mandate rails, AMC RTA integration (CAMS/KFintech), and suitability compliance.\n\n\n---\n\n## Suggested Study Order\n\n| # | Topic | Type | Est. Time | Note |\n|---|---|---|---|---|\n| 1 | UPI & Real-Time Domestic A2A Rails | Domain [synthesis] | ~15h | Priority: High |\n| 2 | Consumer Lending, Underwriting & BNPL Risk | Domain [synthesis] | ~20h | Priority: Medium |\n| 3 | LLM Evals, RAG & Production AI Agent Guardrails | Hard / AI | ~20h | Priority: Medium |\n| 4 | WealthTech, Mutual Funds & Digital Gold | Domain [synthesis] | ~18h | Priority: Medium |\n\n**Total estimated time: ~73h**\n"
+      "markdown": "# Upskill Report \u2014 2026-12-22\n**Mode:** Aggregate (3 jobs: 3 tracked, 0 ranked)\n\n---\n\n## Gap Heatmap\n\n| Priority | Skill / Area | Type | Gap Source |\n|---|---|---|---|\n| High | UPI & Real-Time Domestic A2A Rails | Domain [synthesis] | 1 roles (0 recorded, 1 inferred), score 0.45 |\n| Medium | Consumer Lending, Underwriting & BNPL Risk | Domain [synthesis] | 1 roles (0 recorded, 1 inferred), score 0.35 |\n| Medium | WealthTech, Mutual Funds & Digital Gold | Domain [synthesis] | 1 roles (0 recorded, 1 inferred), score 0.25 |\n| Medium | LLM Evals, RAG & Production AI Agent Guardrails | Hard / AI | 1 roles (0 recorded, 1 inferred), score 0.15 |\n\n---\n\n## Learning Plan\n\n### UPI & Real-Time Domestic A2A Rails `[Domain [synthesis]]` \u2014 ~15h\n- NPCI UPI Product Architecture & Technical Specs (npci.org.in)\n- Razorpay Engineering Blog \u2014 UPI Switch & Intent Flows\n\nStudy direction: Leverage your Visa RuPay/Jaywan/KSA domestic-scheme background; focus only on NPCI 2-step collect/intent flows and VPA resolution.\n\n### Consumer Lending, Underwriting & BNPL Risk `[Domain [synthesis]]` \u2014 ~20h\n- Reserve Bank of India Digital Lending Guidelines (rbi.org.in)\n- Reforge \u2014 Credit & Underwriting Product Strategy\n\nStudy direction: Bridge from PayGrid Instalment Plan B2B spec enablement into consumer bureau scoring, cohort default curves, and collections funnels.\n\n### WealthTech, Mutual Funds & Digital Gold `[Domain [synthesis]]` \u2014 ~18h\n- SEBI / AMFI Mutual Fund Distribution Primer\n- Zerodha Varsity \u2014 Personal Finance & Market Infrastructure\n\nStudy direction: Skip basic settlement plumbing; study SIP mandate rails, AMC RTA integration (CAMS/KFintech), and suitability compliance.\n\n### LLM Evals, RAG & Production AI Agent Guardrails `[Hard / AI]` \u2014 ~20h\n- Anthropic \u2014 Building Effective Agents (anthropic.com/research)\n- DeepLearning.AI \u2014 Evaluating AI Agents & RAG Systems\n\nStudy direction: Build directly on your shipped Fast Refund AI & Claude SMCC workflow; add formal precision/recall eval harnesses and latency budgets.\n\n\n---\n\n## Suggested Study Order\n\n| # | Topic | Type | Est. Time | Note |\n|---|---|---|---|---|\n| 1 | UPI & Real-Time Domestic A2A Rails | Domain [synthesis] | ~15h | Priority: High |\n| 2 | Consumer Lending, Underwriting & BNPL Risk | Domain [synthesis] | ~20h | Priority: Medium |\n| 3 | WealthTech, Mutual Funds & Digital Gold | Domain [synthesis] | ~18h | Priority: Medium |\n| 4 | LLM Evals, RAG & Production AI Agent Guardrails | Hard / AI | ~20h | Priority: Medium |\n\n**Total estimated time: ~73h**\n"
     }
   },
   "app_files": {
-    "plaid-senior-product-manager-ag/application_answers.md": {
+    "example-co-a-senior-product-manager-pl/application_answers.md": {
       "ok": true,
       "filename": "application_answers.md",
-      "content": "# Application Form Answers: Plaid \u2013 Senior Product Manager, Agentic Risk AI\n*Grounded strictly in verified facts from canonical Master CV & `references/candidate-facts.md`.*\n\n---\n\n### 1. Relevant Experience\nI bring almost 14 years in payments technology\u2014nearly 10 in product management\u2014across merchant acquiring, authorisation, clearing, settlement, tokenisation, and agentic AI delivery at PayGrid (Global Payments Platform, Level L6) and FinCore Systems (Merchant Processing). At PayGrid, I contributed to $30M in net revenue across six domestic schemes and owned the roadmap for a self-service settlement platform serving 400+ acquiring banks at up to 65K TPS in a 24-hour SLA.\n\n### 2. Product Impact & Agentic AI\nAt PayGrid, I led a 0-to-1 Claude-based transaction-validation system with human review and shadow-mode evaluation frameworks protecting deterministic controls, preventing $7.5M in high-risk exposure in one week of live data (p95 end-to-end latency under 1.2s on ~300-token prompts; p95 TTFT under 350ms). Separately, Claude workflows with human review cut delivery schedules by ~50% on average (SMCC Japan: 6 weeks to 2 weeks, 67%), saving ~10 FTEs tracked in Jira.\n\n### 3. Regulatory & Compliance Trade-Off Judgement\nAt PayGrid, I resolved UDAAP and fair-lending concerns by pivoting from a fully automated rule engine to a hybrid MVP with zero regulatory escalations. On Apple Pay India, I handled settlement readiness by moving globally deployed code to the India data center (RBI) with zero processing errors in pilot transactions.\n\n### 4. Prioritization With Executive Stakeholders\nAt PayGrid, I prioritised the roadmap with RICE for four scrum teams (about 24 people) with VP sign-off on the final plan, balancing new-client revenue ($30M domestic schemes), automation savings (self-service settlement removing 8 FTEs regular / 15 peak), and P1 loss prevention.\n\n### 5. Influence Without Authority\nWhen another PM was absent on the Acquirer Onboarding Platform (400+ acquiring institutions), I stepped in, updated the currency list for a network mandate with architect approval, ran a transitional rollout with an in-portal cutover banner, shipped on the due date, and added batch attribute updates\u2014accelerating partner onboarding by 25%. At FinCore, after launching the Automated Transaction Validator, 25 of 30 analysts moved into Project Lead roles.\n\n### 6. Handling High-Severity Production Escalations\nAs SME escalation point on SWAT and P1 calls at PayGrid, I protected $9.2M in transaction revenue exposure across CEMEA, APAC, Europe, and the Americas by resolving P1 settlement failures and adding automated settlement regeneration. At FinCore, I protected an estimated $11M in merchant revenue and recovered $1.5M in ~1 month by tracing an authorisation-to-settlement code gap.\n\n### 7. Automation & Operational Scaling\nAt FinCore Systems, I built the Automated Transaction Validator (8 bots in Automation Anywhere, Java, ASP.NET, SQL), cutting certification cycles by 57% within five months and turning 300 analyst-hours a day into a 1-hour run (100% spec coverage under CI/CD; Director Special award, Dec 2017). Later at PayGrid, self-service settlement automation cut certification and settlement-file delivery to under 24 hours across 400+ banks (up to 65K TPS).\n\n### 8. People Leadership & Mentoring\nI led a 12-member team of product managers and analysts at FinCore (10 in Austin, 2 in Chicago; direct reports, Jul 2019\u2013Sep 2021), raising post-release accuracy from 80% to 97%, cutting P1 incidents by 19%, and lifting monthly certifications by +50% to +80%. I have interviewed 100+ candidates across my career, and at PayGrid prioritised for 4 scrum teams (~24 people) using velocity, burndown, and mentoring.\n\n### 9. Salary Expectation & Location\nTarget total compensation equivalent to USD 100,000\u2013200,000 globally (or competitive Bengaluru Senior PM / I6+ benchmark). Based in Bengaluru; open to relocating abroad within ~6 months where visa sponsorship is offered.\n\n### 10. Reason for Interest in Plaid\nPlaid\u2019s platform scale aligns directly with my background in regulated payments rails, merchant acquiring, settlement infrastructure, and applied agentic AI. I\u2019m eager to bring almost 14 years of practical execution and product judgement to Senior Product Manager, Agentic Risk AI.\n"
+      "content": "# Application Form Answers: Example Co. A \u2013 Senior Product Manager, Platform\n*Grounded strictly in verified facts from canonical Master CV & `references/candidate-facts.md`.*\n\n---\n\n### 1. Relevant Experience\nI bring almost 14 years in payments technology\u2014nearly 10 in product management\u2014across merchant acquiring, authorisation, clearing, settlement, tokenisation, and agentic AI delivery at PayGrid (Global Payments Platform, Level L6) and FinCore Systems (Merchant Processing). At PayGrid, I contributed to $30M in net revenue across six domestic schemes and owned the roadmap for a self-service settlement platform serving 400+ acquiring banks at up to 65K TPS in a 24-hour SLA.\n\n### 2. Product Impact & Agentic AI\nAt PayGrid, I led a 0-to-1 Claude-based transaction-validation system with human review and shadow-mode evaluation frameworks protecting deterministic controls, preventing $7.5M in high-risk exposure in one week of live data (p95 end-to-end latency under 1.2s on ~300-token prompts; p95 TTFT under 350ms). Separately, Claude workflows with human review cut delivery schedules by ~50% on average (SMCC Japan: 6 weeks to 2 weeks, 67%), saving ~10 FTEs tracked in Jira.\n\n### 3. Regulatory & Compliance Trade-Off Judgement\nAt PayGrid, I resolved UDAAP and fair-lending concerns by pivoting from a fully automated rule engine to a hybrid MVP with zero regulatory escalations. On Apple Pay India, I handled settlement readiness by moving globally deployed code to the India data center (RBI) with zero processing errors in pilot transactions.\n\n### 4. Prioritization With Executive Stakeholders\nAt PayGrid, I prioritised the roadmap with RICE for four scrum teams (about 24 people) with VP sign-off on the final plan, balancing new-client revenue ($30M domestic schemes), automation savings (self-service settlement removing 8 FTEs regular / 15 peak), and P1 loss prevention.\n\n### 5. Influence Without Authority\nWhen another PM was absent on the Acquirer Onboarding Platform (400+ acquiring institutions), I stepped in, updated the currency list for a network mandate with architect approval, ran a transitional rollout with an in-portal cutover banner, shipped on the due date, and added batch attribute updates\u2014accelerating partner onboarding by 25%. At FinCore, after launching the Automated Transaction Validator, 25 of 30 analysts moved into Project Lead roles.\n\n### 6. Handling High-Severity Production Escalations\nAs SME escalation point on SWAT and P1 calls at PayGrid, I protected $9.2M in transaction revenue exposure across CEMEA, APAC, Europe, and the Americas by resolving P1 settlement failures and adding automated settlement regeneration. At FinCore, I protected an estimated $11M in merchant revenue and recovered $1.5M in ~1 month by tracing an authorisation-to-settlement code gap.\n\n### 7. Automation & Operational Scaling\nAt FinCore Systems, I built the Automated Transaction Validator (8 bots in Automation Anywhere, Java, ASP.NET, SQL), cutting certification cycles by 57% within five months and turning 300 analyst-hours a day into a 1-hour run (100% spec coverage under CI/CD; Director Special award, Dec 2017). Later at PayGrid, self-service settlement automation cut certification and settlement-file delivery to under 24 hours across 400+ banks (up to 65K TPS).\n\n### 8. People Leadership & Mentoring\nI led a 12-member team of product managers and analysts at FinCore (10 in Austin, 2 in Chicago; direct reports, Jul 2019\u2013Sep 2021), raising post-release accuracy from 80% to 97%, cutting P1 incidents by 19%, and lifting monthly certifications by +50% to +80%. I have interviewed 100+ candidates across my career, and at PayGrid prioritised for 4 scrum teams (~24 people) using velocity, burndown, and mentoring.\n\n### 9. Salary Expectation & Location\nTarget total compensation equivalent to USD 100,000\u2013200,000 globally (or competitive Bengaluru Senior PM / I6+ benchmark). Based in Bengaluru; open to relocating abroad within ~6 months where visa sponsorship is offered.\n\n### 10. Reason for Interest in Example Co. A\nExample Co. A\u2019s platform scale aligns directly with my background in regulated payments rails, merchant acquiring, settlement infrastructure, and applied agentic AI. I\u2019m eager to bring almost 14 years of practical execution and product judgement to Senior Product Manager, Platform.\n"
     },
-    "plaid-senior-product-manager-ag/cover_note.md": {
+    "example-co-a-senior-product-manager-pl/cover_note.md": {
       "ok": true,
       "filename": "cover_note.md",
-      "content": "# Cover Note: Plaid \u2013 Senior Product Manager, Agentic Risk AI\n\n**Subject:** Senior Product Manager, Agentic Risk AI \u2013 Alex Rivera\n\nHi [Hiring Team / Plaid Product Leadership],\n\nAs a Senior Product Manager with almost 14 years in payments technology (nearly 10 in product management across Visa and FinCore / Fiserv), Plaid\u2019s focus on Senior Product Manager, Agentic Risk AI directly matches my experience taking regulated acquiring, settlement, and applied AI systems from spec to production:\n\n\u2022 **Domestic-Scheme Revenue & Scale:** Contributed to $30M in net revenue across six domestic schemes (KSA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit) and owned a self-service settlement platform serving 400+ acquiring banks at up to 65K TPS in a 24-hour SLA.\n\u2022 **Agentic AI in Production:** Led a 0-to-1 Claude-based transaction-validation system with shadow-mode evaluation frameworks protecting deterministic controls, preventing $7.5M in high-risk exposure in one week of live data (p95 <1.2s; TTFT <350ms), and cut delivery schedules ~50% on average (~10 FTEs tracked in Jira).\n\u2022 **Operational Resilience & Automation:** Protected $9.2M at PayGrid (post-release Customer Support attribution) and an estimated $11M at FinCore Systems, and built the Automated Transaction Validator turning 300 analyst-hours/day into a 1-hour run.\n\nCertified Scrum Product Owner (CSPO) and two-time PayGrid Excellence Award winner (2024, 2025)\u2014I would welcome 15 minutes to discuss how this background supports Plaid.\n\nBest regards,\nAlex Rivera\nSan Francisco, CA | +1 (555) 014-2890 | alex.rivera.demo@example.com | https://linkedin.com/in/alex-rivera-pm-demo\n"
+      "content": "# Cover Note: Example Co. A \u2013 Senior Product Manager, Platform\n\n**Subject:** Senior Product Manager, Platform \u2013 Alex Rivera\n\nHi [Hiring Team / Example Co. A Product Leadership],\n\nAs a Senior Product Manager with almost 14 years in payments technology (nearly 10 in product management across Visa and FinCore / Fiserv), Example Co. A\u2019s focus on Senior Product Manager, Platform directly matches my experience taking regulated acquiring, settlement, and applied AI systems from spec to production:\n\n\u2022 **Domestic-Scheme Revenue & Scale:** Contributed to $30M in net revenue across six domestic schemes (KSA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit) and owned a self-service settlement platform serving 400+ acquiring banks at up to 65K TPS in a 24-hour SLA.\n\u2022 **Agentic AI in Production:** Led a 0-to-1 Claude-based transaction-validation system with shadow-mode evaluation frameworks protecting deterministic controls, preventing $7.5M in high-risk exposure in one week of live data (p95 <1.2s; TTFT <350ms), and cut delivery schedules ~50% on average (~10 FTEs tracked in Jira).\n\u2022 **Operational Resilience & Automation:** Protected $9.2M at PayGrid (post-release Customer Support attribution) and an estimated $11M at FinCore Systems, and built the Automated Transaction Validator turning 300 analyst-hours/day into a 1-hour run.\n\nCertified Scrum Product Owner (CSPO) and two-time PayGrid Excellence Award winner (2024, 2025)\u2014I would welcome 15 minutes to discuss how this background supports Example Co. A.\n\nBest regards,\nAlex Rivera\nSan Francisco, CA | +1 (555) 014-2890 | alex.rivera.demo@example.com | https://linkedin.com/in/alex-rivera-pm-demo\n"
     },
-    "plaid-senior-product-manager-ag/fit.md": {
+    "example-co-a-senior-product-manager-pl/fit.md": {
       "ok": true,
       "filename": "fit.md",
-      "content": "# Fit Screen: Plaid \u2013 Senior Product Manager, Agentic Risk AI\n\n## Verdict: APPLY (Score: 7.6 / 10 | Rank Rubric: 84 / 100 \u2014 Strong Fit)\n- **Level Discipline:** Target Level (Senior PM / PayGrid L6 equivalent)\n- **Eligibility Gate:** FLAG (Abroad role: verify visa sponsorship)\n- **Language Gate:** PASS (English working language)\n- **Posting Guard:** posting_guard: clean\n\n### Estimated Market Salary\n- **Average:** Avg ~$258k\n- **Range:** $205k \u2013 $310k (Top-tier US fintech TC + RSUs)\n\n### Rubric Breakdown (1\u201310 UI Scale & 0\u2013100 Rank Scale)\n- **Domain Match (30%):** 4.9 / 10\n- **Seniority & Scope (20%):** 9.8 / 10\n- **Technical & AI Depth (15%):** 10.0 / 10\n- **Measurable Impact (15%):** 9.4 / 10\n- **Location & Sponsorship (20%):** 6.2 / 10\n\n### ATS & Recruiter Match Table\n| JD Requirement | Evidence on Master CV / Facts Bank | Strength |\n|---|---|---|\n| Payments / Acquiring / Settlement Rails | ~14 yrs (PayGrid Core, FinCore FinCore/Fiserv); 400+ acquirers, 65K TPS, ISO 8583/20022, BASE I/II, Kafka | **Moderate** |\n| Senior PM Scope & Strategy (RICE / Roadmaps) | PayGrid L6 PM; RICE roadmap for 4 scrum teams (~24 people) with VP sign-off; 12-member direct team at FinCore | **Strong** |\n| Agentic AI & Applied AI in Production | 0-to-1 Claude validation system ($7.5M prevented in 1 week, p95 <1.2s, shadow-mode evals) + ~50% faster Claude delivery | **Strong** |\n\n### Red Flags a Recruiter Will Notice\n- Visa sponsorship unverified in posting text\n\n### Batched Gap Questions (Answer Together Before Submitting)\nNo missing facts required before drafting.\n\n### Top 5 Grounded Proof Points\n1. Contributed to $30M in net revenue by bringing six domestic schemes (KSA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit) onto PayGrid Core.\n2. Led a 0-to-1 Claude-based agentic transaction-validation system with shadow-mode evaluation frameworks protecting deterministic controls, preventing $7.5M in high-risk exposure in one week of live data (p95 <1.2s; TTFT <350ms).\n3. Owned the roadmap for a self-service settlement platform serving 400+ acquiring banks processing batches up to 65K TPS in a 24-hour SLA, removing a manual dependency tying up 8 FTEs (15 at peak).\n4. Cut delivery schedules ~50% on average with Claude workflows and human review (SMCC Japan: 6 weeks to 2, 67%), saving ~10 FTEs tracked in Jira; built FinCore's Automated Transaction Validator turning 300 analyst-hours/day into a 1-hour run.\n5. Protected $9.2M at PayGrid (post-release Customer Support attribution) and an estimated $11M at FinCore Systems; recovered $1.5M in ~1 month by tracing an auth-to-settlement code gap; grew EU token volume +25% and CEMEA instalments +18%.\n"
+      "content": "# Fit Screen: Example Co. A \u2013 Senior Product Manager, Platform\n\n## Verdict: APPLY (Score: 7.0 / 10 | Rank Rubric: 72 / 100 \u2014 Good Fit)\n- **Level Discipline:** Target Level (Senior PM / PayGrid L6 equivalent)\n- **Eligibility Gate:** FLAG (Abroad role: verify visa sponsorship)\n- **Language Gate:** PASS (English working language)\n- **Posting Guard:** posting_guard: clean\n\n### Estimated Market Salary\n- **Average:** Avg ~$258k\n- **Range:** $205k \u2013 $310k (Top-tier US fintech TC + RSUs)\n\n### Rubric Breakdown (1\u201310 UI Scale & 0\u2013100 Rank Scale)\n- **Domain Match (30%):** 4.9 / 10\n- **Seniority & Scope (20%):** 9.8 / 10\n- **Technical & AI Depth (15%):** 6.0 / 10\n- **Measurable Impact (15%):** 9.4 / 10\n- **Location & Sponsorship (20%):** 6.2 / 10\n\n### ATS & Recruiter Match Table\n| JD Requirement | Evidence on Master CV / Facts Bank | Strength |\n|---|---|---|\n| Payments / Acquiring / Settlement Rails | ~14 yrs (PayGrid Core, FinCore FinCore/Fiserv); 400+ acquirers, 65K TPS, ISO 8583/20022, BASE I/II, Kafka | **Strong** |\n| Senior PM Scope & Strategy (RICE / Roadmaps) | PayGrid L6 PM; RICE roadmap for 4 scrum teams (~24 people) with VP sign-off; 12-member direct team at FinCore | **Strong** |\n| Agentic AI & Applied AI in Production | 0-to-1 Claude validation system ($7.5M prevented in 1 week, p95 <1.2s, shadow-mode evals) + ~50% faster Claude delivery | **Strong** |\n\n### Red Flags a Recruiter Will Notice\n- Visa sponsorship unverified in posting text\n\n### Batched Gap Questions (Answer Together Before Submitting)\nNo missing facts required before drafting.\n\n### Top 5 Grounded Proof Points\n1. Contributed to $30M in net revenue by bringing six domestic schemes (KSA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit) onto PayGrid Core.\n2. Led a 0-to-1 Claude-based agentic transaction-validation system with shadow-mode evaluation frameworks protecting deterministic controls, preventing $7.5M in high-risk exposure in one week of live data (p95 <1.2s; TTFT <350ms).\n3. Owned the roadmap for a self-service settlement platform serving 400+ acquiring banks processing batches up to 65K TPS in a 24-hour SLA, removing a manual dependency tying up 8 FTEs (15 at peak).\n4. Cut delivery schedules ~50% on average with Claude workflows and human review (SMCC Japan: 6 weeks to 2, 67%), saving ~10 FTEs tracked in Jira; built FinCore's Automated Transaction Validator turning 300 analyst-hours/day into a 1-hour run.\n5. Protected $9.2M at PayGrid (post-release Customer Support attribution) and an estimated $11M at FinCore Systems; recovered $1.5M in ~1 month by tracing an auth-to-settlement code gap; grew EU token volume +25% and CEMEA instalments +18%.\n"
     },
-    "plaid-senior-product-manager-ag/jd.md": {
+    "example-co-a-senior-product-manager-pl/jd.md": {
       "ok": true,
       "filename": "jd.md",
-      "content": "# Plaid \u2013 Senior Product Manager, Agentic Risk AI\n\n**Location:** San Francisco, CA\n**Source URL:** https://plaid.com/careers\n**Integrity Gate:** `posting_guard: clean`\n\n## Sanitized Job Description\n\nLead 0-to-1 agentic AI risk and transaction validation workflows with shadow-mode evaluation, deterministic guardrails, and cross-functional engineering teams.\n"
+      "content": "# Example Co. A \u2013 Senior Product Manager, Platform\n\n**Location:** San Francisco, CA\n**Source URL:** https://example.com/jobs/a\n**Integrity Gate:** `posting_guard: clean`\n\n## Sanitized Job Description\n\nSeeking a Senior Product Manager to lead platform settlement workflows, AI-assisted validation controls, and cross-functional engineering delivery.\n"
     },
-    "plaid-senior-product-manager-ag/outreach.md": {
+    "example-co-a-senior-product-manager-pl/outreach.md": {
       "ok": true,
       "filename": "outreach.md",
-      "content": "# Outreach Messages: Plaid \u2013 Senior Product Manager, Agentic Risk AI\n\n### Direct LinkedIn People Search Links (Step 4.5 Safe Referral Discovery)\n- **Find Recruiters / TA at Plaid:** https://www.linkedin.com/search/results/people/?keywords=Plaid%20recruiter&origin=GLOBAL_SEARCH_HEADER\n- **Find Product Peers / Hiring Managers at Plaid:** https://www.linkedin.com/search/results/people/?keywords=Plaid%20Senior%20Product%20Manager%20Agentic&origin=GLOBAL_SEARCH_HEADER\n\n---\n\n### 1. Referral Ask (First-Degree Connection, < 90 words)\n> Hi [Name], I noticed Plaid has an opening for Senior Product Manager, Agentic Risk AI. Having spent almost 14 years in payments technology at PayGrid and Fiserv\u2014contributing to $30M in net revenue across six domestic schemes, owning a 65K TPS settlement platform, and shipping a Claude agentic validation system that prevented $7.5M in exposure in one week\u2014I see strong alignment. Would you be open to submitting an internal referral or connecting me with the hiring manager? No worries at all if not.\n\n### 2. Cold Note to Hiring Manager (< 90 words)\n> Hi [Name],\n>\n> I\u2019ve followed Plaid\u2019s platform work closely. Most recently at PayGrid (Global Acquiring Platform), I contributed to $30M in net revenue across six domestic schemes, owned a 400+-acquirer settlement platform (65K TPS, 24h SLA), and led a Claude-based validation system that prevented $7.5M in high-risk exposure in one week (p95 <1.2s).\n>\n> Would you be open to a 15-minute chat on how this acquiring, settlement, and applied AI background can support your roadmap?\n>\n> Best, Alex Rivera (https://linkedin.com/in/alex-rivera-pm-demo)\n\n### 3. Note to Tech Recruiter (< 70 words)\n> Hi [Name],\n>\n> Reaching out regarding Senior Product Manager, Agentic Risk AI at Plaid. I\u2019m a Senior Payments PM (almost 14 yrs across PayGrid L6 & FinCore Systems, CSPO, 2x PayGrid Excellence Award) with $30M net revenue contribution, a 65K TPS settlement platform, and $7.5M prevented in 1 week via agentic AI validation.\n>\n> Happy to share my tailored CV: https://linkedin.com/in/alex-rivera-pm-demo\n>\n> Best, Alex\n\n### 4. Day 5 Follow-Up\n> Hi [Name], following up briefly on my note regarding Plaid\u2019s Senior Product Manager, Agentic Risk AI. Remains top of my list\u2014would welcome a short conversation whenever convenient. Thanks!\n"
+      "content": "# Outreach Messages: Example Co. A \u2013 Senior Product Manager, Platform\n\n### Direct LinkedIn People Search Links (Step 4.5 Safe Referral Discovery)\n- **Find Recruiters / TA at Example Co. A:** https://www.linkedin.com/search/results/people/?keywords=Example%20Co.%20A%20recruiter&origin=GLOBAL_SEARCH_HEADER\n- **Find Product Peers / Hiring Managers at Example Co. A:** https://www.linkedin.com/search/results/people/?keywords=Example%20Co.%20A%20Senior%20Product%20Manager%20Platform&origin=GLOBAL_SEARCH_HEADER\n\n---\n\n### 1. Referral Ask (First-Degree Connection, < 90 words)\n> Hi [Name], I noticed Example Co. A has an opening for Senior Product Manager, Platform. Having spent almost 14 years in payments technology at PayGrid and Fiserv\u2014contributing to $30M in net revenue across six domestic schemes, owning a 65K TPS settlement platform, and shipping a Claude agentic validation system that prevented $7.5M in exposure in one week\u2014I see strong alignment. Would you be open to submitting an internal referral or connecting me with the hiring manager? No worries at all if not.\n\n### 2. Cold Note to Hiring Manager (< 90 words)\n> Hi [Name],\n>\n> I\u2019ve followed Example Co. A\u2019s platform work closely. Most recently at PayGrid (Global Acquiring Platform), I contributed to $30M in net revenue across six domestic schemes, owned a 400+-acquirer settlement platform (65K TPS, 24h SLA), and led a Claude-based validation system that prevented $7.5M in high-risk exposure in one week (p95 <1.2s).\n>\n> Would you be open to a 15-minute chat on how this acquiring, settlement, and applied AI background can support your roadmap?\n>\n> Best, Alex Rivera (https://linkedin.com/in/alex-rivera-pm-demo)\n\n### 3. Note to Tech Recruiter (< 70 words)\n> Hi [Name],\n>\n> Reaching out regarding Senior Product Manager, Platform at Example Co. A. I\u2019m a Senior Payments PM (almost 14 yrs across PayGrid L6 & FinCore Systems, CSPO, 2x PayGrid Excellence Award) with $30M net revenue contribution, a 65K TPS settlement platform, and $7.5M prevented in 1 week via agentic AI validation.\n>\n> Happy to share my tailored CV: https://linkedin.com/in/alex-rivera-pm-demo\n>\n> Best, Alex\n\n### 4. Day 5 Follow-Up\n> Hi [Name], following up briefly on my note regarding Example Co. A\u2019s Senior Product Manager, Platform. Remains top of my list\u2014would welcome a short conversation whenever convenient. Thanks!\n"
     },
-    "plaid-senior-product-manager-ag/panel_review.md": {
+    "example-co-a-senior-product-manager-pl/panel_review.md": {
       "ok": true,
       "filename": "panel_review.md",
-      "content": "# career-ops 5-Persona Agentic JD Scrutiny: Plaid \u2013 Senior Product Manager, Agentic Risk AI\n\n## Verdict (lead)\n**Apply. Apply (4.0\u20134.39) \u2014 Bar Raiser Vote: INCLINED (Rank Rubric 84/100, Block G: Proceed with Caution).**\n\n- **Location / Work Auth:** San Francisco, CA \u2014 Abroad role: verify visa sponsorship (`FLAG`)\n- **Language Gate:** English working language (`PASS`)\n- **Role Archetype:** B2B Platform & Technical PM\n- **Recommended Master CV:** Generalist Senior Technical Product Manager (Master CV #3)\n- **Market Salary Benchmark:** Avg ~$258k ($205k \u2013 $310k \u2022 Levels.fyi / Glassdoor Market Est.; Unstated in JD)\n- **Career-Ops Global Score:** **4.14 / 5.0** (Apply (4.0\u20134.39)) | Evidence Confidence: **Low**\n- **Internal Rank Rubric:** 84 / 100 (Strong Fit) | Legacy UI Score: 7.6 / 10\n\n---\n\n## Block G \u2014 Posting Legitimacy & Risk Summary: **Proceed with Caution**\n> Prior-contact FYI: tracked application to Plaid (Senior Product Manager, Agentic Risk AI, status=applied, date=2026-12-18). Factor into effort/referral strategy.\n\n| Signal | Weight | Observation |\n|---|---|---|\n| Geo / Work-Mode Consistency | **Positive** | Location (San Francisco, CA) aligns with body text. |\n| Hiring Entity / Agency Check | **Positive** | Direct employer posting (Plaid). |\n| JD Substance & Role Clarity | **Concerning** | Brief or incomplete JD (18 words); fetch full posting or ask recruiter for full scope. |\n| Employment Classification | **Positive** | Clear full-time / standard employment framing. |\n| AI Claims vs Infrastructure | **Positive** | Consistent technical scope and tooling expectations. |\n| Prompt Injection / Guard | **Positive** | Clean external text (posting_guard passed). |\n\n---\n\n## Pass-1 Requirement Extraction -> Verified Evidence (Block B)\n| Band | Requirement | JD Evidence (Quote) | Grounded Evidence (`candidate-facts.md`) | Fit |\n|---|---|---|---|---|\n| high (structural) | Applied AI & Agentic Systems in Production | Lead 0-to-1 agentic AI risk and transaction validation workflows with shadow-mode evaluation, deterministic gu | Led 0-to-1 Claude transaction-validation system ($7.5M exposure prevented in 1 week, shadow-mode evals, p95 <1.2s, TTFT <350ms) + ~50% faster Claude delivery (~10 FTEs in Jira). | **Strong** |\n| high (structural) | Regulatory Compliance, Tokenisation & Risk | Matched keyword 'risk' in role/JD text. | Grew EU COF/MIT/CIT token volume +25%; resolved UDAAP/fair-lending via hybrid MVP (0 escalations); handled Apple Pay India RBI data-center readiness (0 pilot errors). | **Strong** |\n| high (structural) | Senior PM Discovery, RICE & Stakeholder Execution | Matched keyword 'cross-functional' in role/JD text. | Prioritised RICE roadmap for 4 scrum teams (~24 people) with VP sign-off; led 12 direct reports at FinCore; CSPO & 2x PayGrid Excellence Award winner. | **Strong** |\n\n---\n\n## 5-Persona Screening Panel Evaluations\n### \ud83e\udd16 ATS Parser & Filter \u2014 **4.3 / 5** (`PASS`)\n*86% JD keyword coverage across 7 detected domain terms \u2022 Single-column DOCX clean.*\n\n- **Strengths / Passes:**\n  - Matched JD keywords (6): ai, agentic, risk, evaluation, shadow-mode, deterministic.\n  - DOCX pipeline preserves single-column ATS structure, standard headings, email in body, and avoids employer-in-role title distortion.\n  - Experience (~14 yrs total / ~10 yrs PM) & CSPO satisfy typical Senior PM screening filters.\n- **Concerns / Risks:**\n  - Unmatched JD terms on Master CV (1): guardrails \u2014 DO NOT fabricate; use adjacent framing only where truthful.\n- **Actions / Positioning:**\n  - Mirror exact JD terminology for truth-backed skills (e.g., 'clearing & settlement', 'Payments 2.0 Kafka microservices', 'CI/CD AI workflows') in top Summary.\n  - Keep Visa / FinCore employer blocks cleanly separated without cramming 'FinCore' into job titles unnecessarily unless ATS-parsed cleanly.\n\n### \ud83d\udc64 HR / Recruiter \u2014 **3.9 / 5** (`CONDITIONAL`)\n*Target Level Fit (PayGrid L6 -> Senior/Staff PM)*\n\n- **Strengths / Passes:**\n  - Marquee brand progression: PayGrid (L6 PM, 2x PayGrid Excellence Award 2024 & 2025) + FinCore Systems (Top Performer 2013\u20132018; ~14 yrs payments, ~10 yrs PM).\n  - Location & Work Auth: Abroad role: verify visa sponsorship | English working language.\n  - Compensation unstated in JD (verify fixed vs bonus/equity on recruiter call). Probable Market Range (Levels.fyi / Glassdoor Market Est.): Avg ~$258k \u2022 $205k \u2013 $310k (Top-tier US fintech TC + RSUs).\n- **Concerns / Risks:**\n  - Visa sponsorship unverified in posting text\n  - Career Break - Professional Development (Oct 2026 - Present): Framed proactively on Master CV with 3 completed applied-AI certifications; never mention restructuring/layoff on paper.\n- **Actions / Positioning:**\n  - Attach Warm Referral Path before applying online (use direct LinkedIn Recruiter & Peer Search links in Outreach).\n  - Ask in first recruiter call: fixed base split, notice/joining timeline flexibility, and exact hiring band/level.\n- **Likely Probe Questions:**\n  - Tell me briefly about your transition out of Visa in Sept 2026 and what you're optimizing for next.\n  - What is your current notice/availability and target fixed compensation structure?\n\n### \u2699\ufe0f Tech Lead / Architect \u2014 **4.3 / 5** (`PASS`)\n*Strong technical PM credibility (0 rail/arch matches, 4 AI/automation signals).*\n\n- **Strengths / Passes:**\n  - Rare protocol-level PM depth: ISO 8583/20022, BASE I/II, SMS/DMS, STIP, EMV 3DS 2.x/SCA, BIN routing (EFTPOS/MADA), COF/MIT/CIT.\n  - Proven modernization & scale: 65K TPS self-service settlement platform (400+ acquirers, 24h SLA) + 5-microservice roadmap (~85% monolith logic).\n  - Production Agentic AI: 0-to-1 Claude transaction-validation system ($7.5M high-risk exposure prevented in 1 week, shadow-mode evals, p95 <1.2s, TTFT <350ms) + ~50% faster Claude delivery.\n- **Concerns / Risks:**\n  - Tool-of-Trade Boundary (career-ops CRITICAL rule): Clearly separate Production AI (agentic workflows, shadow-mode evals, guardrails, latency p95/TTFT) from Studied AI knowledge (RAG, embeddings, vector DBs, MCP, model routing).\n  - Non-core stack watch: If JD demands consumer mobile SDKs, Web3/stablecoin smart contracts, or ML model fine-tuning ownership, treat as engineering-partnered or honest gap.\n- **Actions / Positioning:**\n  - Be ready to draw an end-to-end auth -> clearing -> Kafka/batch settlement (65K TPS) -> shadow-mode AI validation sequence diagram cleanly.\n  - Quantify technical trade-offs (UDAAP hybrid MVP pivot, Apple Pay India RBI localization, Fast Refund scope trimming).\n- **Likely Probe Questions:**\n  - Walk me through your 0-to-1 Claude transaction-validation system ($7.5M prevented in 1 week, p95 <1.2s, TTFT <350ms)\u2014how did your shadow-mode evaluation framework protect deterministic controls?\n  - Walk me through splitting ~85% of the legacy validation/transformation monolith into 5 microservices and running batch settlement up to 65K TPS in a 24h SLA\u2014how did you handle single-pass validation and zero-downtime cutover?\n  - How did you resolve UDAAP/fair-lending concerns by pivoting from a fully automated rule engine to a hybrid MVP, and how do you structure human-in-the-loop guardrails?\n\n### \ud83c\udfaf Hiring Manager \u2014 **4.2 / 5** (`PASS`)\n*Archetype: B2B Platform & Technical PM \u2022 Recommended CV: Generalist Senior Technical Product Manager (Master CV #3)*\n\n- **Strengths / Passes:**\n  - Sell Senior Without Lying: Anchor on $30M net revenue contribution + $7.5M agentic AI validation system + VP-signed RICE roadmap across 4 scrum teams (~24 people) + FinCore 12 direct reports; acknowledge cleanly that PayGrid L6 was high-autonomy IC PM without formal direct reports.\n  - Commercial & customer impact: contributed to $30M net revenue across 6 domestic schemes + $7.5M prevented in 1 week via agentic AI + +25% EU token volume + +18% CEMEA instalments.\n  - Execution & initiative: stepped in during peer PM leave on Acquirer Onboarding Platform (400+ acquirers, +25% onboarding speed), resolved UDAAP concerns via hybrid MVP, and shipped Claude prototypes to pilot clients.\n- **Concerns / Risks:**\n  - Detected 0 missing & 0 partial requirements in Pass-1 JD matrix \u2014 address explicitly in cover note & HM screen.\n  - Enterprise-to-Startup Speed Objection: Counter proactively with ~50% faster Claude delivery (SMCC Japan 6 wks -> 2 wks), Fast Refund scope trimming, and 0-to-1 Claude agentic validation system.\n- **Actions / Positioning:**\n  - Lead with Generalist Senior Technical Product Manager (Master CV #3) framing + top 4 tailored proof points.\n  - If downleveled (e.g., Staff -> Senior PM), negotiate clear 6-12 month charter/promotion criteria rather than defending title ego.\n- **Likely Probe Questions:**\n  - Show me how you built the RICE prioritisation model across 4 scrum teams (~24 people) and got VP sign-off\u2014what top request did you say NO to?\n  - How did you discover the unroadmapped COF logic gap (+25% EU tokens) and Visa Instalment Plan gap (+18% CEMEA) from a platform/rails seat?\n\n### \u2696\ufe0f Bar Raiser \u2014 **4.1 / 5** (`INCLINED`)\n*Bar Vote: INCLINED \u2022 Global Score: 4.14/5 (Apply (4.0\u20134.39)) \u2022 Evidence: Low*\n\n- **Strengths / Passes:**\n  - Evidence Confidence: Low \u2014 grounded strictly in canonical Master CV & candidate-facts.md (no unverified metrics or tool-of-trade inflation).\n  - Strongest defensible anchors: $30M net rev contribution (6 domestic schemes), $7.5M agentic AI validation (1 wk live data, p95 <1.2s), 65K TPS self-service settlement (400+ acquirers), ~50% faster Claude delivery (~10 FTEs in Jira).\n- **Concerns / Risks:**\n  - Attribution Audit ($9.2M Visa / $11M FinCore / $7.5M Agentic AI): Bar Raiser will probe exact attribution. Clarify $7.5M was high-risk exposure prevented in 1 week of live data under shadow-mode evaluation; $9.2M Visa was Customer Support-attributed post-release via automated settlement regeneration; $11M FinCore was estimated merchant exposure prevented via upstream validation.\n  - Headcount & People Management Clarity: PayGrid L6 role prioritised for 4 scrum teams (~24 people) with ZERO formal direct reports. Do not conflate dotted-line engineering squads with direct reporting; lean on FinCore (2019\u20132021) 12 direct reports (10 Austin, 2 Chicago) + 100+ hiring interviews.\n  - FTE Metric Precision: Keep the two Visa FTE numbers strictly separated\u2014Settlement automation removed a manual dependency regularly tying up 8 FTEs (15 at peak), while Claude AI-assisted delivery cut per-feature staffing (1 dev + 2 testers -> 1 + 1), saving ~10 FTEs tracked in Jira.\n  - Departure-Timing Honesty (Fast Refund & Apple Pay India): Both Fast Refund (24h / 97% in release testing) and Apple Pay India (0 pilot errors) went live with clients after your Sep 2026 departure\u2014state that cleanly, exactly as on the Master CV.\n- **Actions / Positioning:**\n  - Resolve any missing Gap Questions before submitting cover note or answers.\n  - Rehearse attribution & management-scope clarifications out loud so they sound crisp, honest, and executive-grade.\n- **Likely Probe Questions:**\n  - If Customer Support attributed the $9.2M protection at PayGrid, what specific mechanism did YOU design and prove wasn't just normal incident recovery?\n  - Have you actually managed PMs directly at PayGrid, or were you strictly an individual contributor coordinating engineers?\n  - Tell me about a time your compliance or platform launch priority collided with commercial cost or speed\u2014why did you make that call?\n\n"
+      "content": "# career-ops 5-Persona Agentic JD Scrutiny: Example Co. A \u2013 Senior Product Manager, Platform\n\n## Verdict (lead)\n**Apply. Apply (4.0\u20134.39) \u2014 Bar Raiser Vote: INCLINED (Rank Rubric 72/100, Block G: Proceed with Caution).**\n\n- **Location / Work Auth:** San Francisco, CA \u2014 Abroad role: verify visa sponsorship (`FLAG`)\n- **Language Gate:** English working language (`PASS`)\n- **Role Archetype:** Applied AI + Payments Platform PM\n- **Recommended Master CV:** Payments, Acquiring & Core Rails Specialist (Master CV #1)\n- **Market Salary Benchmark:** Avg ~$258k ($205k \u2013 $310k \u2022 Levels.fyi / Glassdoor Market Est.; Unstated in JD)\n- **Career-Ops Global Score:** **4.28 / 5.0** (Apply (4.0\u20134.39)) | Evidence Confidence: **Low**\n- **Internal Rank Rubric:** 72 / 100 (Good Fit) | Legacy UI Score: 7.0 / 10\n\n---\n\n## Block G \u2014 Posting Legitimacy & Risk Summary: **Proceed with Caution**\n\n| Signal | Weight | Observation |\n|---|---|---|\n| Geo / Work-Mode Consistency | **Positive** | Location (San Francisco, CA) aligns with body text. |\n| Hiring Entity / Agency Check | **Positive** | Direct employer posting (Example Co. A). |\n| JD Substance & Role Clarity | **Concerning** | Brief or incomplete JD (17 words); fetch full posting or ask recruiter for full scope. |\n| Employment Classification | **Positive** | Clear full-time / standard employment framing. |\n| AI Claims vs Infrastructure | **Positive** | Consistent technical scope and tooling expectations. |\n| Prompt Injection / Guard | **Positive** | Clean external text (posting_guard passed). |\n\n---\n\n## Pass-1 Requirement Extraction -> Verified Evidence (Block B)\n| Band | Requirement | JD Evidence (Quote) | Grounded Evidence (`candidate-facts.md`) | Fit |\n|---|---|---|---|---|\n| high (structural) | Clearing, Settlement & Protocol Rails | Seeking a Senior Product Manager to lead platform settlement workflows, AI-assisted validation controls, and c | Owned self-service settlement platform (65K TPS, 24h SLA, removing 8 FTEs regular / 15 peak); split ~85% monolith into 5 microservices; 100% BASE II compliance. | **Strong** |\n| high (structural) | Applied AI & Agentic Systems in Production | Matched keyword 'ai' in role/JD text. | Led 0-to-1 Claude transaction-validation system ($7.5M exposure prevented in 1 week, shadow-mode evals, p95 <1.2s, TTFT <350ms) + ~50% faster Claude delivery (~10 FTEs in Jira). | **Strong** |\n| high (structural) | Senior PM Discovery, RICE & Stakeholder Execution | Matched keyword 'cross-functional' in role/JD text. | Prioritised RICE roadmap for 4 scrum teams (~24 people) with VP sign-off; led 12 direct reports at FinCore; CSPO & 2x PayGrid Excellence Award winner. | **Strong** |\n\n---\n\n## 5-Persona Screening Panel Evaluations\n### \ud83e\udd16 ATS Parser & Filter \u2014 **4.4 / 5** (`PASS`)\n*100% JD keyword coverage across 2 detected domain terms \u2022 Single-column DOCX clean.*\n\n- **Strengths / Passes:**\n  - Matched JD keywords (2): settlement, ai.\n  - DOCX pipeline preserves single-column ATS structure, standard headings, email in body, and avoids employer-in-role title distortion.\n  - Experience (~14 yrs total / ~10 yrs PM) & CSPO satisfy typical Senior PM screening filters.\n- **Concerns / Risks:**\n  - Zero critical keyword blindspots detected.\n- **Actions / Positioning:**\n  - Mirror exact JD terminology for truth-backed skills (e.g., 'clearing & settlement', 'Payments 2.0 Kafka microservices', 'CI/CD AI workflows') in top Summary.\n  - Keep Visa / FinCore employer blocks cleanly separated without cramming 'FinCore' into job titles unnecessarily unless ATS-parsed cleanly.\n\n### \ud83d\udc64 HR / Recruiter \u2014 **3.9 / 5** (`CONDITIONAL`)\n*Target Level Fit (PayGrid L6 -> Senior/Staff PM)*\n\n- **Strengths / Passes:**\n  - Marquee brand progression: PayGrid (L6 PM, 2x PayGrid Excellence Award 2024 & 2025) + FinCore Systems (Top Performer 2013\u20132018; ~14 yrs payments, ~10 yrs PM).\n  - Location & Work Auth: Abroad role: verify visa sponsorship | English working language.\n  - Compensation unstated in JD (verify fixed vs bonus/equity on recruiter call). Probable Market Range (Levels.fyi / Glassdoor Market Est.): Avg ~$258k \u2022 $205k \u2013 $310k (Top-tier US fintech TC + RSUs).\n- **Concerns / Risks:**\n  - Visa sponsorship unverified in posting text\n  - Career Break - Professional Development (Oct 2026 - Present): Framed proactively on Master CV with 3 completed applied-AI certifications; never mention restructuring/layoff on paper.\n- **Actions / Positioning:**\n  - Attach Warm Referral Path before applying online (use direct LinkedIn Recruiter & Peer Search links in Outreach).\n  - Ask in first recruiter call: fixed base split, notice/joining timeline flexibility, and exact hiring band/level.\n- **Likely Probe Questions:**\n  - Tell me briefly about your transition out of Visa in Sept 2026 and what you're optimizing for next.\n  - What is your current notice/availability and target fixed compensation structure?\n\n### \u2699\ufe0f Tech Lead / Architect \u2014 **4.2 / 5** (`PASS`)\n*Strong technical PM credibility (1 rail/arch matches, 1 AI/automation signals).*\n\n- **Strengths / Passes:**\n  - Rare protocol-level PM depth: ISO 8583/20022, BASE I/II, SMS/DMS, STIP, EMV 3DS 2.x/SCA, BIN routing (EFTPOS/MADA), COF/MIT/CIT.\n  - Proven modernization & scale: 65K TPS self-service settlement platform (400+ acquirers, 24h SLA) + 5-microservice roadmap (~85% monolith logic).\n  - Production Agentic AI: 0-to-1 Claude transaction-validation system ($7.5M high-risk exposure prevented in 1 week, shadow-mode evals, p95 <1.2s, TTFT <350ms) + ~50% faster Claude delivery.\n- **Concerns / Risks:**\n  - Tool-of-Trade Boundary (career-ops CRITICAL rule): Clearly separate Production AI (agentic workflows, shadow-mode evals, guardrails, latency p95/TTFT) from Studied AI knowledge (RAG, embeddings, vector DBs, MCP, model routing).\n  - Non-core stack watch: If JD demands consumer mobile SDKs, Web3/stablecoin smart contracts, or ML model fine-tuning ownership, treat as engineering-partnered or honest gap.\n- **Actions / Positioning:**\n  - Be ready to draw an end-to-end auth -> clearing -> Kafka/batch settlement (65K TPS) -> shadow-mode AI validation sequence diagram cleanly.\n  - Quantify technical trade-offs (UDAAP hybrid MVP pivot, Apple Pay India RBI localization, Fast Refund scope trimming).\n- **Likely Probe Questions:**\n  - Walk me through your 0-to-1 Claude transaction-validation system ($7.5M prevented in 1 week, p95 <1.2s, TTFT <350ms)\u2014how did your shadow-mode evaluation framework protect deterministic controls?\n  - Walk me through splitting ~85% of the legacy validation/transformation monolith into 5 microservices and running batch settlement up to 65K TPS in a 24h SLA\u2014how did you handle single-pass validation and zero-downtime cutover?\n  - How did you resolve UDAAP/fair-lending concerns by pivoting from a fully automated rule engine to a hybrid MVP, and how do you structure human-in-the-loop guardrails?\n\n### \ud83c\udfaf Hiring Manager \u2014 **4.7 / 5** (`PASS`)\n*Archetype: Applied AI + Payments Platform PM \u2022 Recommended CV: Payments, Acquiring & Core Rails Specialist (Master CV #1)*\n\n- **Strengths / Passes:**\n  - Sell Senior Without Lying: Anchor on $30M net revenue contribution + $7.5M agentic AI validation system + VP-signed RICE roadmap across 4 scrum teams (~24 people) + FinCore 12 direct reports; acknowledge cleanly that PayGrid L6 was high-autonomy IC PM without formal direct reports.\n  - Commercial & customer impact: contributed to $30M net revenue across 6 domestic schemes + $7.5M prevented in 1 week via agentic AI + +25% EU token volume + +18% CEMEA instalments.\n  - Execution & initiative: stepped in during peer PM leave on Acquirer Onboarding Platform (400+ acquirers, +25% onboarding speed), resolved UDAAP concerns via hybrid MVP, and shipped Claude prototypes to pilot clients.\n- **Concerns / Risks:**\n  - Detected 0 missing & 0 partial requirements in Pass-1 JD matrix \u2014 address explicitly in cover note & HM screen.\n  - Enterprise-to-Startup Speed Objection: Counter proactively with ~50% faster Claude delivery (SMCC Japan 6 wks -> 2 wks), Fast Refund scope trimming, and 0-to-1 Claude agentic validation system.\n- **Actions / Positioning:**\n  - Lead with Payments, Acquiring & Core Rails Specialist (Master CV #1) framing + top 4 tailored proof points.\n  - If downleveled (e.g., Staff -> Senior PM), negotiate clear 6-12 month charter/promotion criteria rather than defending title ego.\n- **Likely Probe Questions:**\n  - Show me how you built the RICE prioritisation model across 4 scrum teams (~24 people) and got VP sign-off\u2014what top request did you say NO to?\n  - How did you discover the unroadmapped COF logic gap (+25% EU tokens) and Visa Instalment Plan gap (+18% CEMEA) from a platform/rails seat?\n\n### \u2696\ufe0f Bar Raiser \u2014 **4.3 / 5** (`INCLINED`)\n*Bar Vote: INCLINED \u2022 Global Score: 4.28/5 (Apply (4.0\u20134.39)) \u2022 Evidence: Low*\n\n- **Strengths / Passes:**\n  - Evidence Confidence: Low \u2014 grounded strictly in canonical Master CV & candidate-facts.md (no unverified metrics or tool-of-trade inflation).\n  - Strongest defensible anchors: $30M net rev contribution (6 domestic schemes), $7.5M agentic AI validation (1 wk live data, p95 <1.2s), 65K TPS self-service settlement (400+ acquirers), ~50% faster Claude delivery (~10 FTEs in Jira).\n- **Concerns / Risks:**\n  - Attribution Audit ($9.2M Visa / $11M FinCore / $7.5M Agentic AI): Bar Raiser will probe exact attribution. Clarify $7.5M was high-risk exposure prevented in 1 week of live data under shadow-mode evaluation; $9.2M Visa was Customer Support-attributed post-release via automated settlement regeneration; $11M FinCore was estimated merchant exposure prevented via upstream validation.\n  - Headcount & People Management Clarity: PayGrid L6 role prioritised for 4 scrum teams (~24 people) with ZERO formal direct reports. Do not conflate dotted-line engineering squads with direct reporting; lean on FinCore (2019\u20132021) 12 direct reports (10 Austin, 2 Chicago) + 100+ hiring interviews.\n  - FTE Metric Precision: Keep the two Visa FTE numbers strictly separated\u2014Settlement automation removed a manual dependency regularly tying up 8 FTEs (15 at peak), while Claude AI-assisted delivery cut per-feature staffing (1 dev + 2 testers -> 1 + 1), saving ~10 FTEs tracked in Jira.\n  - Departure-Timing Honesty (Fast Refund & Apple Pay India): Both Fast Refund (24h / 97% in release testing) and Apple Pay India (0 pilot errors) went live with clients after your Sep 2026 departure\u2014state that cleanly, exactly as on the Master CV.\n- **Actions / Positioning:**\n  - Resolve any missing Gap Questions before submitting cover note or answers.\n  - Rehearse attribution & management-scope clarifications out loud so they sound crisp, honest, and executive-grade.\n- **Likely Probe Questions:**\n  - If Customer Support attributed the $9.2M protection at PayGrid, what specific mechanism did YOU design and prove wasn't just normal incident recovery?\n  - Have you actually managed PMs directly at PayGrid, or were you strictly an individual contributor coordinating engineers?\n  - Tell me about a time your compliance or platform launch priority collided with commercial cost or speed\u2014why did you make that call?\n\n"
     },
-    "plaid-senior-product-manager-ag/portal_descriptions.md": {
+    "example-co-a-senior-product-manager-pl/portal_descriptions.md": {
       "ok": true,
       "filename": "portal_descriptions.md",
-      "content": "# Portal Role Summary & Skills: Plaid - Senior Product Manager, Agentic Risk AI\n\nReady-to-paste plain-text **Role Descriptions** (for Workday / Greenhouse / Lever experience boxes) and **Skills** tags ordered by relevance to this Plaid (Senior Product Manager, Agentic Risk AI) JD.\n\n---\n\n## 1. Role Descriptions (Plain Text, Simple Hyphens)\n\n### VISA (Oct 2021 - Sep 2026)\n**Use title:** `Senior Product Manager / Product Owner, PayGrid Core & Merchant Connect`\n*(Progression: Technical Product Analyst -> Technical Product Manager -> Senior PM)*\n\n```text\nProduct owner for card acquiring, clearing and settlement platforms across APAC, CEMEA, Europe and the Americas, working with Engineering, Architecture, Commercial and Operations teams.\n\n- Owned requirements, ISO field mapping, and cross-functional delivery for six domestic card schemes (MADA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit), contributing to $30M in net revenue.\n- Owned the roadmap across four Scrum teams (~24 engineers and testers), prioritised with RICE and signed off by VP.\n- Owned the roadmap for a self-service settlement platform serving 400+ acquiring banks (batches up to 65K TPS in a 24-hour SLA).\n- Led a 0-to-1 Claude-based transaction-validation system with human-in-the-loop review and shadow-mode evaluation, preventing $7.5M in high-risk exposure in one week.\n```\n\n### FINCORE SYSTEMS (Jan 2013 - Sep 2021, Enterprise Merchant Processing)\n**Use title:** `Team Lead - Product Manager`\n*(Progression: Process Executive, Project Lead, Product Manager (Automation), Product Manager (EMV Certification), Team Lead)*\n\n```text\nProduct management and certification leadership on the FinCore Merchant Services merchant acquiring account, covering credit, debit, prepaid, fleet, EBT and corporate/purchase cards.\n\n- Led a 12-member cross-functional team of product analysts and QA specialists across Austin and Chicago, cutting certification cycles by 40%.\n- Built an 8-bot RPA validation suite reducing 300 analyst-hours/day to a 1-hour automated run, protecting an estimated $11M in processing accuracy.\n```\n\n### Portal Application Notes\n- **Check character limits:** If a Workday/portal box cuts you off, drop the lowest-ranked PayGrid bullet first (`Led a 0-to-1 Claude-based transaction-validation system with human-in-the-loop review an...`) and/or the lowest-ranked FinCore bullet (`Built an 8-bot RPA validation suite reducing 300 analyst-hours/day to a 1-hour automated...`).\n- **Match CV verbatim:** Titles, dates, and metrics match `resume.md` / `.docx` for background verification.\n- **Split Visa entries if needed:** If the portal form prefers separate entries per role, split Visa into its three titles (`Senior Product Manager / Product Owner`, `Technical Product Manager`, `Technical Product Analyst`) with their respective dates.\n\n---\n\n## 2. Skills to Add (Ordered by JD Match)\n\nAdd the **Top priority** group first if the portal caps the number of skill tags.\n\n### Top priority (direct JD matches)\nProduct Management\nProduct Roadmap\nCard Products (Debit and Credit)\nAuthorization, Clearing and Settlement\nUser Stories and Acceptance Criteria\nCross-Functional Leadership\nChargebacks and Disputes\nFX and Multicurrency\nCertified Scrum Product Owner (CSPO)\nAgentic AI Workflows\nPrompt Engineering\nClaude and Claude Code\nLLM Evaluation and Guardrails\nCommercial and Corporate Cards\nPrepaid and Fleet Cards\n### Technical and platform\nREST APIs\nMicroservices\nKafka\nEMV\nEMV 3DS\nNetwork Tokenization\nPCI-DSS\nISO 20022\nPayment Gateways\n### Product practice\nRICE Prioritization\nAgile\nScrum\nRelease Governance\nGo-to-Market\nCompetitive Analysis\nOKRs\n### AI (JD mentions AI / automation)\nGenerative AI\nRAG\nHuman-in-the-Loop\n### Other cards-domain skills from your CV\nPurchase Cards\nRegulatory Compliance\nFraud and Risk Controls\n"
+      "content": "# Portal Role Summary & Skills: Example Co. A - Senior Product Manager, Platform\n\nReady-to-paste plain-text **Role Descriptions** (for Workday / Greenhouse / Lever experience boxes) and **Skills** tags ordered by relevance to this Example Co. A (Senior Product Manager, Platform) JD.\n\n---\n\n## 1. Role Descriptions (Plain Text, Simple Hyphens)\n\n### VISA (Oct 2021 - Sep 2026)\n**Use title:** `Senior Product Manager / Product Owner, PayGrid Core & Merchant Connect`\n*(Progression: Technical Product Analyst -> Technical Product Manager -> Senior PM)*\n\n```text\nProduct owner for card acquiring, clearing and settlement platforms across APAC, CEMEA, Europe and the Americas, working with Engineering, Architecture, Commercial and Operations teams.\n\n- Owned requirements, ISO field mapping, and cross-functional delivery for six domestic card schemes (MADA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit), contributing to $30M in net revenue.\n- Owned the roadmap across four Scrum teams (~24 engineers and testers), prioritised with RICE and signed off by VP.\n- Owned the roadmap for a self-service settlement platform serving 400+ acquiring banks (batches up to 65K TPS in a 24-hour SLA).\n- Led a 0-to-1 Claude-based transaction-validation system with human-in-the-loop review and shadow-mode evaluation, preventing $7.5M in high-risk exposure in one week.\n```\n\n### FINCORE SYSTEMS (Jan 2013 - Sep 2021, Enterprise Merchant Processing)\n**Use title:** `Team Lead - Product Manager`\n*(Progression: Process Executive, Project Lead, Product Manager (Automation), Product Manager (EMV Certification), Team Lead)*\n\n```text\nProduct management and certification leadership on the FinCore Merchant Services merchant acquiring account, covering credit, debit, prepaid, fleet, EBT and corporate/purchase cards.\n\n- Led a 12-member cross-functional team of product analysts and QA specialists across Austin and Chicago, cutting certification cycles by 40%.\n- Built an 8-bot RPA validation suite reducing 300 analyst-hours/day to a 1-hour automated run, protecting an estimated $11M in processing accuracy.\n```\n\n### Portal Application Notes\n- **Check character limits:** If a Workday/portal box cuts you off, drop the lowest-ranked PayGrid bullet first (`Led a 0-to-1 Claude-based transaction-validation system with human-in-the-loop review an...`) and/or the lowest-ranked FinCore bullet (`Built an 8-bot RPA validation suite reducing 300 analyst-hours/day to a 1-hour automated...`).\n- **Match CV verbatim:** Titles, dates, and metrics match `resume.md` / `.docx` for background verification.\n- **Split Visa entries if needed:** If the portal form prefers separate entries per role, split Visa into its three titles (`Senior Product Manager / Product Owner`, `Technical Product Manager`, `Technical Product Analyst`) with their respective dates.\n\n---\n\n## 2. Skills to Add (Ordered by JD Match)\n\nAdd the **Top priority** group first if the portal caps the number of skill tags.\n\n### Top priority (direct JD matches)\nProduct Management\nProduct Roadmap\nCard Products (Debit and Credit)\nAuthorization, Clearing and Settlement\nUser Stories and Acceptance Criteria\nCross-Functional Leadership\nChargebacks and Disputes\nFX and Multicurrency\nCertified Scrum Product Owner (CSPO)\nAgentic AI Workflows\nPrompt Engineering\nClaude and Claude Code\nLLM Evaluation and Guardrails\nCommercial and Corporate Cards\nPrepaid and Fleet Cards\n### Technical and platform\nREST APIs\nMicroservices\nKafka\nEMV\nEMV 3DS\nNetwork Tokenization\nPCI-DSS\nISO 20022\nPayment Gateways\n### Product practice\nRICE Prioritization\nAgile\nScrum\nRelease Governance\nGo-to-Market\nCompetitive Analysis\nOKRs\n### AI (JD mentions AI / automation)\nGenerative AI\nRAG\nHuman-in-the-Loop\n### Other cards-domain skills from your CV\nPurchase Cards\nRegulatory Compliance\nFraud and Risk Controls\n"
     },
-    "plaid-senior-product-manager-ag/pre_submit_check.md": {
+    "example-co-a-senior-product-manager-pl/pre_submit_check.md": {
       "ok": true,
       "filename": "pre_submit_check.md",
-      "content": "# Pre-Submit Quality Review: Plaid \u2013 Senior Product Manager, Agentic Risk AI\n\n### Submission Readiness Score: 96 / 100\n**Final Approval:** **READY**\n\n---\n\n### Audit Criteria Breakdown:\n1. **Master CV & Facts Bank Grounding (100%):** Claims trace directly to canonical `profile/master_cv.md` & `references/candidate-facts.md` ($30M contribution, $7.5M agentic AI validation in 1 week, 65K TPS settlement, 8 FTEs regular / 15 peak settlement vs ~10 FTEs Jira AI delivery, no Visa exit reason exposed).\n2. **CV Hygiene & URL Check:** LinkedIn profile `linkedin.com/in/alex-rivera-pm-demo`, contact info verified, zero fabricated tools/domains, complete Jan 2013 \u2013 Present continuity.\n3. **ATS Compatibility (100%):** Single-column layout, conventional headings, saved as `CV_Plaid_Senior_Product_Manager_Ag_2026-12-22.docx`.\n4. **Prompt-Injection / Posting Guard:** posting_guard: clean.\n\n### Critical Fixes Before Applying:\n- None. All claims align with canonical Master CV & verified facts bank.\n\n### Optional Enhancements:\n- Confirm the application portal for Plaid is still accepting submissions before submitting.\n- Verify hiring manager / recruiter names on LinkedIn using the generated people-search links in outreach.md.\n"
+      "content": "# Pre-Submit Quality Review: Example Co. A \u2013 Senior Product Manager, Platform\n\n### Submission Readiness Score: 96 / 100\n**Final Approval:** **READY**\n\n---\n\n### Audit Criteria Breakdown:\n1. **Master CV & Facts Bank Grounding (100%):** Claims trace directly to canonical `profile/master_cv.md` & `references/candidate-facts.md` ($30M contribution, $7.5M agentic AI validation in 1 week, 65K TPS settlement, 8 FTEs regular / 15 peak settlement vs ~10 FTEs Jira AI delivery, no Visa exit reason exposed).\n2. **CV Hygiene & URL Check:** LinkedIn profile `linkedin.com/in/alex-rivera-pm-demo`, contact info verified, zero fabricated tools/domains, complete Jan 2013 \u2013 Present continuity.\n3. **ATS Compatibility (100%):** Single-column layout, conventional headings, saved as `CV_Example_Co_A_Senior_Product_Manager_Pl_2026-12-22.docx`.\n4. **Prompt-Injection / Posting Guard:** posting_guard: clean.\n\n### Critical Fixes Before Applying:\n- None. All claims align with canonical Master CV & verified facts bank.\n\n### Optional Enhancements:\n- Confirm the application portal for Example Co. A is still accepting submissions before submitting.\n- Verify hiring manager / recruiter names on LinkedIn using the generated people-search links in outreach.md.\n"
     },
-    "plaid-senior-product-manager-ag/resume.md": {
+    "example-co-a-senior-product-manager-pl/resume.md": {
       "ok": true,
       "filename": "resume.md",
-      "content": "# ALEX RIVERA\n**Senior Product Manager \u2013 Senior Product Manager, Agentic Risk AI | Payments Platforms, Merchant Acquiring and Agentic AI**\nSan Francisco, CA  |  +1 (555) 014-2890  |  alex.rivera.demo@example.com  |  linkedin.com/in/alex-rivera-pm-demo\n\n---\n\n## PROFESSIONAL SUMMARY\nSenior Product Manager with 14 years in payments technology (nearly 10 years in product management) across global acquiring platforms and enterprise merchant processing. Proven track record shipping high-throughput settlement rails (65K TPS), contributing to $30M in net revenue across six regional payment schemes, and delivering production agentic AI validation systems.\n\n## CORE COMPETENCIES\n- **Payments & Acquiring:** Merchant Acquiring, Clearing & Settlement, Domestic & Card Schemes, ISO 8583 / ISO 20022, Payment Gateways\n- **AI & Automation:** Agentic AI Workflows, Shadow-Mode Evaluation, Human-in-the-Loop Controls, RPA & Automated Validation\n- **Product Leadership:** RICE Prioritization, PRDs, Cross-Functional Delivery (4 Scrum Teams), Regulatory & Risk Alignment (UDAAP)\n\n## PROFESSIONAL EXPERIENCE\n\n### PayGrid \u2014 Global Acquiring Platform | San Francisco, CA\n#### **Senior Product Manager (Level L6)**\n*January 2025 \u2013 September 2026*\n- **Agentic AI Validation (0-to-1):** Led a Claude-based transaction-validation system with shadow-mode evaluation frameworks protecting deterministic controls; prevented $7.5M in high-risk exposure in one week of live traffic (p95 <1.2s; TTFT <350ms).\n- **Regional Scheme Expansion:** Contributed to $30M in net revenue by launching six regional payment schemes across EMEA and APAC.\n- **High-Throughput Settlement:** Owned the self-service settlement platform serving 400+ acquiring partners at up to 65K TPS within a 24-hour SLA.\n- **Operational Resilience:** Protected $9.2M in transaction revenue exposure as SME escalation lead on P1/SWAT incidents.\n- **Regulatory Governance:** Resolved UDAAP and fair-lending concerns by pivoting from a fully automated rule engine to a human-in-the-loop review model.\n\n### FinCore Systems \u2014 Enterprise Merchant Processing | Product Manager & Certification Lead\n*Jan 2013 \u2013 Sep 2021 | Austin, TX*\n- **Automated Transaction Validator:** Built an 8-bot RPA validation suite reducing 300 analyst-hours/day to a 1-hour automated run, protecting an estimated $11M in processing accuracy.\n- **Team & Delivery Leadership:** Led a 12-member cross-functional team of product analysts and QA specialists across Austin and Chicago, cutting certification cycles by 40%.\n\n## EDUCATION & CERTIFICATIONS\n- **B.S. in Computer Science** \u2014 State University\n- **Certified Scrum Product Owner (CSPO)**\n- **2x PayGrid Excellence Award** (2024, 2025)\n"
-    },
-    "stripe-staff-product-manager-pay/application_answers.md": {
-      "ok": true,
-      "filename": "application_answers.md",
-      "content": "# Application Form Answers: Stripe \u2013 Staff Product Manager, Payments Core\n*Grounded strictly in verified facts from canonical Master CV & `references/candidate-facts.md`.*\n\n---\n\n### 1. Relevant Experience\nI bring almost 14 years in payments technology\u2014nearly 10 in product management\u2014across merchant acquiring, authorisation, clearing, settlement, tokenisation, and agentic AI delivery at PayGrid (Global Payments Platform, Level L6) and FinCore Systems (Merchant Processing). At PayGrid, I contributed to $30M in net revenue across six domestic schemes and owned the roadmap for a self-service settlement platform serving 400+ acquiring banks at up to 65K TPS in a 24-hour SLA.\n\n### 2. Product Impact & Agentic AI\nAt PayGrid, I led a 0-to-1 Claude-based transaction-validation system with human review and shadow-mode evaluation frameworks protecting deterministic controls, preventing $7.5M in high-risk exposure in one week of live data (p95 end-to-end latency under 1.2s on ~300-token prompts; p95 TTFT under 350ms). Separately, Claude workflows with human review cut delivery schedules by ~50% on average (SMCC Japan: 6 weeks to 2 weeks, 67%), saving ~10 FTEs tracked in Jira.\n\n### 3. Regulatory & Compliance Trade-Off Judgement\nAt PayGrid, I resolved UDAAP and fair-lending concerns by pivoting from a fully automated rule engine to a hybrid MVP with zero regulatory escalations. On Apple Pay India, I handled settlement readiness by moving globally deployed code to the India data center (RBI) with zero processing errors in pilot transactions.\n\n### 4. Prioritization With Executive Stakeholders\nAt PayGrid, I prioritised the roadmap with RICE for four scrum teams (about 24 people) with VP sign-off on the final plan, balancing new-client revenue ($30M domestic schemes), automation savings (self-service settlement removing 8 FTEs regular / 15 peak), and P1 loss prevention.\n\n### 5. Influence Without Authority\nWhen another PM was absent on the Acquirer Onboarding Platform (400+ acquiring institutions), I stepped in, updated the currency list for a network mandate with architect approval, ran a transitional rollout with an in-portal cutover banner, shipped on the due date, and added batch attribute updates\u2014accelerating partner onboarding by 25%. At FinCore, after launching the Automated Transaction Validator, 25 of 30 analysts moved into Project Lead roles.\n\n### 6. Handling High-Severity Production Escalations\nAs SME escalation point on SWAT and P1 calls at PayGrid, I protected $9.2M in transaction revenue exposure across CEMEA, APAC, Europe, and the Americas by resolving P1 settlement failures and adding automated settlement regeneration. At FinCore, I protected an estimated $11M in merchant revenue and recovered $1.5M in ~1 month by tracing an authorisation-to-settlement code gap.\n\n### 7. Automation & Operational Scaling\nAt FinCore Systems, I built the Automated Transaction Validator (8 bots in Automation Anywhere, Java, ASP.NET, SQL), cutting certification cycles by 57% within five months and turning 300 analyst-hours a day into a 1-hour run (100% spec coverage under CI/CD; Director Special award, Dec 2017). Later at PayGrid, self-service settlement automation cut certification and settlement-file delivery to under 24 hours across 400+ banks (up to 65K TPS).\n\n### 8. People Leadership & Mentoring\nI led a 12-member team of product managers and analysts at FinCore (10 in Austin, 2 in Chicago; direct reports, Jul 2019\u2013Sep 2021), raising post-release accuracy from 80% to 97%, cutting P1 incidents by 19%, and lifting monthly certifications by +50% to +80%. I have interviewed 100+ candidates across my career, and at PayGrid prioritised for 4 scrum teams (~24 people) using velocity, burndown, and mentoring.\n\n### 9. Salary Expectation & Location\nTarget total compensation equivalent to USD 100,000\u2013200,000 globally (or competitive Bengaluru Senior PM / I6+ benchmark). Based in Bengaluru; open to relocating abroad within ~6 months where visa sponsorship is offered.\n\n### 10. Reason for Interest in Stripe\nStripe\u2019s platform scale aligns directly with my background in regulated payments rails, merchant acquiring, settlement infrastructure, and applied agentic AI. I\u2019m eager to bring almost 14 years of practical execution and product judgement to Staff Product Manager, Payments Core.\n"
-    },
-    "stripe-staff-product-manager-pay/cover_note.md": {
-      "ok": true,
-      "filename": "cover_note.md",
-      "content": "# Cover Note: Stripe \u2013 Staff Product Manager, Payments Core\n\n**Subject:** Staff Product Manager, Payments Core \u2013 Alex Rivera\n\nHi [Hiring Team / Stripe Product Leadership],\n\nAs a Senior Product Manager with almost 14 years in payments technology (nearly 10 in product management across Visa and FinCore / Fiserv), Stripe\u2019s focus on Staff Product Manager, Payments Core directly matches my experience taking regulated acquiring, settlement, and applied AI systems from spec to production:\n\n\u2022 **Domestic-Scheme Revenue & Scale:** Contributed to $30M in net revenue across six domestic schemes (KSA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit) and owned a self-service settlement platform serving 400+ acquiring banks at up to 65K TPS in a 24-hour SLA.\n\u2022 **Agentic AI in Production:** Led a 0-to-1 Claude-based transaction-validation system with shadow-mode evaluation frameworks protecting deterministic controls, preventing $7.5M in high-risk exposure in one week of live data (p95 <1.2s; TTFT <350ms), and cut delivery schedules ~50% on average (~10 FTEs tracked in Jira).\n\u2022 **Operational Resilience & Automation:** Protected $9.2M at PayGrid (post-release Customer Support attribution) and an estimated $11M at FinCore Systems, and built the Automated Transaction Validator turning 300 analyst-hours/day into a 1-hour run.\n\nCertified Scrum Product Owner (CSPO) and two-time PayGrid Excellence Award winner (2024, 2025)\u2014I would welcome 15 minutes to discuss how this background supports Stripe.\n\nBest regards,\nAlex Rivera\nSan Francisco, CA | +1 (555) 014-2890 | alex.rivera.demo@example.com | https://linkedin.com/in/alex-rivera-pm-demo\n"
-    },
-    "stripe-staff-product-manager-pay/fit.md": {
-      "ok": true,
-      "filename": "fit.md",
-      "content": "# Fit Screen: Stripe \u2013 Staff Product Manager, Payments Core\n\n## Verdict: STRETCH APPLY (Score: 7.9 / 10 | Rank Rubric: 77 / 100 \u2014 Strong Fit)\n- **Level Discipline:** STRETCH APPLICATION (Director/Lead+ vs PayGrid L6 Senior PM)\n- **Eligibility Gate:** FLAG (Abroad role: verify visa sponsorship)\n- **Language Gate:** PASS (English working language)\n- **Posting Guard:** posting_guard: clean\n\n### Estimated Market Salary\n- **Average:** Avg ~$401k\n- **Range:** $308k \u2013 $494k (Staff PM TC (base $210-260k + RSU))\n\n### Rubric Breakdown (1\u201310 UI Scale & 0\u2013100 Rank Scale)\n- **Domain Match (30%):** 9.2 / 10\n- **Seniority & Scope (20%):** 7.8 / 10\n- **Technical & AI Depth (15%):** 6.0 / 10\n- **Measurable Impact (15%):** 9.4 / 10\n- **Location & Sponsorship (20%):** 6.2 / 10\n\n### ATS & Recruiter Match Table\n| JD Requirement | Evidence on Master CV / Facts Bank | Strength |\n|---|---|---|\n| Payments / Acquiring / Settlement Rails | ~14 yrs (PayGrid Core, FinCore FinCore/Fiserv); 400+ acquirers, 65K TPS, ISO 8583/20022, BASE I/II, Kafka | **Strong** |\n| Senior PM Scope & Strategy (RICE / Roadmaps) | PayGrid L6 PM; RICE roadmap for 4 scrum teams (~24 people) with VP sign-off; 12-member direct team at FinCore | **Strong** |\n| Agentic AI & Applied AI in Production | 0-to-1 Claude validation system ($7.5M prevented in 1 week, p95 <1.2s, shadow-mode evals) + ~50% faster Claude delivery | **Strong** |\n\n### Red Flags a Recruiter Will Notice\n- Stretch Level Alert: JD targets Staff/Principal/Lead/Group PM/Director; Alex's Visa standing is I6 Senior PM (no formal direct reports at PayGrid). Treat as selective stretch.\n- Visa sponsorship unverified in posting text\n\n### Batched Gap Questions (Answer Together Before Submitting)\n1. This role is Staff/Director/Lead level (Stretch Application). Confirm you want to proceed with executive/IC-platform positioning?\n\n### Top 5 Grounded Proof Points\n1. Contributed to $30M in net revenue by bringing six domestic schemes (KSA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit) onto PayGrid Core.\n2. Led a 0-to-1 Claude-based agentic transaction-validation system with shadow-mode evaluation frameworks protecting deterministic controls, preventing $7.5M in high-risk exposure in one week of live data (p95 <1.2s; TTFT <350ms).\n3. Owned the roadmap for a self-service settlement platform serving 400+ acquiring banks processing batches up to 65K TPS in a 24-hour SLA, removing a manual dependency tying up 8 FTEs (15 at peak).\n4. Cut delivery schedules ~50% on average with Claude workflows and human review (SMCC Japan: 6 weeks to 2, 67%), saving ~10 FTEs tracked in Jira; built FinCore's Automated Transaction Validator turning 300 analyst-hours/day into a 1-hour run.\n5. Protected $9.2M at PayGrid (post-release Customer Support attribution) and an estimated $11M at FinCore Systems; recovered $1.5M in ~1 month by tracing an auth-to-settlement code gap; grew EU token volume +25% and CEMEA instalments +18%.\n"
-    },
-    "stripe-staff-product-manager-pay/jd.md": {
-      "ok": true,
-      "filename": "jd.md",
-      "content": "# Stripe \u2013 Staff Product Manager, Payments Core\n\n**Location:** San Francisco, CA\n**Source URL:** https://stripe.com/jobs\n**Integrity Gate:** `posting_guard: clean`\n\n## Sanitized Job Description\n\nWe are seeking a Senior/Staff Product Manager to lead global merchant acquiring, clearing, and high-throughput settlement rails (50K+ TPS), launching regional payment schemes and building AI-assisted risk validation controls.\n"
-    },
-    "stripe-staff-product-manager-pay/outreach.md": {
-      "ok": true,
-      "filename": "outreach.md",
-      "content": "# Outreach Messages: Stripe \u2013 Staff Product Manager, Payments Core\n\n### Direct LinkedIn People Search Links (Step 4.5 Safe Referral Discovery)\n- **Find Recruiters / TA at Stripe:** https://www.linkedin.com/search/results/people/?keywords=Stripe%20recruiter&origin=GLOBAL_SEARCH_HEADER\n- **Find Product Peers / Hiring Managers at Stripe:** https://www.linkedin.com/search/results/people/?keywords=Stripe%20Staff%20Product%20Manager%20Payments&origin=GLOBAL_SEARCH_HEADER\n\n---\n\n### 1. Referral Ask (First-Degree Connection, < 90 words)\n> Hi [Name], I noticed Stripe has an opening for Staff Product Manager, Payments Core. Having spent almost 14 years in payments technology at PayGrid and Fiserv\u2014contributing to $30M in net revenue across six domestic schemes, owning a 65K TPS settlement platform, and shipping a Claude agentic validation system that prevented $7.5M in exposure in one week\u2014I see strong alignment. Would you be open to submitting an internal referral or connecting me with the hiring manager? No worries at all if not.\n\n### 2. Cold Note to Hiring Manager (< 90 words)\n> Hi [Name],\n>\n> I\u2019ve followed Stripe\u2019s platform work closely. Most recently at PayGrid (Global Acquiring Platform), I contributed to $30M in net revenue across six domestic schemes, owned a 400+-acquirer settlement platform (65K TPS, 24h SLA), and led a Claude-based validation system that prevented $7.5M in high-risk exposure in one week (p95 <1.2s).\n>\n> Would you be open to a 15-minute chat on how this acquiring, settlement, and applied AI background can support your roadmap?\n>\n> Best, Alex Rivera (https://linkedin.com/in/alex-rivera-pm-demo)\n\n### 3. Note to Tech Recruiter (< 70 words)\n> Hi [Name],\n>\n> Reaching out regarding Staff Product Manager, Payments Core at Stripe. I\u2019m a Senior Payments PM (almost 14 yrs across PayGrid L6 & FinCore Systems, CSPO, 2x PayGrid Excellence Award) with $30M net revenue contribution, a 65K TPS settlement platform, and $7.5M prevented in 1 week via agentic AI validation.\n>\n> Happy to share my tailored CV: https://linkedin.com/in/alex-rivera-pm-demo\n>\n> Best, Alex\n\n### 4. Day 5 Follow-Up\n> Hi [Name], following up briefly on my note regarding Stripe\u2019s Staff Product Manager, Payments Core. Remains top of my list\u2014would welcome a short conversation whenever convenient. Thanks!\n"
-    },
-    "stripe-staff-product-manager-pay/panel_review.md": {
-      "ok": true,
-      "filename": "panel_review.md",
-      "content": "# career-ops 5-Persona Agentic JD Scrutiny: Stripe \u2013 Staff Product Manager, Payments Core\n\n## Verdict (lead)\n**Apply. Apply (4.0\u20134.39) \u2014 Bar Raiser Vote: INCLINED (STRETCH) (Rank Rubric 77/100, Block G: Proceed with Caution).**\n\n- **Location / Work Auth:** San Francisco, CA \u2014 Abroad role: verify visa sponsorship (`FLAG`)\n- **Language Gate:** English working language (`PASS`)\n- **Role Archetype:** Applied AI + Payments Platform PM\n- **Recommended Master CV:** Payments, Acquiring & Core Rails Specialist (Master CV #1)\n- **Market Salary Benchmark:** Avg ~$401k ($308k \u2013 $494k \u2022 Levels.fyi / Glassdoor Market Est.; Unstated in JD)\n- **Career-Ops Global Score:** **4.14 / 5.0** (Apply (4.0\u20134.39)) | Evidence Confidence: **Low**\n- **Internal Rank Rubric:** 77 / 100 (Strong Fit) | Legacy UI Score: 7.9 / 10\n\n---\n\n## Block G \u2014 Posting Legitimacy & Risk Summary: **Proceed with Caution**\n\n| Signal | Weight | Observation |\n|---|---|---|\n| Geo / Work-Mode Consistency | **Positive** | Location (San Francisco, CA) aligns with body text. |\n| Hiring Entity / Agency Check | **Positive** | Direct employer posting (Stripe). |\n| JD Substance & Role Clarity | **Concerning** | Brief or incomplete JD (29 words); fetch full posting or ask recruiter for full scope. |\n| Employment Classification | **Positive** | Clear full-time / standard employment framing. |\n| AI Claims vs Infrastructure | **Positive** | Consistent technical scope and tooling expectations. |\n| Prompt Injection / Guard | **Positive** | Clean external text (posting_guard passed). |\n\n---\n\n## Pass-1 Requirement Extraction -> Verified Evidence (Block B)\n| Band | Requirement | JD Evidence (Quote) | Grounded Evidence (`candidate-facts.md`) | Fit |\n|---|---|---|---|---|\n| high (structural) | Payments / Acquiring Platform Scale | We are seeking a Senior/Staff Product Manager to lead global merchant acquiring, clearing, and high-throughput | Contributed to $30M net revenue across 6 domestic schemes on Visa PayGrid Core/VPC; 400+ acquiring banks. | **Strong** |\n| high (structural) | Clearing, Settlement & Protocol Rails | Matched keyword 'clearing' in role/JD text. | Owned self-service settlement platform (65K TPS, 24h SLA, removing 8 FTEs regular / 15 peak); split ~85% monolith into 5 microservices; 100% BASE II compliance. | **Strong** |\n| high (structural) | Applied AI & Agentic Systems in Production | Matched keyword 'ai' in role/JD text. | Led 0-to-1 Claude transaction-validation system ($7.5M exposure prevented in 1 week, shadow-mode evals, p95 <1.2s, TTFT <350ms) + ~50% faster Claude delivery (~10 FTEs in Jira). | **Strong** |\n| high (structural) | Regulatory Compliance, Tokenisation & Risk | Matched keyword 'risk' in role/JD text. | Grew EU COF/MIT/CIT token volume +25%; resolved UDAAP/fair-lending via hybrid MVP (0 escalations); handled Apple Pay India RBI data-center readiness (0 pilot errors). | **Strong** |\n| high (structural) | Cross-Border & Multi-Market Payments | Matched keyword 'global' in role/JD text. | Owned 6 domestic schemes (KSA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit), EFTPOS/MADA co-brand routing, SMCC Japan (6 wks -> 2 wks), and +13 EU acquirers. | **Strong** |\n\n---\n\n## 5-Persona Screening Panel Evaluations\n### \ud83e\udd16 ATS Parser & Filter \u2014 **4.4 / 5** (`PASS`)\n*100% JD keyword coverage across 7 detected domain terms \u2022 Single-column DOCX clean.*\n\n- **Strengths / Passes:**\n  - Matched JD keywords (7): payments, acquiring, settlement, clearing, merchant, ai, risk.\n  - DOCX pipeline preserves single-column ATS structure, standard headings, email in body, and avoids employer-in-role title distortion.\n  - Experience (~14 yrs total / ~10 yrs PM) & CSPO satisfy typical Senior PM screening filters.\n- **Concerns / Risks:**\n  - Zero critical keyword blindspots detected.\n- **Actions / Positioning:**\n  - Mirror exact JD terminology for truth-backed skills (e.g., 'clearing & settlement', 'Payments 2.0 Kafka microservices', 'CI/CD AI workflows') in top Summary.\n  - Keep Visa / FinCore employer blocks cleanly separated without cramming 'FinCore' into job titles unnecessarily unless ATS-parsed cleanly.\n\n### \ud83d\udc64 HR / Recruiter \u2014 **3.4 / 5** (`CONDITIONAL`)\n*Stretch Level Alert: Director/GPM vs PayGrid L6 home base*\n\n- **Strengths / Passes:**\n  - Marquee brand progression: PayGrid (L6 PM, 2x PayGrid Excellence Award 2024 & 2025) + FinCore Systems (Top Performer 2013\u20132018; ~14 yrs payments, ~10 yrs PM).\n  - Location & Work Auth: Abroad role: verify visa sponsorship | English working language.\n  - Compensation unstated in JD (verify fixed vs bonus/equity on recruiter call). Probable Market Range (Levels.fyi / Glassdoor Market Est.): Avg ~$401k \u2022 $308k \u2013 $494k (Staff PM TC (base $210-260k + RSU)).\n- **Concerns / Risks:**\n  - Stretch Level Alert: JD targets Staff/Principal/Lead/Group PM/Director; Alex's Visa standing is I6 Senior PM (no formal direct reports at PayGrid). Treat as selective stretch.\n  - Visa sponsorship unverified in posting text\n  - Career Break - Professional Development (Oct 2026 - Present): Framed proactively on Master CV with 3 completed applied-AI certifications; never mention restructuring/layoff on paper.\n- **Actions / Positioning:**\n  - Attach Warm Referral Path before applying online (use direct LinkedIn Recruiter & Peer Search links in Outreach).\n  - Ask in first recruiter call: fixed base split, notice/joining timeline flexibility, and exact hiring band/level.\n- **Likely Probe Questions:**\n  - Tell me briefly about your transition out of Visa in Sept 2026 and what you're optimizing for next.\n  - What is your current notice/availability and target fixed compensation structure?\n\n### \u2699\ufe0f Tech Lead / Architect \u2014 **4.4 / 5** (`PASS`)\n*Strong technical PM credibility (2 rail/arch matches, 1 AI/automation signals).*\n\n- **Strengths / Passes:**\n  - Rare protocol-level PM depth: ISO 8583/20022, BASE I/II, SMS/DMS, STIP, EMV 3DS 2.x/SCA, BIN routing (EFTPOS/MADA), COF/MIT/CIT.\n  - Proven modernization & scale: 65K TPS self-service settlement platform (400+ acquirers, 24h SLA) + 5-microservice roadmap (~85% monolith logic).\n  - Production Agentic AI: 0-to-1 Claude transaction-validation system ($7.5M high-risk exposure prevented in 1 week, shadow-mode evals, p95 <1.2s, TTFT <350ms) + ~50% faster Claude delivery.\n- **Concerns / Risks:**\n  - Tool-of-Trade Boundary (career-ops CRITICAL rule): Clearly separate Production AI (agentic workflows, shadow-mode evals, guardrails, latency p95/TTFT) from Studied AI knowledge (RAG, embeddings, vector DBs, MCP, model routing).\n  - Non-core stack watch: If JD demands consumer mobile SDKs, Web3/stablecoin smart contracts, or ML model fine-tuning ownership, treat as engineering-partnered or honest gap.\n- **Actions / Positioning:**\n  - Be ready to draw an end-to-end auth -> clearing -> Kafka/batch settlement (65K TPS) -> shadow-mode AI validation sequence diagram cleanly.\n  - Quantify technical trade-offs (UDAAP hybrid MVP pivot, Apple Pay India RBI localization, Fast Refund scope trimming).\n- **Likely Probe Questions:**\n  - Walk me through your 0-to-1 Claude transaction-validation system ($7.5M prevented in 1 week, p95 <1.2s, TTFT <350ms)\u2014how did your shadow-mode evaluation framework protect deterministic controls?\n  - Walk me through splitting ~85% of the legacy validation/transformation monolith into 5 microservices and running batch settlement up to 65K TPS in a 24h SLA\u2014how did you handle single-pass validation and zero-downtime cutover?\n  - How did you resolve UDAAP/fair-lending concerns by pivoting from a fully automated rule engine to a hybrid MVP, and how do you structure human-in-the-loop guardrails?\n\n### \ud83c\udfaf Hiring Manager \u2014 **4.4 / 5** (`PASS`)\n*Archetype: Applied AI + Payments Platform PM \u2022 Recommended CV: Payments, Acquiring & Core Rails Specialist (Master CV #1)*\n\n- **Strengths / Passes:**\n  - Sell Senior Without Lying: Anchor on $30M net revenue contribution + $7.5M agentic AI validation system + VP-signed RICE roadmap across 4 scrum teams (~24 people) + FinCore 12 direct reports; acknowledge cleanly that PayGrid L6 was high-autonomy IC PM without formal direct reports.\n  - Commercial & customer impact: contributed to $30M net revenue across 6 domestic schemes + $7.5M prevented in 1 week via agentic AI + +25% EU token volume + +18% CEMEA instalments.\n  - Execution & initiative: stepped in during peer PM leave on Acquirer Onboarding Platform (400+ acquirers, +25% onboarding speed), resolved UDAAP concerns via hybrid MVP, and shipped Claude prototypes to pilot clients.\n- **Concerns / Risks:**\n  - Detected 0 missing & 0 partial requirements in Pass-1 JD matrix \u2014 address explicitly in cover note & HM screen.\n  - Enterprise-to-Startup Speed Objection: Counter proactively with ~50% faster Claude delivery (SMCC Japan 6 wks -> 2 wks), Fast Refund scope trimming, and 0-to-1 Claude agentic validation system.\n- **Actions / Positioning:**\n  - Lead with Payments, Acquiring & Core Rails Specialist (Master CV #1) framing + top 4 tailored proof points.\n  - If downleveled (e.g., Staff -> Senior PM), negotiate clear 6-12 month charter/promotion criteria rather than defending title ego.\n- **Likely Probe Questions:**\n  - Show me how you built the RICE prioritisation model across 4 scrum teams (~24 people) and got VP sign-off\u2014what top request did you say NO to?\n  - How did you discover the unroadmapped COF logic gap (+25% EU tokens) and Visa Instalment Plan gap (+18% CEMEA) from a platform/rails seat?\n\n### \u2696\ufe0f Bar Raiser \u2014 **4.1 / 5** (`INCLINED (STRETCH)`)\n*Bar Vote: INCLINED (STRETCH) \u2022 Global Score: 4.14/5 (Apply (4.0\u20134.39)) \u2022 Evidence: Low*\n\n- **Strengths / Passes:**\n  - Evidence Confidence: Low \u2014 grounded strictly in canonical Master CV & candidate-facts.md (no unverified metrics or tool-of-trade inflation).\n  - Strongest defensible anchors: $30M net rev contribution (6 domestic schemes), $7.5M agentic AI validation (1 wk live data, p95 <1.2s), 65K TPS self-service settlement (400+ acquirers), ~50% faster Claude delivery (~10 FTEs in Jira).\n- **Concerns / Risks:**\n  - Attribution Audit ($9.2M Visa / $11M FinCore / $7.5M Agentic AI): Bar Raiser will probe exact attribution. Clarify $7.5M was high-risk exposure prevented in 1 week of live data under shadow-mode evaluation; $9.2M Visa was Customer Support-attributed post-release via automated settlement regeneration; $11M FinCore was estimated merchant exposure prevented via upstream validation.\n  - Headcount & People Management Clarity: PayGrid L6 role prioritised for 4 scrum teams (~24 people) with ZERO formal direct reports. Do not conflate dotted-line engineering squads with direct reporting; lean on FinCore (2019\u20132021) 12 direct reports (10 Austin, 2 Chicago) + 100+ hiring interviews.\n  - FTE Metric Precision: Keep the two Visa FTE numbers strictly separated\u2014Settlement automation removed a manual dependency regularly tying up 8 FTEs (15 at peak), while Claude AI-assisted delivery cut per-feature staffing (1 dev + 2 testers -> 1 + 1), saving ~10 FTEs tracked in Jira.\n  - Departure-Timing Honesty (Fast Refund & Apple Pay India): Both Fast Refund (24h / 97% in release testing) and Apple Pay India (0 pilot errors) went live with clients after your Sep 2026 departure\u2014state that cleanly, exactly as on the Master CV.\n- **Actions / Positioning:**\n  - Resolve any missing Gap Questions before submitting cover note or answers.\n  - Rehearse attribution & management-scope clarifications out loud so they sound crisp, honest, and executive-grade.\n- **Likely Probe Questions:**\n  - If Customer Support attributed the $9.2M protection at PayGrid, what specific mechanism did YOU design and prove wasn't just normal incident recovery?\n  - Have you actually managed PMs directly at PayGrid, or were you strictly an individual contributor coordinating engineers?\n  - Tell me about a time your compliance or platform launch priority collided with commercial cost or speed\u2014why did you make that call?\n\n"
-    },
-    "stripe-staff-product-manager-pay/portal_descriptions.md": {
-      "ok": true,
-      "filename": "portal_descriptions.md",
-      "content": "# Portal Role Summary & Skills: Stripe - Staff Product Manager, Payments Core\n\nReady-to-paste plain-text **Role Descriptions** (for Workday / Greenhouse / Lever experience boxes) and **Skills** tags ordered by relevance to this Stripe (Staff Product Manager, Payments Core) JD.\n\n---\n\n## 1. Role Descriptions (Plain Text, Simple Hyphens)\n\n### VISA (Oct 2021 - Sep 2026)\n**Use title:** `Senior Product Manager / Product Owner, PayGrid Core & Merchant Connect`\n*(Progression: Technical Product Analyst -> Technical Product Manager -> Senior PM)*\n\n```text\nProduct owner for card acquiring, clearing and settlement platforms across APAC, CEMEA, Europe and the Americas, working with Engineering, Architecture, Commercial and Operations teams.\n\n- Owned requirements, ISO field mapping, and cross-functional delivery for six domestic card schemes (MADA, RuPay, CUP, UAE Jaywan, PayPak, MyDebit), contributing to $30M in net revenue.\n- Owned the roadmap across four Scrum teams (~24 engineers and testers), prioritised with RICE and signed off by VP.\n- Owned the roadmap for a self-service settlement platform serving 400+ acquiring banks (batches up to 65K TPS in a 24-hour SLA).\n- Led a 0-to-1 Claude-based transaction-validation system with human-in-the-loop review and shadow-mode evaluation, preventing $7.5M in high-risk exposure in one week.\n```\n\n### FINCORE SYSTEMS (Jan 2013 - Sep 2021, Enterprise Merchant Processing)\n**Use title:** `Team Lead - Product Manager`\n*(Progression: Process Executive, Project Lead, Product Manager (Automation), Product Manager (EMV Certification), Team Lead)*\n\n```text\nProduct management and certification leadership on the FinCore Merchant Services merchant acquiring account, covering credit, debit, prepaid, fleet, EBT and corporate/purchase cards.\n\n- Led a 12-member cross-functional team of product analysts and QA specialists across Austin and Chicago, cutting certification cycles by 40%.\n- Built an 8-bot RPA validation suite reducing 300 analyst-hours/day to a 1-hour automated run, protecting an estimated $11M in processing accuracy.\n```\n\n### Portal Application Notes\n- **Check character limits:** If a Workday/portal box cuts you off, drop the lowest-ranked PayGrid bullet first (`Led a 0-to-1 Claude-based transaction-validation system with human-in-the-loop review an...`) and/or the lowest-ranked FinCore bullet (`Built an 8-bot RPA validation suite reducing 300 analyst-hours/day to a 1-hour automated...`).\n- **Match CV verbatim:** Titles, dates, and metrics match `resume.md` / `.docx` for background verification.\n- **Split Visa entries if needed:** If the portal form prefers separate entries per role, split Visa into its three titles (`Senior Product Manager / Product Owner`, `Technical Product Manager`, `Technical Product Analyst`) with their respective dates.\n\n---\n\n## 2. Skills to Add (Ordered by JD Match)\n\nAdd the **Top priority** group first if the portal caps the number of skill tags.\n\n### Top priority (direct JD matches)\nProduct Management\nProduct Roadmap\nCard Products (Debit and Credit)\nAuthorization, Clearing and Settlement\nDomestic Card Schemes\nPayment Processing\nMerchant Acquiring\nUser Stories and Acceptance Criteria\nPayment Gateways\nChargebacks and Disputes\nFX and Multicurrency\nCertified Scrum Product Owner (CSPO)\nClaude and Claude Code\nLLM Evaluation and Guardrails\nCommercial and Corporate Cards\n### Technical and platform\nREST APIs\nMicroservices\nKafka\nEMV\nEMV 3DS\nNetwork Tokenization\nPCI-DSS\nISO 20022\n### Product practice\nRICE Prioritization\nAgile\nScrum\nRelease Governance\nGo-to-Market\nCompetitive Analysis\nOKRs\n### AI (JD mentions AI / automation)\nGenerative AI\nAgentic AI Workflows\nPrompt Engineering\nRAG\nHuman-in-the-Loop\n### Other cards-domain skills from your CV\nPurchase Cards\nPrepaid and Fleet Cards\nRegulatory Compliance\nFraud and Risk Controls\n"
-    },
-    "stripe-staff-product-manager-pay/pre_submit_check.md": {
-      "ok": true,
-      "filename": "pre_submit_check.md",
-      "content": "# Pre-Submit Quality Review: Stripe \u2013 Staff Product Manager, Payments Core\n\n### Submission Readiness Score: 96 / 100\n**Final Approval:** **READY**\n\n---\n\n### Audit Criteria Breakdown:\n1. **Master CV & Facts Bank Grounding (100%):** Claims trace directly to canonical `profile/master_cv.md` & `references/candidate-facts.md` ($30M contribution, $7.5M agentic AI validation in 1 week, 65K TPS settlement, 8 FTEs regular / 15 peak settlement vs ~10 FTEs Jira AI delivery, no Visa exit reason exposed).\n2. **CV Hygiene & URL Check:** LinkedIn profile `linkedin.com/in/alex-rivera-pm-demo`, contact info verified, zero fabricated tools/domains, complete Jan 2013 \u2013 Present continuity.\n3. **ATS Compatibility (100%):** Single-column layout, conventional headings, saved as `CV_Stripe_Staff_Product_Manager_Pay_2026-12-22.docx`.\n4. **Prompt-Injection / Posting Guard:** posting_guard: clean.\n\n### Critical Fixes Before Applying:\n- None. All claims align with canonical Master CV & verified facts bank.\n\n### Optional Enhancements:\n- Confirm the application portal for Stripe is still accepting submissions before submitting.\n- Verify hiring manager / recruiter names on LinkedIn using the generated people-search links in outreach.md.\n"
-    },
-    "stripe-staff-product-manager-pay/resume.md": {
-      "ok": true,
-      "filename": "resume.md",
-      "content": "# ALEX RIVERA\n**Senior Product Manager \u2013 Staff Product Manager, Payments Core | Payments Platforms, Merchant Acquiring and Agentic AI**\nSan Francisco, CA  |  +1 (555) 014-2890  |  alex.rivera.demo@example.com  |  linkedin.com/in/alex-rivera-pm-demo\n\n---\n\n## PROFESSIONAL SUMMARY\nSenior Product Manager with 14 years in payments technology (nearly 10 years in product management) across global acquiring platforms and enterprise merchant processing. Proven track record shipping high-throughput settlement rails (65K TPS), contributing to $30M in net revenue across six regional payment schemes, and delivering production agentic AI validation systems.\n\n## CORE COMPETENCIES\n- **Payments & Acquiring:** Merchant Acquiring, Clearing & Settlement, Domestic & Card Schemes, ISO 8583 / ISO 20022, Payment Gateways\n- **AI & Automation:** Agentic AI Workflows, Shadow-Mode Evaluation, Human-in-the-Loop Controls, RPA & Automated Validation\n- **Product Leadership:** RICE Prioritization, PRDs, Cross-Functional Delivery (4 Scrum Teams), Regulatory & Risk Alignment (UDAAP)\n\n## PROFESSIONAL EXPERIENCE\n\n### PayGrid \u2014 Global Acquiring Platform | San Francisco, CA\n#### **Senior Product Manager (Level L6)**\n*January 2025 \u2013 September 2026*\n- **Agentic AI Validation (0-to-1):** Led a Claude-based transaction-validation system with shadow-mode evaluation frameworks protecting deterministic controls; prevented $7.5M in high-risk exposure in one week of live traffic (p95 <1.2s; TTFT <350ms).\n- **Regional Scheme Expansion:** Contributed to $30M in net revenue by launching six regional payment schemes across EMEA and APAC.\n- **High-Throughput Settlement:** Owned the self-service settlement platform serving 400+ acquiring partners at up to 65K TPS within a 24-hour SLA.\n- **Operational Resilience:** Protected $9.2M in transaction revenue exposure as SME escalation lead on P1/SWAT incidents.\n- **Regulatory Governance:** Resolved UDAAP and fair-lending concerns by pivoting from a fully automated rule engine to a human-in-the-loop review model.\n\n### FinCore Systems \u2014 Enterprise Merchant Processing | Product Manager & Certification Lead\n*Jan 2013 \u2013 Sep 2021 | Austin, TX*\n- **Automated Transaction Validator:** Built an 8-bot RPA validation suite reducing 300 analyst-hours/day to a 1-hour automated run, protecting an estimated $11M in processing accuracy.\n- **Team & Delivery Leadership:** Led a 12-member cross-functional team of product analysts and QA specialists across Austin and Chicago, cutting certification cycles by 40%.\n\n## EDUCATION & CERTIFICATIONS\n- **B.S. in Computer Science** \u2014 State University\n- **Certified Scrum Product Owner (CSPO)**\n- **2x PayGrid Excellence Award** (2024, 2025)\n"
+      "content": "# ALEX RIVERA\n**Senior Product Manager \u2013 Senior Product Manager, Platform | Payments Platforms, Merchant Acquiring and Agentic AI**\nSan Francisco, CA  |  +1 (555) 014-2890  |  alex.rivera.demo@example.com  |  linkedin.com/in/alex-rivera-pm-demo\n\n---\n\n## PROFESSIONAL SUMMARY\nSenior Product Manager with 14 years in payments technology (nearly 10 years in product management) across global acquiring platforms and enterprise merchant processing. Proven track record shipping high-throughput settlement rails (65K TPS), contributing to $30M in net revenue across six regional payment schemes, and delivering production agentic AI validation systems.\n\n## CORE COMPETENCIES\n- **Payments & Acquiring:** Merchant Acquiring, Clearing & Settlement, Domestic & Card Schemes, ISO 8583 / ISO 20022, Payment Gateways\n- **AI & Automation:** Agentic AI Workflows, Shadow-Mode Evaluation, Human-in-the-Loop Controls, RPA & Automated Validation\n- **Product Leadership:** RICE Prioritization, PRDs, Cross-Functional Delivery (4 Scrum Teams), Regulatory & Risk Alignment (UDAAP)\n\n## PROFESSIONAL EXPERIENCE\n\n### PayGrid \u2014 Global Acquiring Platform | San Francisco, CA\n#### **Senior Product Manager (Level L6)**\n*January 2025 \u2013 September 2026*\n- **Agentic AI Validation (0-to-1):** Led a Claude-based transaction-validation system with shadow-mode evaluation frameworks protecting deterministic controls; prevented $7.5M in high-risk exposure in one week of live traffic (p95 <1.2s; TTFT <350ms).\n- **Regional Scheme Expansion:** Contributed to $30M in net revenue by launching six regional payment schemes across EMEA and APAC.\n- **High-Throughput Settlement:** Owned the self-service settlement platform serving 400+ acquiring partners at up to 65K TPS within a 24-hour SLA.\n- **Operational Resilience:** Protected $9.2M in transaction revenue exposure as SME escalation lead on P1/SWAT incidents.\n- **Regulatory Governance:** Resolved UDAAP and fair-lending concerns by pivoting from a fully automated rule engine to a human-in-the-loop review model.\n\n### FinCore Systems \u2014 Enterprise Merchant Processing | Product Manager & Certification Lead\n*Jan 2013 \u2013 Sep 2021 | Austin, TX*\n- **Automated Transaction Validator:** Built an 8-bot RPA validation suite reducing 300 analyst-hours/day to a 1-hour automated run, protecting an estimated $11M in processing accuracy.\n- **Team & Delivery Leadership:** Led a 12-member cross-functional team of product analysts and QA specialists across Austin and Chicago, cutting certification cycles by 40%.\n\n## EDUCATION & CERTIFICATIONS\n- **B.S. in Computer Science** \u2014 State University\n- **Certified Scrum Product Owner (CSPO)**\n- **2x PayGrid Excellence Award** (2024, 2025)\n"
     }
   }
 }

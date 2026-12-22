@@ -1,5 +1,5 @@
-# Target Companies & Preferences (Demo Data)
+# Sample Target Companies (Demo Data)
 
-- **Target Roles:** Senior Product Manager, Staff Product Manager, Principal PM (Payments, Platform, Applied AI)
-- **Preferred Locations:** San Francisco, CA; Remote (US); London (Hybrid)
-- **Target Companies:** Stripe, Adyen, Plaid, Checkout.com, Modern Treasury
+- **Target Roles:** Senior Product Manager (Platform, Payments, Applied AI)
+- **Preferred Locations:** San Francisco, CA; Remote
+- **Target Companies:** Example Co. A, Example Co. B, Example Co. C

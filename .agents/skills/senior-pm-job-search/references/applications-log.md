@@ -11,3 +11,5 @@ Append a line whenever a role is screened, a variant is made, something is sent,
 2026-12-22 | Stripe | Staff Product Manager, Payments Core | applied | Saved CV_Stripe_Staff_Product_Manager_Pay_2026-12-22.docx; [STRETCH] Fit 7.9/10 (77/100 Strong Fit) / Panel: 4.14/5 INCLINED (STRETCH). Readiness: 96/100.
 2026-12-22 | Plaid | Senior Product Manager, Agentic Risk AI | applied | Fit 7.6/10 (84/100 Strong Fit) / Panel: 4.14/5 INCLINED. Readiness: 96/100.
 2026-12-22 | Plaid | Senior Product Manager, Agentic Risk AI | applied | Saved CV_Plaid_Senior_Product_Manager_Ag_2026-12-22.docx; Fit 7.6/10 (84/100 Strong Fit) / Panel: 4.14/5 INCLINED. Readiness: 96/100.
+2026-12-22 | Example Co. A | Senior Product Manager, Platform | applied | Fit 7.0/10 (72/100 Good Fit) / Panel: 4.28/5 INCLINED. Readiness: 96/100.
+2026-12-22 | Example Co. A | Senior Product Manager, Platform | applied | Saved CV_Example_Co_A_Senior_Product_Manager_Pl_2026-12-22.docx; Fit 7.0/10 (72/100 Good Fit) / Panel: 4.28/5 INCLINED. Readiness: 96/100.
